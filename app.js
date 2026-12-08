@@ -317,12 +317,18 @@
         return row;
     }
 
+    function joinCap(list, max) {
+        if (!list || !list.length) return '';
+        var head = list.slice(0, max || 4);
+        return head.join('·') + (list.length > head.length ? ' 외 ' + (list.length - head.length) + '과목' : '');
+    }
+
     function renderUnitRow(u, unit) {
         var selected = state.goals.filter(function (g) { return g.unitId === unit.id; })[0];
         var tag = selected ? (state.goals.indexOf(selected) + 1) + '지망' : '담기';
         var summary = [];
-        if (unit.core && unit.core.subjects.length) summary.push('핵심 ' + unit.core.subjects.join('·'));
-        if (unit.recommended && unit.recommended.subjects.length) summary.push('권장 ' + unit.recommended.subjects.join('·'));
+        if (unit.core && unit.core.subjects.length) summary.push('핵심 ' + joinCap(unit.core.subjects));
+        if (unit.recommended && unit.recommended.subjects.length) summary.push('권장 ' + joinCap(unit.recommended.subjects));
         if (unit.core && unit.core.areas.length) summary.push(unit.core.areas.join('·'));
         if (unit.core && unit.core.choices.length) summary.push('택' + unit.core.choices[0].pick + ' ' + unit.core.choices[0].from.join('/'));
         if (unit.recommended && unit.recommended.choices.length) summary.push('권장 택' + unit.recommended.choices[0].pick + ' ' + unit.recommended.choices[0].from.join('/'));
