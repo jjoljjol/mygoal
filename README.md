@@ -12,9 +12,9 @@
 
 | 구분 | 규모 |
 | --- | ---: |
-| 대학 | 64곳 (권역 6개) |
-| 모집단위 | 1,407개 |
-| 과목이 적힌 모집단위 | 804개 |
+| 대학 | 69곳 (권역 6개) |
+| 모집단위 | 1,481개 |
+| 과목이 적힌 모집단위 | 870개 |
 | 2022 개정 보통교과 과목 카탈로그 | 155과목 |
 | 학기별 마일스톤 | 36개 (6학기) |
 
@@ -23,9 +23,9 @@
 | 상태 | 뜻 | 대학 수 |
 | --- | --- | ---: |
 | `official` | 대교협 「2028학년도 권역별 대학별 권장과목」 취합본 수록 | 47 |
-| `official-direct` | 대학 입학처가 직접 낸 자료에서 옮김 | 1 (연세대) |
-| `no_spec` | 대학이 "별도 지정 없음(자율 이수)"을 공식 자료로 밝힘 | 2 (서강대·성균관대) |
-| `unverified` | 이 앱이 아직 자료를 확인하지 못함 — **과목을 비워 둠** | 14 |
+| `official-direct` | 대학 입학처가 직접 낸 자료에서 옮김 | 3 (연세대·이화여대·숙명여대) |
+| `no_spec` | 대학이 "별도 지정 없음(자율 이수)"을 공식 자료로 밝힘 | 8 (서강대·성균관대·건양대·삼육대·상지대·위덕대·한성대·KAIST) |
+| `unverified` | 이 앱이 아직 자료를 확인하지 못함 — **과목을 비워 둠** | 11 |
 
 **지어낸 데이터는 없습니다.** 확인하지 못한 대학은 과목 칸을 비우고 "자료 미확인"으로 따로 보여 주며,
 과목이 없는 대학은 지망으로 담을 수 없습니다.
@@ -207,7 +207,7 @@ python3 tests/pwa_test.py            # PWA·오프라인
   "not offered at my school → joint curriculum / online school" checkboxes.
 - **Milestones** — 36 semester-by-semester tasks for grades 10–12 (192 credits, five-grade GPA system,
   the unified 2028 CSAT), with custom items and a progress bar saved in `localStorage`.
-- **Data** — 64 universities across six regions, 1,407 departments, 804 with named subjects, compiled from
+- **Data** — 69 universities across six regions, 1,481 departments, 870 with named subjects, compiled from
   the Korea Council for University Education's official 2028 regional recommended-subject workbooks and
   individual admissions offices. Nothing is invented: universities whose documents we could not verify are
   labelled *unverified* and left with empty subject fields.

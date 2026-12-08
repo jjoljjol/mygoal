@@ -3,7 +3,7 @@
    - install 단계에서 파일마다 res.ok 를 확인하고, 실패한 파일은 건너뛴다(설치 자체는 계속).
    - fetch 는 네트워크 우선 → 실패하면 캐시 → 그래도 없으면 안내. .catch 로 항상 값을 돌려준다. */
 
-const VERSION = 'mygoal-v2028.1.0';
+const VERSION = 'mygoal-v2028.1.1';
 const CACHE = VERSION;
 const SHELL = [
     './',

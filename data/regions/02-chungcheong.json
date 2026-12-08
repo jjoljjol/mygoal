@@ -9,7 +9,7 @@
   "충북"
  ],
  "dataVersion": "2028.1",
- "lastUpdated": "2026-12-08",
+ "lastUpdated": "2026-12-09",
  "universities": [
   {
    "id": "konkuk-global",
@@ -49,6 +49,40 @@
      "sourceRows": [
       1039
      ]
+    }
+   ]
+  },
+  {
+   "id": "konyang",
+   "name": "건양대학교",
+   "short": "건양대",
+   "area": "충남",
+   "kcueRegion": "",
+   "region": "02-chungcheong",
+   "sourceId": "kcue-booklet",
+   "status": "no_spec",
+   "statusLabel": "별도 지정 없음(자율 이수)",
+   "units": [
+    {
+     "id": "konyang-all",
+     "college": "",
+     "name": "전 모집단위",
+     "kind": "no_spec",
+     "core": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "대교협 「2028 모집단위별 반영과목 및 대학별 권장과목 자료집」이 밝힌 '권장 이수과목 미지정 대학'이다. 진로와 적성에 따라 자유롭게 이수하면 된다."
     }
    ]
   },

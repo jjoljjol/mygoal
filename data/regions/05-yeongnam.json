@@ -10,7 +10,7 @@
   "울산"
  ],
  "dataVersion": "2028.1",
- "lastUpdated": "2026-12-08",
+ "lastUpdated": "2026-12-09",
  "universities": [
   {
    "id": "knu",
@@ -883,7 +883,7 @@
    "status": "unverified",
    "statusLabel": "자료 미확인",
    "units": [],
-   "dataNote": "2028 권장과목 공개 자료를 이 앱에서 확인하지 못했습니다. 입학처 공지를 확인하세요."
+   "dataNote": "2028 권장과목 공개 자료를 이 앱에서 확인하지 못했습니다. 입학처가 「2028학년도 대학입학전형 기본계획」(2026.4.30)을 공고했지만 권장 이수과목이 빠져 있고, 별도 권장과목 게시물도 확인되지 않습니다(2026.12.9 확인). 원문: https://new.gnu.ac.kr/new/na/ntt/selectNttInfo.do?mi=4984&nttSn=6719803"
   },
   {
    "id": "kyungsung",
@@ -2647,7 +2647,7 @@
    "status": "unverified",
    "statusLabel": "자료 미확인",
    "units": [],
-   "dataNote": "2028 권장과목 공개 자료를 이 앱에서 확인하지 못했습니다. 입학처 공지를 확인하세요."
+   "dataNote": "2028 권장과목 공개 자료를 이 앱에서 확인하지 못했습니다. 입학처가 「2028학년도 대학입학전형 시행계획」(2026.4.30)을 공고했지만 권장과목 표가 없고, 별도 자료도 확인되지 않습니다(2026.12.9 확인). 원문: https://iphak.pknu.ac.kr/pknu/board/board.htm?bbsid=notice&bltn_seq=1161"
   },
   {
    "id": "pusan",
@@ -7743,6 +7743,40 @@
      "sourceRows": [
       839
      ]
+    }
+   ]
+  },
+  {
+   "id": "uiduk",
+   "name": "위덕대학교",
+   "short": "위덕대",
+   "area": "경북",
+   "kcueRegion": "",
+   "region": "05-yeongnam",
+   "sourceId": "kcue-booklet",
+   "status": "no_spec",
+   "statusLabel": "별도 지정 없음(자율 이수)",
+   "units": [
+    {
+     "id": "uiduk-all",
+     "college": "",
+     "name": "전 모집단위",
+     "kind": "no_spec",
+     "core": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "대교협 「2028 모집단위별 반영과목 및 대학별 권장과목 자료집」이 밝힌 '권장 이수과목 미지정 대학'이다. 진로와 적성에 따라 자유롭게 이수하면 된다."
     }
    ]
   },
