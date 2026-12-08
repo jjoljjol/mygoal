@@ -554,16 +554,26 @@
         box.appendChild(el('p', { text: '지망 과목 ' + goalMap.size + '개 · 이수 ' + taken + '과목 · 공동교육과정 ' + shared + '과목' }));
     }
 
+    function isNoRank(name) {
+        var list = (state.curriculum && state.curriculum.gradeScale && state.curriculum.gradeScale.noRank)
+            ? state.curriculum.gradeScale.noRank.subjects : [];
+        return list.indexOf(name) >= 0;
+    }
+
     function renderSubjectCard(s, goalFlag) {
         var st = state.progress[s.name] || {};
-        var cls = 'subject' + (goalFlag && goalFlag.core ? ' is-core' : goalFlag ? ' is-rec' : '') + (st.taken ? ' taken' : '');
+        var noRank = isNoRank(s.name);
+        var cls = 'subject' + (goalFlag && goalFlag.core ? ' is-core' : goalFlag ? ' is-rec' : '') +
+            (st.taken ? ' taken' : '') + (noRank ? ' no-rank' : '');
         var card = el('article', { class: cls });
         var top = el('div', { class: 'subject-top' }, [
             el('h3', { text: s.name }),
             el('span', { class: 'subj-type', text: s.type })
         ]);
         card.appendChild(top);
-        card.appendChild(el('p', { class: 'subject-meta', text: s.area.replace('(역사/도덕 포함)', '') + ' · ' + s.grade + (s.csat === '출제' ? ' · 수능 출제' : s.csat === '선택과목' ? ' · 수능 선택' : '') }));
+        var gradeText = noRank ? s.grade.replace(' · 석차 미산출', '') : s.grade;
+        card.appendChild(el('p', { class: 'subject-meta', text: s.area.replace('(역사/도덕 포함)', '') + ' · ' + gradeText + (s.csat === '출제' ? ' · 수능 출제' : s.csat === '선택과목' ? ' · 수능 선택' : '') }));
+        if (noRank) card.appendChild(el('p', { class: 'no-rank-tag', text: '석차등급 미산출 (성취도만)' }));
         if (goalFlag) {
             card.appendChild(el('p', {
                 class: 'subject-goal',

@@ -253,6 +253,8 @@ td.mark.choice { background: var(--gold-soft); color: #7a5707; }
 .subject.is-core { border-color: var(--core); box-shadow: inset 3px 0 0 var(--core); }
 .subject.is-rec { border-color: var(--rec); box-shadow: inset 3px 0 0 var(--rec); }
 .subject.taken { background: #f2f8f6; }
+.subject.no-rank { box-shadow: inset 3px 0 0 var(--gold); border-color: #e6d8b4; }
+.no-rank-tag { font-size: 10.5px; color: #7a5707; background: var(--gold-soft); border-radius: 6px; padding: 1px 6px; align-self: flex-start; }
 .subject-top { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
 .subject-top h3 { font-size: 14.5px; }
 .subj-type { font-size: 10.5px; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 1px 7px; white-space: nowrap; }
