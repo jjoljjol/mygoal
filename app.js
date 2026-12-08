@@ -325,6 +325,7 @@
         if (unit.recommended && unit.recommended.subjects.length) summary.push('권장 ' + unit.recommended.subjects.join('·'));
         if (unit.core && unit.core.areas.length) summary.push(unit.core.areas.join('·'));
         if (unit.core && unit.core.choices.length) summary.push('택' + unit.core.choices[0].pick + ' ' + unit.core.choices[0].from.join('/'));
+        if (unit.recommended && unit.recommended.choices.length) summary.push('권장 택' + unit.recommended.choices[0].pick + ' ' + unit.recommended.choices[0].from.join('/'));
         if (!summary.length) summary.push(unit.kind === 'no_spec' ? '별도 지정 없음' : (unit.note ? unit.note : '표기 없음'));
         return el('button', {
             type: 'button', class: 'unit' + (selected ? ' on' : ''), 'aria-pressed': selected ? 'true' : 'false',
