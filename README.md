@@ -170,6 +170,16 @@ python3 tests/pwa_test.py            # PWA·오프라인
 - 단위 테스트는 `tests/unit.html` 에서 실제 데이터를 읽어 `window.MyGoal` API를 검사합니다.
 - 서버 목록은 테스트가 스스로 띄웁니다(127.0.0.1 임의 포트).
 
+## 배포 (GitHub Pages)
+
+이 저장소는 정적 파일만 있으므로 Pages 를 켜면 바로 열립니다.
+
+1. <https://github.com/jjoljjol/mygoal/settings/pages> → **Build and deployment**
+2. Source: **Deploy from a branch** → Branch: **main** / 폴더: **/(root)** → Save
+3. 1~2분 뒤 <https://jjoljjol.github.io/mygoal/> 가 열립니다.
+
+켜기 전에는 허브 카드의 "앱 열기" 링크가 404 입니다. Pages 를 켜면 그대로 동작합니다.
+
 ## 홈 화면 설치(PWA)
 
 - `manifest.webmanifest` 에 192·512 PNG 아이콘과 maskable 아이콘이 있습니다.
