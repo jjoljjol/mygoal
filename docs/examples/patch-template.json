@@ -1,0 +1,68 @@
+{
+  "_comment": "merge_data.py 패치 파일의 형식 예시입니다. 실제 대학 데이터가 아닙니다(가상의 '예시대학교'). 대학을 추가할 때 이 구조를 복사해 쓰세요. 검사만 하려면: python3 tools/merge_data.py --file docs/examples/patch-template.json --check",
+  "region": "06-jeju-tech",
+  "source": {
+    "id": "example-univ",
+    "title": "예시대학교 2028학년도 모집단위별 권장과목 안내",
+    "publisher": "예시대학교 입학처",
+    "publishedAt": "2026-04-30",
+    "retrievedAt": "2026-12-08",
+    "url": "https://example.com/admission/2028-subjects.pdf",
+    "note": "형식 예시용 가상 자료입니다."
+  },
+  "university": {
+    "id": "example-univ",
+    "name": "예시대학교",
+    "short": "예시대",
+    "area": "제주",
+    "kcueRegion": "",
+    "region": "06-jeju-tech",
+    "sourceId": "example-univ",
+    "status": "official-direct",
+    "statusLabel": "대학 입학처 원문",
+    "units": [
+      {
+        "id": "example-univ-humanities",
+        "college": "인문대학",
+        "name": "국어국문학과",
+        "kind": "specified",
+        "core": {
+          "subjects": [],
+          "areas": ["국어", "사회"],
+          "choices": [],
+          "other": [],
+          "text": "국어, 사회"
+        },
+        "recommended": {
+          "subjects": ["문학"],
+          "areas": [],
+          "choices": [],
+          "other": [],
+          "text": "문학"
+        },
+        "note": "해당 교과(군)의 일반선택·진로선택 과목 중 1과목 이상"
+      },
+      {
+        "id": "example-univ-natural",
+        "college": "자연과학대학",
+        "name": "물리학과",
+        "kind": "specified",
+        "core": {
+          "subjects": ["기하", "미적분Ⅱ"],
+          "areas": [],
+          "choices": [],
+          "other": [],
+          "text": "기하, 미적분Ⅱ"
+        },
+        "recommended": {
+          "subjects": [],
+          "areas": [],
+          "choices": [{ "pick": 2, "from": ["역학과 에너지", "전자기와 양자", "물질과 에너지"] }],
+          "other": [],
+          "text": "[역학과 에너지, 전자기와 양자, 물질과 에너지 중 2과목]"
+        },
+        "note": "과학 진로선택 과목 2과목 이상"
+      }
+    ]
+  }
+}

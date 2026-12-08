@@ -1,0 +1,35 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2028.1",
+ "lastUpdated": "2026-12-08",
+ "builtAt": "2026-12-08",
+ "bands": {
+  "current": "2028학년도 대학별 공식 권장과목 (2029 대입 동일 체제)",
+  "next": "2027년 고1(2030 대입)은 2030 시행계획 공표 시 업데이트"
+ },
+ "coverage": {
+  "universities": 64,
+  "units": 1405,
+  "unitsWithSubjects": 802,
+  "regions": 6,
+  "byStatus": {
+   "official": 47,
+   "no_spec": 2,
+   "unverified": 14,
+   "official-direct": 1
+  },
+  "subjectsNamed": 91
+ },
+ "notice": "현재 공개 기준: 2028학년도 대학별 공식 권장과목(2029 동일 체제) · 2027 고1(2030 대입)은 2030 시행계획 공표 시 업데이트",
+ "statusLabels": {
+  "official": "대교협 2028 취합본 수록",
+  "official-direct": "대학 입학처 원문",
+  "no_spec": "별도 지정 없음(자율 이수)",
+  "unverified": "자료 미확인"
+ },
+ "updateHowTo": {
+  "newUniversity": "tools/merge_data.py --file <patch.json> --check  →  --write",
+  "officialXlsx": "새 대교협 취합본을 data/sources/ 에 넣고 tools/import_kcue.py",
+  "rebuild": "python3 tools/build_data.py && python3 tools/validate_data.py"
+ }
+}

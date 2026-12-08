@@ -1,0 +1,77 @@
+{
+ "schemaVersion": "1.0",
+ "region": "06-jeju-tech",
+ "regionName": "제주·과기원",
+ "areas": [
+  "제주"
+ ],
+ "dataVersion": "2028.1",
+ "lastUpdated": "2026-12-08",
+ "universities": [
+  {
+   "id": "gist",
+   "name": "광주과학기술원(GIST)",
+   "short": "GIST",
+   "area": "광주",
+   "kcueRegion": "",
+   "region": "06-jeju-tech",
+   "sourceId": "",
+   "status": "unverified",
+   "statusLabel": "자료 미확인",
+   "units": [],
+   "dataNote": "2028 권장과목 공개 자료를 이 앱에서 확인하지 못했습니다. 입학처 공지를 확인하세요."
+  },
+  {
+   "id": "dgist",
+   "name": "대구경북과학기술원(DGIST)",
+   "short": "DGIST",
+   "area": "대구",
+   "kcueRegion": "",
+   "region": "06-jeju-tech",
+   "sourceId": "",
+   "status": "unverified",
+   "statusLabel": "자료 미확인",
+   "units": [],
+   "dataNote": "2028 권장과목 공개 자료를 이 앱에서 확인하지 못했습니다. 입학처 공지를 확인하세요."
+  },
+  {
+   "id": "unist",
+   "name": "울산과학기술원(UNIST)",
+   "short": "UNIST",
+   "area": "울산",
+   "kcueRegion": "",
+   "region": "06-jeju-tech",
+   "sourceId": "",
+   "status": "unverified",
+   "statusLabel": "자료 미확인",
+   "units": [],
+   "dataNote": "2028 권장과목 공개 자료를 이 앱에서 확인하지 못했습니다. 입학처 공지를 확인하세요."
+  },
+  {
+   "id": "jeju",
+   "name": "제주대학교",
+   "short": "제주대",
+   "area": "제주",
+   "kcueRegion": "",
+   "region": "06-jeju-tech",
+   "sourceId": "",
+   "status": "unverified",
+   "statusLabel": "자료 미확인",
+   "units": [],
+   "dataNote": "2028 권장과목 공개 자료를 이 앱에서 확인하지 못했습니다. 입학처 공지를 확인하세요."
+  },
+  {
+   "id": "kaist",
+   "name": "한국과학기술원(KAIST)",
+   "short": "KAIST",
+   "area": "대전",
+   "kcueRegion": "",
+   "region": "06-jeju-tech",
+   "sourceId": "",
+   "status": "unverified",
+   "statusLabel": "자료 미확인",
+   "units": [],
+   "dataNote": "2028 권장과목 공개 자료를 이 앱에서 확인하지 못했습니다. 입학처 공지를 확인하세요."
+  }
+ ]
+}

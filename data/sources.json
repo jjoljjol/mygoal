@@ -1,0 +1,43 @@
+{
+ "sources": [
+  {
+   "id": "yonsei-2028",
+   "type": "official-direct",
+   "title": "2028학년도 연세대학교 전공연계과목 선택 가이드라인 안내",
+   "publisher": "연세대학교 입학처",
+   "publishedAt": "2026-04-30",
+   "retrievedAt": "2026-12-08",
+   "url": "https://www2.yonsei.ac.kr/entrance/plan/2028_guide.pdf",
+   "note": "인문계열은 전공연계과목을 지정하지 않고, 자연·의치약 계열은 수학 진로선택(기하·미적분Ⅱ)과 과학 일반선택·진로선택(3과목 이상)을 권장한다. 대학이 '권장' 한 단계로만 표기했다."
+  },
+  {
+   "id": "kcue-booklet",
+   "type": "official-aggregate",
+   "title": "2028 모집단위별 반영과목 및 대학별 권장과목 자료집",
+   "publisher": "한국대학교육협의회 대입정보포털 어디가",
+   "publishedAt": "2025-12-18",
+   "basisDate": "2025-09-30",
+   "retrievedAt": "2026-12-08",
+   "url": "https://www.adiga.kr/uct/ces/archiveView.do?menuId=PCUCTCES1000&prtlBbsId=26239",
+   "note": "자료집이 밝힌 '2028학년도 모집단위별 권장 이수과목 미지정 대학' 목록(건양대·삼육대·상지대·서강대·성균관대·위덕대·한성대)을 근거로 서강대·성균관대를 '별도 지정 없음'으로 넣었다."
+  },
+  {
+   "id": "kcue-2028",
+   "type": "official-aggregate",
+   "title": "2028학년도 권역별 대학별 권장과목(반영과목)",
+   "publisher": "한국대학교육협의회 대입정보포털 어디가",
+   "publishedAt": "2026-02-20",
+   "basisDate": "2025-09-30",
+   "retrievedAt": "2026-12-08",
+   "url": "https://www.adiga.kr/uct/ces/archiveView.do?menuId=PCUCTCES1000&prtlBbsId=26634",
+   "file": "data/sources/2028-kcue-regional-recommended-subjects.xlsx",
+   "note": "각 대학이 2025.9.30. 어디가에 탑재한 2028학년도 모집단위별 반영과목 발표자료를 대교협이 요약·정리한 취합본. 필수 이수 기준이 아니라 진로·전공 탐색용 참고자료다.",
+   "termScope": {
+    "핵심과목": "필수적 이수를 권장하는 과목 (취합본 공통 범례)",
+    "권장과목": "가급적 이수를 권장하는 과목 (취합본 공통 범례)"
+   }
+  }
+ ],
+ "dataVersion": "2028.1",
+ "lastUpdated": "2026-12-08"
+}

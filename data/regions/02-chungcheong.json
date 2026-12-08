@@ -1,0 +1,4056 @@
+{
+ "schemaVersion": "1.0",
+ "region": "02-chungcheong",
+ "regionName": "충청",
+ "areas": [
+  "대전",
+  "세종",
+  "충남",
+  "충북"
+ ],
+ "dataVersion": "2028.1",
+ "lastUpdated": "2026-12-08",
+ "universities": [
+  {
+   "id": "konkuk-global",
+   "name": "건국대학교(글로컬)",
+   "short": "건국대(글로컬)",
+   "sourceName": "건국대 (글로컬)",
+   "area": "충북",
+   "kcueRegion": "중부권",
+   "region": "02-chungcheong",
+   "sourceId": "kcue-2028",
+   "status": "official",
+   "statusLabel": "대교협 2028 취합본 수록",
+   "units": [
+    {
+     "id": "konkuk-global-x-의예과",
+     "college": "",
+     "name": "의예과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-수학: 대수, 미적분Ⅰ, 확률과 통계, 미적분Ⅱ, 기하 중 4과목 이상  -과학: 생명과학, 세포와 물질대사, 생물의 유전 포함하여 3과목 이상",
+     "sourceRows": [
+      1039
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hanbat",
+   "name": "국립한밭대학교",
+   "short": "한밭대",
+   "sourceName": "국립한밭대",
+   "area": "대전",
+   "kcueRegion": "중부권",
+   "region": "02-chungcheong",
+   "sourceId": "kcue-2028",
+   "status": "official",
+   "statusLabel": "대교협 2028 취합본 수록",
+   "units": [
+    {
+     "id": "hanbat-공과대학-기계공학과",
+     "college": "공과대학",
+     "name": "기계공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      842
+     ]
+    },
+    {
+     "id": "hanbat-공과대학-산업경영공학과",
+     "college": "공과대학",
+     "name": "산업경영공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      843
+     ]
+    },
+    {
+     "id": "hanbat-공과대학-건축설비시스템공학과",
+     "college": "공과대학",
+     "name": "건축설비시스템공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      844
+     ]
+    },
+    {
+     "id": "hanbat-공과대학-신소재공학과",
+     "college": "공과대학",
+     "name": "신소재공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      845
+     ]
+    },
+    {
+     "id": "hanbat-공과대학-우주국방첨단융합학과",
+     "college": "공과대학",
+     "name": "우주국방첨단융합학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      846
+     ]
+    },
+    {
+     "id": "hanbat-공과대학-창의융합학과",
+     "college": "공과대학",
+     "name": "창의융합학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      847
+     ]
+    },
+    {
+     "id": "hanbat-공과대학-화학생명공학과",
+     "college": "공과대학",
+     "name": "화학생명공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      848
+     ]
+    },
+    {
+     "id": "hanbat-정보기술대학-모바일융합공학과",
+     "college": "정보기술대학",
+     "name": "모바일융합공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      849
+     ]
+    },
+    {
+     "id": "hanbat-정보기술대학-반도체시스템공학과",
+     "college": "정보기술대학",
+     "name": "반도체시스템공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      850
+     ]
+    },
+    {
+     "id": "hanbat-정보기술대학-빅데이터헬스케어융합학과",
+     "college": "정보기술대학",
+     "name": "빅데이터헬스케어융합학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      851
+     ]
+    },
+    {
+     "id": "hanbat-정보기술대학-인공지능소프트웨어학과",
+     "college": "정보기술대학",
+     "name": "인공지능소프트웨어학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      852
+     ]
+    },
+    {
+     "id": "hanbat-정보기술대학-전기공학과",
+     "college": "정보기술대학",
+     "name": "전기공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      853
+     ]
+    },
+    {
+     "id": "hanbat-정보기술대학-전자공학과",
+     "college": "정보기술대학",
+     "name": "전자공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      854
+     ]
+    },
+    {
+     "id": "hanbat-정보기술대학-정보통신공학과",
+     "college": "정보기술대학",
+     "name": "정보통신공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      855
+     ]
+    },
+    {
+     "id": "hanbat-정보기술대학-지능미디어공학과",
+     "college": "정보기술대학",
+     "name": "지능미디어공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      856
+     ]
+    },
+    {
+     "id": "hanbat-정보기술대학-컴퓨터공학과",
+     "college": "정보기술대학",
+     "name": "컴퓨터공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      857
+     ]
+    },
+    {
+     "id": "hanbat-건설환경디자인대학-건설환경공학과",
+     "college": "건설환경디자인대학",
+     "name": "건설환경공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      858
+     ]
+    },
+    {
+     "id": "hanbat-건설환경디자인대학-건축공학과",
+     "college": "건설환경디자인대학",
+     "name": "건축공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      859
+     ]
+    },
+    {
+     "id": "hanbat-건설환경디자인대학-건축학과-5년제",
+     "college": "건설환경디자인대학",
+     "name": "건축학과(5년제)",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      860
+     ]
+    },
+    {
+     "id": "hanbat-건설환경디자인대학-도시공학과",
+     "college": "건설환경디자인대학",
+     "name": "도시공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      861
+     ]
+    },
+    {
+     "id": "hanbat-건설환경디자인대학-산업디자인학과",
+     "college": "건설환경디자인대학",
+     "name": "산업디자인학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      862
+     ]
+    },
+    {
+     "id": "hanbat-건설환경디자인대학-시각-영상디자인학과",
+     "college": "건설환경디자인대학",
+     "name": "시각·영상디자인학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      863
+     ]
+    },
+    {
+     "id": "hanbat-인문사회대학-공공행정학과",
+     "college": "인문사회대학",
+     "name": "공공행정학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 사회(역사/도덕 포함)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      864
+     ]
+    },
+    {
+     "id": "hanbat-인문사회대학-영어영문학과",
+     "college": "인문사회대학",
+     "name": "영어영문학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 사회(역사/도덕 포함)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      865
+     ]
+    },
+    {
+     "id": "hanbat-인문사회대학-일본어과",
+     "college": "인문사회대학",
+     "name": "일본어과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 사회(역사/도덕 포함)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      866
+     ]
+    },
+    {
+     "id": "hanbat-인문사회대학-중국어과",
+     "college": "인문사회대학",
+     "name": "중국어과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 사회(역사/도덕 포함)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      867
+     ]
+    },
+    {
+     "id": "hanbat-경상대학-경제학과",
+     "college": "경상대학",
+     "name": "경제학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 사회(역사/도덕 포함)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      868
+     ]
+    },
+    {
+     "id": "hanbat-경상대학-융합경영학과",
+     "college": "경상대학",
+     "name": "융합경영학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 사회(역사/도덕 포함)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      869
+     ]
+    },
+    {
+     "id": "hanbat-경상대학-회계사무학과",
+     "college": "경상대학",
+     "name": "회계사무학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 사회(역사/도덕 포함)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*관련 교과(군)을 제시하지 않은 모집단위(융합자율대학, 야간학과)는 계열 상관없이 학생의 진로와 적성에 따라 과목 선택하여 이수하도록 권장함.",
+     "sourceRows": [
+      870
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dankook-cheonan",
+   "name": "단국대학교(천안)",
+   "short": "단국대(천안)",
+   "sourceName": "단국대 (천안)",
+   "area": "충남",
+   "kcueRegion": "중부권",
+   "region": "02-chungcheong",
+   "sourceId": "kcue-2028",
+   "status": "official",
+   "statusLabel": "대교협 2028 취합본 수록",
+   "units": [
+    {
+     "id": "dankook-cheonan-인문계열-인문사회계열광역",
+     "college": "인문계열",
+     "name": "인문사회계열광역",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "일반선택 과목 이수 후 진로와 적성에 맞게 진로선택 과목, 융합선택 과목을 이수할 것.",
+     "sourceRows": [
+      1084
+     ]
+    },
+    {
+     "id": "dankook-cheonan-인문계열-외국어대학",
+     "college": "인문계열",
+     "name": "외국어대학",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "일반선택 과목 이수 후 진로와 적성에 맞게 진로선택 과목, 융합선택 과목을 이수할 것.",
+     "sourceRows": [
+      1085
+     ]
+    },
+    {
+     "id": "dankook-cheonan-인문계열-공공인재대학",
+     "college": "인문계열",
+     "name": "공공인재대학",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "일반선택 과목 이수 후 진로와 적성에 맞게 진로선택 과목, 융합선택 과목을 이수할 것.",
+     "sourceRows": [
+      1086
+     ]
+    },
+    {
+     "id": "dankook-cheonan-인문계열-보건과학대학",
+     "college": "인문계열",
+     "name": "보건과학대학",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "일반선택 과목 이수 후 진로와 적성에 맞게 진로선택 과목, 융합선택 과목을 이수할 것.",
+     "sourceRows": [
+      1087
+     ]
+    },
+    {
+     "id": "dankook-cheonan-자연계열-자연공학계열광역",
+     "college": "자연계열",
+     "name": "자연공학계열광역",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "일반선택 과목 이수 후 진로와 적성에 맞게 진로선택 과목, 융합선택 과목을 이수할 것.",
+     "sourceRows": [
+      1088
+     ]
+    },
+    {
+     "id": "dankook-cheonan-자연계열-과학기술대학",
+     "college": "자연계열",
+     "name": "과학기술대학",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "일반선택 과목 이수 후 진로와 적성에 맞게 진로선택 과목, 융합선택 과목을 이수할 것.",
+     "sourceRows": [
+      1089
+     ]
+    },
+    {
+     "id": "dankook-cheonan-자연계열-바이오융합대학",
+     "college": "자연계열",
+     "name": "바이오융합대학",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "일반선택 과목 이수 후 진로와 적성에 맞게 진로선택 과목, 융합선택 과목을 이수할 것.",
+     "sourceRows": [
+      1090
+     ]
+    },
+    {
+     "id": "dankook-cheonan-자연계열-보건과학대학",
+     "college": "자연계열",
+     "name": "보건과학대학",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "일반선택 과목 이수 후 진로와 적성에 맞게 진로선택 과목, 융합선택 과목을 이수할 것.",
+     "sourceRows": [
+      1091
+     ]
+    },
+    {
+     "id": "dankook-cheonan-자연계열-의과대학",
+     "college": "자연계열",
+     "name": "의과대학",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "일반선택 과목 이수 후 진로와 적성에 맞게 진로선택 과목, 융합선택 과목을 이수할 것.",
+     "sourceRows": [
+      1092
+     ]
+    },
+    {
+     "id": "dankook-cheonan-자연계열-치과대학",
+     "college": "자연계열",
+     "name": "치과대학",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "일반선택 과목 이수 후 진로와 적성에 맞게 진로선택 과목, 융합선택 과목을 이수할 것.",
+     "sourceRows": [
+      1093
+     ]
+    },
+    {
+     "id": "dankook-cheonan-자연계열-약학대학",
+     "college": "자연계열",
+     "name": "약학대학",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "일반선택 과목 이수 후 진로와 적성에 맞게 진로선택 과목, 융합선택 과목을 이수할 것.",
+     "sourceRows": [
+      1094
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dcatholic",
+   "name": "대전가톨릭대학교",
+   "short": "대전가톨릭대",
+   "sourceName": "대전가톨릭대",
+   "area": "대전",
+   "kcueRegion": "중부권",
+   "region": "02-chungcheong",
+   "sourceId": "kcue-2028",
+   "status": "official",
+   "statusLabel": "대교협 2028 취합본 수록",
+   "units": [
+    {
+     "id": "dcatholic-x-신학과",
+     "college": "",
+     "name": "신학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "사회",
+       "과학",
+       "한국사"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 사회, 과학, 한국사"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "공통과목, 일반선택, 진로선택, 전문교과",
+     "sourceRows": [
+      871
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cnu",
+   "name": "충남대학교",
+   "short": "충남대",
+   "sourceName": "충남대",
+   "area": "대전",
+   "kcueRegion": "중부권",
+   "region": "02-chungcheong",
+   "sourceId": "kcue-2028",
+   "status": "official",
+   "statusLabel": "대교협 2028 취합본 수록",
+   "units": [
+    {
+     "id": "cnu-x-인문대학",
+     "college": "",
+     "name": "인문대학",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "제2외국어/한문"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 제2외국어/한문"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-국어, 영어: 2",
+     "sourceRows": [
+      872
+     ]
+    },
+    {
+     "id": "cnu-x-사범대학-국어교육과-영어교육과-교육학과",
+     "college": "",
+     "name": "사범대학(국어교육과, 영어교육과, 교육학과)",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "제2외국어/한문"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 제2외국어/한문"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-국어, 영어: 2",
+     "sourceRows": [
+      873
+     ]
+    },
+    {
+     "id": "cnu-x-국가안보융합학부",
+     "college": "",
+     "name": "국가안보융합학부",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-국어, 영어, 사회: 2",
+     "sourceRows": [
+      874
+     ]
+    },
+    {
+     "id": "cnu-x-사회과학대학-사회학과-심리학과-사회복지학과-행정학부-제외",
+     "college": "",
+     "name": "사회과학대학(사회학과, 심리학과, 사회복지학과, 행정학부 제외)",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-국어, 영어, 사회: 2",
+     "sourceRows": [
+      875
+     ]
+    },
+    {
+     "id": "cnu-사회과학대학-사회학과",
+     "college": "사회과학대학",
+     "name": "사회학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "확률과 통계"
+      ],
+      "areas": [
+       "국어",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 사회, 확률과 통계"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-국어, 영어, 사회: 2",
+     "sourceRows": [
+      876
+     ]
+    },
+    {
+     "id": "cnu-사회과학대학-심리학과",
+     "college": "사회과학대학",
+     "name": "심리학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "확률과 통계"
+      ],
+      "areas": [
+       "국어",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 사회, 확률과 통계"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-국어, 영어, 사회: 2",
+     "sourceRows": [
+      877
+     ]
+    },
+    {
+     "id": "cnu-사회과학대학-사회복지학과",
+     "college": "사회과학대학",
+     "name": "사회복지학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "확률과 통계"
+      ],
+      "areas": [
+       "국어",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 사회, 확률과 통계"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-국어, 영어, 사회: 2",
+     "sourceRows": [
+      878
+     ]
+    },
+    {
+     "id": "cnu-사회과학대학-행정학부",
+     "college": "사회과학대학",
+     "name": "행정학부",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "확률과 통계"
+      ],
+      "areas": [
+       "국어",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 사회, 확률과 통계"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-국어, 영어, 사회: 2",
+     "sourceRows": [
+      879
+     ]
+    },
+    {
+     "id": "cnu-자연과학대학-수학과-정보통계학과-물리학과-천문우주과학과-제외-모집단위",
+     "college": "자연과학대학",
+     "name": "수학과, 정보통계학과, 물리학과, 천문우주과학과 제외 모집단위",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계"
+      ],
+      "areas": [
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-과학: 일반선택 과목 이수 후 진로선택 과목 1과목 이상",
+     "sourceRows": [
+      880
+     ]
+    },
+    {
+     "id": "cnu-자연과학대학-수학과",
+     "college": "자연과학대학",
+     "name": "수학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "기하",
+       "미적분Ⅱ"
+      ],
+      "areas": [
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 기하, 미적분Ⅱ, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-과학: 일반선택 과목 이수 후 진로선택 과목 1과목 이상",
+     "sourceRows": [
+      881
+     ]
+    },
+    {
+     "id": "cnu-자연과학대학-정보통계학과",
+     "college": "자연과학대학",
+     "name": "정보통계학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "기하",
+       "미적분Ⅱ"
+      ],
+      "areas": [
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 기하, 미적분Ⅱ, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-과학: 일반선택 과목 이수 후 진로선택 과목 1과목 이상",
+     "sourceRows": [
+      882
+     ]
+    },
+    {
+     "id": "cnu-자연과학대학-물리학과",
+     "college": "자연과학대학",
+     "name": "물리학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "기하",
+       "미적분Ⅱ"
+      ],
+      "areas": [
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 기하, 미적분Ⅱ, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-과학: 일반선택 과목 이수 후 진로선택 과목 1과목 이상",
+     "sourceRows": [
+      883
+     ]
+    },
+    {
+     "id": "cnu-자연과학대학-천문우주과학과",
+     "college": "자연과학대학",
+     "name": "천문우주과학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "미적분Ⅱ"
+      ],
+      "areas": [
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 미적분Ⅱ, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-과학: 일반선택 과목 이수 후 진로선택 과목 1과목 이상",
+     "sourceRows": [
+      884
+     ]
+    },
+    {
+     "id": "cnu-x-경상대학",
+     "college": "",
+     "name": "경상대학",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "확률과 통계"
+      ],
+      "areas": [
+       "영어"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "확률과 통계, 영어"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-영어: 2",
+     "sourceRows": [
+      885
+     ]
+    },
+    {
+     "id": "cnu-x-공과대학",
+     "college": "",
+     "name": "공과대학",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "미적분Ⅱ"
+      ],
+      "areas": [
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 미적분Ⅱ, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-과학: 일반선택 과목 이수 후 진로선택 과목 1과목 이상",
+     "sourceRows": [
+      886
+     ]
+    },
+    {
+     "id": "cnu-x-의과대학",
+     "college": "",
+     "name": "의과대학",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "기하",
+       "미적분Ⅱ",
+       "화학",
+       "생명과학",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "세포와 물질대사",
+       "생물의 유전"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 기하, 미적분Ⅱ, 화학, 생명과학, 물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전 중 2과목 이상",
+     "sourceRows": [
+      887
+     ]
+    },
+    {
+     "id": "cnu-x-약학대학",
+     "college": "",
+     "name": "약학대학",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "기하",
+       "미적분Ⅱ",
+       "화학",
+       "생명과학",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "세포와 물질대사",
+       "생물의 유전"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 기하, 미적분Ⅱ, 화학, 생명과학, 물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전 중 2과목 이상",
+     "sourceRows": [
+      888
+     ]
+    },
+    {
+     "id": "cnu-x-수의과대학",
+     "college": "",
+     "name": "수의과대학",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "기하",
+       "미적분Ⅱ",
+       "화학",
+       "생명과학",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "세포와 물질대사",
+       "생물의 유전"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 기하, 미적분Ⅱ, 화학, 생명과학, 물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전 중 2과목 이상",
+     "sourceRows": [
+      889
+     ]
+    },
+    {
+     "id": "cnu-생활과학대학-소비자학과",
+     "college": "생활과학대학",
+     "name": "소비자학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "2과목 이상",
+     "sourceRows": [
+      890
+     ]
+    },
+    {
+     "id": "cnu-생활과학대학-의류학과",
+     "college": "생활과학대학",
+     "name": "의류학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "2과목 이상",
+     "sourceRows": [
+      891
+     ]
+    },
+    {
+     "id": "cnu-생활과학대학-식품영양학과",
+     "college": "생활과학대학",
+     "name": "식품영양학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계"
+      ],
+      "areas": [
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 대수, 미적분Ⅰ, 확률과 통계, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-영어: 2과목 이상",
+     "sourceRows": [
+      892
+     ]
+    },
+    {
+     "id": "cnu-사범대학-수학교육과",
+     "college": "사범대학",
+     "name": "수학교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "기하",
+       "미적분Ⅱ"
+      ],
+      "areas": [
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 기하, 미적분Ⅱ, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-과학: 일반선택 과목 이수 후 진로(융합)선택 과목 1과목 이상",
+     "sourceRows": [
+      893
+     ]
+    },
+    {
+     "id": "cnu-사범대학-건설공학교육과",
+     "college": "사범대학",
+     "name": "건설공학교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계"
+      ],
+      "areas": [
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-과학: 일반선택 과목 이수 후 진로선택 과목 1과목 이상",
+     "sourceRows": [
+      894
+     ]
+    },
+    {
+     "id": "cnu-사범대학-기계공학교육과",
+     "college": "사범대학",
+     "name": "기계공학교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계"
+      ],
+      "areas": [
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-과학: 일반선택 과목 이수 후 진로선택 과목 1과목 이상",
+     "sourceRows": [
+      895
+     ]
+    },
+    {
+     "id": "cnu-사범대학-전기-전자-통신공학교육과",
+     "college": "사범대학",
+     "name": "전기·전자·통신공학교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계"
+      ],
+      "areas": [
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-과학: 일반선택 과목 이수 후 진로선택 과목 1과목 이상",
+     "sourceRows": [
+      896
+     ]
+    },
+    {
+     "id": "cnu-사범대학-화학공학교육과",
+     "college": "사범대학",
+     "name": "화학공학교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계"
+      ],
+      "areas": [
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-과학: 일반선택 과목 이수 후 진로선택 과목 1과목 이상",
+     "sourceRows": [
+      897
+     ]
+    },
+    {
+     "id": "cnu-사범대학-기술교육과",
+     "college": "사범대학",
+     "name": "기술교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계"
+      ],
+      "areas": [
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-과학: 일반선택 과목 이수 후 진로선택 과목 1과목 이상",
+     "sourceRows": [
+      898
+     ]
+    },
+    {
+     "id": "cnu-x-간호대학",
+     "college": "",
+     "name": "간호대학",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "생명과학",
+       "세포와 물질대사",
+       "생물의 유전"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 생명과학, 세포와 물질대사, 생물의 유전"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*세포와 물질대사, 생물의 유전 중 1과목 이상",
+     "sourceRows": [
+      899
+     ]
+    },
+    {
+     "id": "cnu-x-생명시스템과학대학",
+     "college": "",
+     "name": "생명시스템과학대학",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "미적분Ⅱ",
+       "화학",
+       "생명과학",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "세포와 물질대사",
+       "생물의 유전"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 미적분Ⅱ, 화학,생명과학, 물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전: 2과목 이상",
+     "sourceRows": [
+      900
+     ]
+    },
+    {
+     "id": "cnu-x-지식융합학부",
+     "college": "",
+     "name": "지식융합학부",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "확률과 통계"
+      ],
+      "areas": [
+       "영어"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 확률과 통계"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-영어: 2",
+     "sourceRows": [
+      901
+     ]
+    },
+    {
+     "id": "cnu-x-국제학부",
+     "college": "",
+     "name": "국제학부",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "3과목 이상",
+     "sourceRows": [
+      902
+     ]
+    },
+    {
+     "id": "cnu-x-인문사회융합학부",
+     "college": "",
+     "name": "인문사회융합학부",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "확률과 통계"
+      ],
+      "areas": [
+       "국어",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 사회(역사/도덕 포함), 확률과 통계"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-국어, 영어, 사회: 각 교과별 2과목 이상",
+     "sourceRows": [
+      903
+     ]
+    },
+    {
+     "id": "cnu-x-자연과학융합학부",
+     "college": "",
+     "name": "자연과학융합학부",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계"
+      ],
+      "areas": [
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-과학: 일반선택 과목 이수 후 진로선택 과목 1과목 이상",
+     "sourceRows": [
+      904
+     ]
+    },
+    {
+     "id": "cnu-x-공학융합학부",
+     "college": "",
+     "name": "공학융합학부",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "미적분Ⅱ"
+      ],
+      "areas": [
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 미적분Ⅱ, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-과학: 일반선택 과목 이수 후 진로선택 과목 1과목 이상",
+     "sourceRows": [
+      905
+     ]
+    },
+    {
+     "id": "cnu-영농창업인재전형-농업생명과학대학-농업경제학과",
+     "college": "영농창업인재전형 농업생명과학대학",
+     "name": "농업경제학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "확률과 통계"
+      ],
+      "areas": [
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 사회(역사/도덕 포함), 확률과 통계"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-영어, 사회: 각 교과별 2과목 이상",
+     "sourceRows": [
+      906
+     ]
+    },
+    {
+     "id": "cnu-영농창업인재전형-농업생명과학대학-원예학과",
+     "college": "영농창업인재전형 농업생명과학대학",
+     "name": "원예학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계"
+      ],
+      "areas": [
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 대수, 미적분Ⅰ, 확률과 통계, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-영어: 2과목 이상",
+     "sourceRows": [
+      907
+     ]
+    },
+    {
+     "id": "cnu-영농창업인재전형-농업생명과학대학-생물환경화학과",
+     "college": "영농창업인재전형 농업생명과학대학",
+     "name": "생물환경화학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계"
+      ],
+      "areas": [
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 대수, 미적분Ⅰ, 확률과 통계, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-영어: 2과목 이상",
+     "sourceRows": [
+      908
+     ]
+    },
+    {
+     "id": "cnu-x-농업생명과학대학-농업경제학과-진로희망자-제외",
+     "college": "",
+     "name": "농업생명과학대학(농업경제학과 진로희망자 제외)",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "기하",
+       "미적분Ⅱ"
+      ],
+      "areas": [
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 기하, 미적분Ⅱ, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "*기하, 미적분Ⅱ: 적성과 진로에 맞게 이수  -과학: 일반선택 과목 이수 후 진로선택 과목 1과목 이상",
+     "sourceRows": [
+      909
+     ]
+    },
+    {
+     "id": "cnu-농업생명과학대학-농업경제학과-진로희망자",
+     "college": "농업생명과학대학",
+     "name": "농업경제학과 진로희망자",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "확률과 통계"
+      ],
+      "areas": [
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 사회(역사/도덕 포함), 확률과 통계"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "-영어, 사회: 각 교과별 2과목 이상",
+     "sourceRows": [
+      910
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cbnu",
+   "name": "충북대학교",
+   "short": "충북대",
+   "sourceName": "충북대",
+   "area": "충북",
+   "kcueRegion": "중부권",
+   "region": "02-chungcheong",
+   "sourceId": "kcue-2028",
+   "status": "official",
+   "statusLabel": "대교협 2028 취합본 수록",
+   "units": [
+    {
+     "id": "cbnu-인문대학-국어국문학과",
+     "college": "인문대학",
+     "name": "국어국문학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 사회(역사/도덕 포함)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1040
+     ]
+    },
+    {
+     "id": "cbnu-인문대학-철학과",
+     "college": "인문대학",
+     "name": "철학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 사회(역사/도덕 포함)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1041
+     ]
+    },
+    {
+     "id": "cbnu-인문대학-사학과",
+     "college": "인문대학",
+     "name": "사학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 사회(역사/도덕 포함)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1042
+     ]
+    },
+    {
+     "id": "cbnu-인문대학-고고미술사학과",
+     "college": "인문대학",
+     "name": "고고미술사학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 사회(역사/도덕 포함)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1043
+     ]
+    },
+    {
+     "id": "cbnu-인문대학-중어중문학과",
+     "college": "인문대학",
+     "name": "중어중문학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "사회",
+       "영어",
+       "제2외국어/한문"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "사회, 영어, 제2외국어"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1044
+     ]
+    },
+    {
+     "id": "cbnu-인문대학-영어영문학과",
+     "college": "인문대학",
+     "name": "영어영문학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "사회",
+       "영어",
+       "제2외국어/한문"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "사회, 영어, 제2외국어"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1045
+     ]
+    },
+    {
+     "id": "cbnu-인문대학-독일언어문화학과",
+     "college": "인문대학",
+     "name": "독일언어문화학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "사회",
+       "영어",
+       "제2외국어/한문"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "사회, 영어, 제2외국어"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1046
+     ]
+    },
+    {
+     "id": "cbnu-인문대학-프랑스언어문화학과",
+     "college": "인문대학",
+     "name": "프랑스언어문화학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "사회",
+       "영어",
+       "제2외국어/한문"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "사회, 영어, 제2외국어"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1047
+     ]
+    },
+    {
+     "id": "cbnu-인문대학-러시아언어문화학과",
+     "college": "인문대학",
+     "name": "러시아언어문화학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "제2외국어/한문"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 제2외국어"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1048
+     ]
+    },
+    {
+     "id": "cbnu-사범대학-국어교육과",
+     "college": "사범대학",
+     "name": "국어교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 사회(역사/도덕 포함)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1049
+     ]
+    },
+    {
+     "id": "cbnu-사범대학-역사교육과",
+     "college": "사범대학",
+     "name": "역사교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 사회(역사/도덕 포함)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1050
+     ]
+    },
+    {
+     "id": "cbnu-사범대학-지리교육과",
+     "college": "사범대학",
+     "name": "지리교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 사회(역사/도덕 포함)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1051
+     ]
+    },
+    {
+     "id": "cbnu-사범대학-사회교육과",
+     "college": "사범대학",
+     "name": "사회교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 사회(역사/도덕 포함)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1052
+     ]
+    },
+    {
+     "id": "cbnu-사범대학-윤리교육과",
+     "college": "사범대학",
+     "name": "윤리교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 사회(역사/도덕 포함)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1053
+     ]
+    },
+    {
+     "id": "cbnu-사범대학-교육학과",
+     "college": "사범대학",
+     "name": "교육학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 사회(역사/도덕 포함)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1054
+     ]
+    },
+    {
+     "id": "cbnu-사범대학-영어교육과",
+     "college": "사범대학",
+     "name": "영어교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "국어"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 국어"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1055
+     ]
+    },
+    {
+     "id": "cbnu-사범대학-물리교육과",
+     "college": "사범대학",
+     "name": "물리교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1056
+     ]
+    },
+    {
+     "id": "cbnu-사범대학-화학교육과",
+     "college": "사범대학",
+     "name": "화학교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1057
+     ]
+    },
+    {
+     "id": "cbnu-사범대학-생물교육과",
+     "college": "사범대학",
+     "name": "생물교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1058
+     ]
+    },
+    {
+     "id": "cbnu-사범대학-지구과학교육과",
+     "college": "사범대학",
+     "name": "지구과학교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1059
+     ]
+    },
+    {
+     "id": "cbnu-사범대학-수학교육과",
+     "college": "사범대학",
+     "name": "수학교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1060
+     ]
+    },
+    {
+     "id": "cbnu-생활과학대학-아동복지학과",
+     "college": "생활과학대학",
+     "name": "아동복지학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 사회(역사/도덕 포함)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1061
+     ]
+    },
+    {
+     "id": "cbnu-생활과학대학-소비자학과",
+     "college": "생활과학대학",
+     "name": "소비자학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 사회(역사/도덕 포함)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1062
+     ]
+    },
+    {
+     "id": "cbnu-생활과학대학-식품영양학과",
+     "college": "생활과학대학",
+     "name": "식품영양학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1063
+     ]
+    },
+    {
+     "id": "cbnu-생활과학대학-의류학과",
+     "college": "생활과학대학",
+     "name": "의류학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "사회",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "사회(역사/도덕 포함), 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1064
+     ]
+    },
+    {
+     "id": "cbnu-생활과학대학-주거환경학과",
+     "college": "생활과학대학",
+     "name": "주거환경학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "사회",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "사회(역사/도덕 포함), 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1065
+     ]
+    },
+    {
+     "id": "cbnu-사회과학대학-사회학과",
+     "college": "사회과학대학",
+     "name": "사회학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 사회(역사/도덕 포함)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1066
+     ]
+    },
+    {
+     "id": "cbnu-사회과학대학-행정학과",
+     "college": "사회과학대학",
+     "name": "행정학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 사회(역사/도덕 포함)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1067
+     ]
+    },
+    {
+     "id": "cbnu-사회과학대학-정치외교학과",
+     "college": "사회과학대학",
+     "name": "정치외교학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 사회(역사/도덕 포함)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1068
+     ]
+    },
+    {
+     "id": "cbnu-사회과학대학-심리학과",
+     "college": "사회과학대학",
+     "name": "심리학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "수학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 수학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1069
+     ]
+    },
+    {
+     "id": "cbnu-사회과학대학-경제학과",
+     "college": "사회과학대학",
+     "name": "경제학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "수학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 수학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1070
+     ]
+    },
+    {
+     "id": "cbnu-경영대학-경영학부",
+     "college": "경영대학",
+     "name": "경영학부",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 사회(역사/도덕 포함)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1071
+     ]
+    },
+    {
+     "id": "cbnu-경영대학-국제경영학과",
+     "college": "경영대학",
+     "name": "국제경영학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 사회(역사/도덕 포함)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1072
+     ]
+    },
+    {
+     "id": "cbnu-경영대학-경영정보학과",
+     "college": "경영대학",
+     "name": "경영정보학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 사회(역사/도덕 포함)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1073
+     ]
+    },
+    {
+     "id": "cbnu-농업생명환경대학-농업경제학과",
+     "college": "농업생명환경대학",
+     "name": "농업경제학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "수학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 수학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1074
+     ]
+    },
+    {
+     "id": "cbnu-농업생명환경대학-농업경제학과-제외-모집단위",
+     "college": "농업생명환경대학",
+     "name": "농업경제학과 제외 모집단위",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1075
+     ]
+    },
+    {
+     "id": "cbnu-x-자연과학대학",
+     "college": "",
+     "name": "자연과학대학",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1076
+     ]
+    },
+    {
+     "id": "cbnu-x-공과대학",
+     "college": "",
+     "name": "공과대학",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1077
+     ]
+    },
+    {
+     "id": "cbnu-x-전자정보대학",
+     "college": "",
+     "name": "전자정보대학",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1078
+     ]
+    },
+    {
+     "id": "cbnu-x-수의과대학",
+     "college": "",
+     "name": "수의과대학",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1079
+     ]
+    },
+    {
+     "id": "cbnu-x-약학대학",
+     "college": "",
+     "name": "약학대학",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1080
+     ]
+    },
+    {
+     "id": "cbnu-x-의과대학",
+     "college": "",
+     "name": "의과대학",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1081
+     ]
+    },
+    {
+     "id": "cbnu-x-간호대학",
+     "college": "",
+     "name": "간호대학",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1082
+     ]
+    },
+    {
+     "id": "cbnu-x-창의융합대학",
+     "college": "",
+     "name": "창의융합대학",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1083
+     ]
+    }
+   ]
+  },
+  {
+   "id": "koreatech",
+   "name": "한국기술교육대학교",
+   "short": "한기대",
+   "sourceName": "한국기술교육대",
+   "area": "충남",
+   "kcueRegion": "중부권",
+   "region": "02-chungcheong",
+   "sourceId": "kcue-2028",
+   "status": "official",
+   "statusLabel": "대교협 2028 취합본 수록",
+   "units": [
+    {
+     "id": "koreatech-공합융합계열-기계공학부",
+     "college": "공합융합계열",
+     "name": "기계공학부",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1095
+     ]
+    },
+    {
+     "id": "koreatech-공합융합계열-메카트로닉스공학부",
+     "college": "공합융합계열",
+     "name": "메카트로닉스공학부",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1096
+     ]
+    },
+    {
+     "id": "koreatech-공합융합계열-디자인공학과",
+     "college": "공합융합계열",
+     "name": "디자인공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1097
+     ]
+    },
+    {
+     "id": "koreatech-공합융합계열-건축공학과",
+     "college": "공합융합계열",
+     "name": "건축공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1098
+     ]
+    },
+    {
+     "id": "koreatech-공합융합계열-에너지신소재화학공학부-에너지신소재공학전공",
+     "college": "공합융합계열 에너지신소재화학공학부",
+     "name": "에너지신소재공학전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1099
+     ]
+    },
+    {
+     "id": "koreatech-공합융합계열-에너지신소재화학공학부-화학생명공학전공",
+     "college": "공합융합계열 에너지신소재화학공학부",
+     "name": "화학생명공학전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1100
+     ]
+    },
+    {
+     "id": "koreatech-ict융합계열-전기-전자-통신공학부-전기공학전공",
+     "college": "ICT융합계열 전기·전자·통신공학부",
+     "name": "전기공학전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1101
+     ]
+    },
+    {
+     "id": "koreatech-ict융합계열-전기-전자-통신공학부-전자공학전공",
+     "college": "ICT융합계열 전기·전자·통신공학부",
+     "name": "전자공학전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1102
+     ]
+    },
+    {
+     "id": "koreatech-ict융합계열-전기-전자-통신공학부-ai정보통신공학전공",
+     "college": "ICT융합계열 전기·전자·통신공학부",
+     "name": "AI정보통신공학전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1103
+     ]
+    },
+    {
+     "id": "koreatech-ict융합계열-컴퓨터공학부-컴퓨터공학전공",
+     "college": "ICT융합계열 컴퓨터공학부",
+     "name": "컴퓨터공학전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1104
+     ]
+    },
+    {
+     "id": "koreatech-ict융합계열-컴퓨터공학부-ai-소프트웨어전공",
+     "college": "ICT융합계열 컴퓨터공학부",
+     "name": "AI․소프트웨어전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1105
+     ]
+    },
+    {
+     "id": "koreatech-사회융합계열-경영학부-융합경영전공",
+     "college": "사회융합계열 경영학부",
+     "name": "융합경영전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1106
+     ]
+    },
+    {
+     "id": "koreatech-사회융합계열-경영학부-데이터경영전공",
+     "college": "사회융합계열 경영학부",
+     "name": "데이터경영전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1107
+     ]
+    },
+    {
+     "id": "koreatech-사회융합계열-고용서비스정책학과",
+     "college": "사회융합계열",
+     "name": "고용서비스정책학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 수학, 영어, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      1108
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "MyGoal — 고교학점제·대입 목표 로드맵",
+  "short_name": "MyGoal",
+  "description": "목표 대학·학과 3곳의 핵심·권장 과목과 공통 교과를 비교하고, 2022 개정 교육과정 과목 로드맵과 고1~고3 학기별 마일스톤으로 고교 3년을 설계하는 무료 웹앱.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "id": "/mygoal/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f7f4ee",
+  "theme_color": "#f7f4ee",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "과목 로드맵",
+      "short_name": "로드맵",
+      "url": "./index.html#roadmap",
+      "description": "2022 개정 교육과정 과목 로드맵 보기"
+    },
+    {
+      "name": "제도 가이드",
+      "short_name": "가이드",
+      "url": "./guide.html",
+      "description": "5등급제·통합수능·192학점 요약"
+    }
+  ]
+}

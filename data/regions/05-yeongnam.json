@@ -1,0 +1,7835 @@
+{
+ "schemaVersion": "1.0",
+ "region": "05-yeongnam",
+ "regionName": "영남",
+ "areas": [
+  "부산",
+  "대구",
+  "경북",
+  "경남",
+  "울산"
+ ],
+ "dataVersion": "2028.1",
+ "lastUpdated": "2026-12-08",
+ "universities": [
+  {
+   "id": "knu",
+   "name": "경북대학교",
+   "short": "경북대",
+   "sourceName": "경북대",
+   "area": "대구",
+   "kcueRegion": "영남권",
+   "region": "05-yeongnam",
+   "sourceId": "kcue-2028",
+   "status": "official",
+   "statusLabel": "대교협 2028 취합본 수록",
+   "units": [
+    {
+     "id": "knu-인문대학-독어독문학과",
+     "college": "인문대학",
+     "name": "독어독문학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어"
+      ],
+      "choices": [],
+      "other": [
+       "전공 관련 제2외국어/한문 교과(군)"
+      ],
+      "text": "전공 관련 제2외국어/한문 교과(군)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1과목 이상 이수 권장",
+     "sourceRows": [
+      749
+     ]
+    },
+    {
+     "id": "knu-인문대학-중어중문학과",
+     "college": "인문대학",
+     "name": "중어중문학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어"
+      ],
+      "choices": [],
+      "other": [
+       "전공 관련 제2외국어/한문 교과(군)"
+      ],
+      "text": "전공 관련 제2외국어/한문 교과(군)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "2과목 이상(위계에 맞게) 이수 권장",
+     "sourceRows": [
+      750
+     ]
+    },
+    {
+     "id": "knu-인문대학-일어일문학과",
+     "college": "인문대학",
+     "name": "일어일문학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어"
+      ],
+      "choices": [],
+      "other": [
+       "전공 관련 제2외국어/한문 교과(군)"
+      ],
+      "text": "전공 관련 제2외국어/한문 교과(군)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "2과목 이상(위계에 맞게) 이수 권장",
+     "sourceRows": [
+      751
+     ]
+    },
+    {
+     "id": "knu-인문대학-사학과",
+     "college": "인문대학",
+     "name": "사학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "세계사",
+       "사회와 문화"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "세계사, 사회와 문화"
+     },
+     "recommended": {
+      "subjects": [
+       "동아시아 역사 기행"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "동아시아 역사기행"
+     },
+     "note": "2과목 이상(위계에 맞게) 이수 권장",
+     "sourceRows": [
+      752
+     ]
+    },
+    {
+     "id": "knu-인문대학-고고인류학과",
+     "college": "인문대학",
+     "name": "고고인류학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "세계사",
+       "사회와 문화"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "세계사, 사회와 문화"
+     },
+     "recommended": {
+      "subjects": [
+       "동아시아 역사 기행"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "동아시아 역사기행"
+     },
+     "note": "2과목 이상(위계에 맞게) 이수 권장",
+     "sourceRows": [
+      753
+     ]
+    },
+    {
+     "id": "knu-사회과학대학-전-모집단위",
+     "college": "사회과학대학",
+     "name": "전 모집단위",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "사회와 문화",
+       "세계시민과 지리",
+       "현대사회와 윤리",
+       "정치",
+       "인간과 심리"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "사회와 문화, 세계시민과 지리, 현대사회와 윤리, 정치, 인간과 심리"
+     },
+     "recommended": {
+      "subjects": [
+       "국제 관계의 이해",
+       "한국지리 탐구",
+       "도시의 미래 탐구",
+       "인문학과 윤리"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "국제관계의 이해, 한국지리 탐구, 도시의 미래 탐구, 인문학과 윤리"
+     },
+     "note": "3과목 이상(위계에 맞게) 이수 권장",
+     "sourceRows": [
+      754
+     ]
+    },
+    {
+     "id": "knu-자연과학대학-수학과",
+     "college": "자연과학대학",
+     "name": "수학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "물리학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 물리학"
+     },
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ",
+       "기하",
+       "인공지능 수학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "미적분Ⅱ, 기하, 인공지능 수학"
+     },
+     "note": "3과목 이상(위계에 맞게) 이수 권장",
+     "sourceRows": [
+      755
+     ]
+    },
+    {
+     "id": "knu-자연과학대학-통계학과",
+     "college": "자연과학대학",
+     "name": "통계학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "물리학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 물리학"
+     },
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ",
+       "기하",
+       "인공지능 수학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "미적분Ⅱ, 기하, 인공지능 수학"
+     },
+     "note": "3과목 이상(위계에 맞게) 이수 권장",
+     "sourceRows": [
+      756
+     ]
+    },
+    {
+     "id": "knu-자연과학대학-물리학과",
+     "college": "자연과학대학",
+     "name": "물리학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "물리학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 물리학"
+     },
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ",
+       "기하",
+       "인공지능 수학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "미적분Ⅱ, 기하, 인공지능 수학"
+     },
+     "note": "3과목 이상(위계에 맞게) 이수 권장",
+     "sourceRows": [
+      757
+     ]
+    },
+    {
+     "id": "knu-자연과학대학-화학과",
+     "college": "자연과학대학",
+     "name": "화학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "미적분Ⅰ",
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "미적분Ⅰ, 화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [
+       "화학 반응의 세계",
+       "세포와 물질대사",
+       "생물의 유전"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "화학 반응의 세계, 세포와 물질대사, 생물의 유전"
+     },
+     "note": "3과목 이상(위계에 맞게) 이수 권장",
+     "sourceRows": [
+      758
+     ]
+    },
+    {
+     "id": "knu-자연과학대학-생명공학부-생물학과",
+     "college": "자연과학대학",
+     "name": "생명공학부 생물학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "미적분Ⅰ",
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "미적분Ⅰ, 화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [
+       "화학 반응의 세계",
+       "세포와 물질대사",
+       "생물의 유전"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "화학 반응의 세계, 세포와 물질대사, 생물의 유전"
+     },
+     "note": "3과목 이상(위계에 맞게) 이수 권장",
+     "sourceRows": [
+      759
+     ]
+    },
+    {
+     "id": "knu-공과대학-전-모집단위",
+     "college": "공과대학",
+     "name": "전 모집단위",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "물리학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 물리학, 화학"
+     },
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ",
+       "기하",
+       "인공지능 수학",
+       "전자기와 양자",
+       "화학 반응의 세계",
+       "역학과 에너지",
+       "물질과 에너지"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "미적분Ⅱ, 기하, 인공지능 수학, 전자기와 양자, 화학 반응의 세계, 역학과 에너지, 물질과 에너지"
+     },
+     "note": "3과목 이상(위계에 맞게) 이수 권장",
+     "sourceRows": [
+      760
+     ]
+    },
+    {
+     "id": "knu-it대학-전-모집단위",
+     "college": "IT대학",
+     "name": "전 모집단위",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "물리학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 물리학, 화학"
+     },
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ",
+       "기하",
+       "역학과 에너지",
+       "전자기와 양자"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "미적분Ⅱ, 기하, 역학과 에너지, 전자기와 양자"
+     },
+     "note": "3과목 이상(위계에 맞게) 이수 권장",
+     "sourceRows": [
+      761
+     ]
+    },
+    {
+     "id": "knu-농업생명과학대학-전-모집단위-식품자원경제학과-제외",
+     "college": "농업생명과학대학",
+     "name": "전 모집단위 (식품자원경제학과 제외)",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "물리학",
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 물리학, 화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ",
+       "화학 반응의 세계",
+       "세포와 물질대사",
+       "생물의 유전",
+       "물질과 에너지"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "미적분Ⅱ, 화학 반응의 세계, 세포와 물질대사, 생물의 유전, 물질과 에너지"
+     },
+     "note": "3과목 이상(위계에 맞게) 이수 권장",
+     "sourceRows": [
+      762
+     ]
+    },
+    {
+     "id": "knu-농업생명과학대학-식품자원경제학과",
+     "college": "농업생명과학대학",
+     "name": "식품자원경제학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "미적분Ⅰ",
+       "확률과 통계"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "미적분Ⅰ, 확률과 통계"
+     },
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ",
+       "경제 수학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "미적분Ⅱ, 경제수학"
+     },
+     "note": "3과목 이상(위계에 맞게) 이수 권장",
+     "sourceRows": [
+      763
+     ]
+    },
+    {
+     "id": "knu-사범대학-전-모집단위",
+     "college": "사범대학",
+     "name": "전 모집단위",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [
+       "군",
+       "국어 교과  일반선택 과목, 진로선택 과목)"
+      ],
+      "text": "학과별 특성에 맞는 교과목(예-국어교육과: 국어 교과[군] 일반선택 과목, 진로선택 과목)"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "3과목 이상(위계에 맞게) 이수 권장",
+     "sourceRows": [
+      764
+     ]
+    },
+    {
+     "id": "knu-의과대학-전-모집단위",
+     "college": "의과대학",
+     "name": "전 모집단위",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "물리학",
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 물리학, 화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ",
+       "화학 반응의 세계",
+       "물질과 에너지",
+       "세포와 물질대사",
+       "생물의 유전"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "미적분Ⅱ, 화학 반응의 세계, 물질과 에너지, 세포와 물질대사, 생물의 유전"
+     },
+     "note": "3과목 이상(위계에 맞게) 이수 권장",
+     "sourceRows": [
+      765
+     ]
+    },
+    {
+     "id": "knu-치과대학-전-모집단위",
+     "college": "치과대학",
+     "name": "전 모집단위",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "물리학",
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 물리학, 화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ",
+       "화학 반응의 세계",
+       "물질과 에너지",
+       "세포와 물질대사",
+       "생물의 유전"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "미적분Ⅱ, 화학 반응의 세계, 물질과 에너지, 세포와 물질대사, 생물의 유전"
+     },
+     "note": "3과목 이상(위계에 맞게) 이수 권장",
+     "sourceRows": [
+      766
+     ]
+    },
+    {
+     "id": "knu-수의과대학-전-모집단위",
+     "college": "수의과대학",
+     "name": "전 모집단위",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "물리학",
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 물리학, 화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ",
+       "화학 반응의 세계",
+       "물질과 에너지",
+       "세포와 물질대사",
+       "생물의 유전"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "미적분Ⅱ, 화학 반응의 세계, 물질과 에너지, 세포와 물질대사, 생물의 유전"
+     },
+     "note": "3과목 이상(위계에 맞게) 이수 권장",
+     "sourceRows": [
+      767
+     ]
+    },
+    {
+     "id": "knu-약학대학-전-모집단위",
+     "college": "약학대학",
+     "name": "전 모집단위",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "물리학",
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 물리학, 화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ",
+       "화학 반응의 세계",
+       "물질과 에너지",
+       "세포와 물질대사",
+       "생물의 유전"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "미적분Ⅱ, 화학 반응의 세계, 물질과 에너지, 세포와 물질대사, 생물의 유전"
+     },
+     "note": "3과목 이상(위계에 맞게) 이수 권장",
+     "sourceRows": [
+      768
+     ]
+    },
+    {
+     "id": "knu-생활과학대학-식품영양학과",
+     "college": "생활과학대학",
+     "name": "식품영양학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "생명과학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "생명과학, 화학"
+     },
+     "recommended": {
+      "subjects": [
+       "세포와 물질대사",
+       "생물의 유전",
+       "물질과 에너지",
+       "화학 반응의 세계"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "세포와 물질대사, 생물의 유전, 물질과 에너지, 화학 반응의 세계"
+     },
+     "note": "3과목 이상(위계에 맞게) 이수 권장",
+     "sourceRows": [
+      769
+     ]
+    },
+    {
+     "id": "knu-간호대학-간호학과",
+     "college": "간호대학",
+     "name": "간호학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "생명과학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "생명과학, 화학"
+     },
+     "recommended": {
+      "subjects": [
+       "세포와 물질대사",
+       "생물의 유전",
+       "화학 반응의 세계"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "세포와 물질대사, 생물의 유전, 화학 반응의 세계"
+     },
+     "note": "3과목 이상(위계에 맞게) 이수 권장",
+     "sourceRows": [
+      770
+     ]
+    },
+    {
+     "id": "knu-생태환경대학-전-모집단위",
+     "college": "생태환경대학",
+     "name": "전 모집단위",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "생명과학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "생명과학, 화학"
+     },
+     "recommended": {
+      "subjects": [
+       "세포와 물질대사",
+       "생물의 유전"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "세포와 물질대사, 생물의 유전"
+     },
+     "note": "2과목 이상(위계에 맞게) 이수 권장",
+     "sourceRows": [
+      771
+     ]
+    },
+    {
+     "id": "knu-과학기술대학-전-모집단위-치위생-식품외식산업학과-제외",
+     "college": "과학기술대학",
+     "name": "전 모집단위 (치위생/식품외식산업학과 제외)",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "물리학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "대수, 미적분Ⅰ, 확률과 통계, 물리학, 화학"
+     },
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ",
+       "기하",
+       "인공지능 수학",
+       "역학과 에너지",
+       "전자기와 양자",
+       "물질과 에너지",
+       "화학 반응의 세계"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "미적분Ⅱ, 기하, 인공지능 수학, 역학과 에너지, 전자기와 양자, 물질과 에너지, 화학 반응의 세계"
+     },
+     "note": "2과목 이상(위계에 맞게) 이수 권장",
+     "sourceRows": [
+      772
+     ]
+    },
+    {
+     "id": "knu-과학기술대학-치위생학과",
+     "college": "과학기술대학",
+     "name": "치위생학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [
+       "세포와 물질대사",
+       "생물의 유전"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "세포와 물질대사, 생물의 유전"
+     },
+     "note": "2과목 이상(위계에 맞게) 이수 권장",
+     "sourceRows": [
+      773
+     ]
+    },
+    {
+     "id": "knu-과학기술대학-식품외식산업학과",
+     "college": "과학기술대학",
+     "name": "식품외식산업학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [
+       "세포와 물질대사",
+       "생물의 유전"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "세포와 물질대사, 생물의 유전"
+     },
+     "note": "2과목 이상(위계에 맞게) 이수 권장",
+     "sourceRows": [
+      774
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gwnu",
+   "name": "경상국립대학교",
+   "short": "경상국립대",
+   "area": "경남",
+   "kcueRegion": "",
+   "region": "05-yeongnam",
+   "sourceId": "",
+   "status": "unverified",
+   "statusLabel": "자료 미확인",
+   "units": [],
+   "dataNote": "2028 권장과목 공개 자료를 이 앱에서 확인하지 못했습니다. 입학처 공지를 확인하세요."
+  },
+  {
+   "id": "kyungsung",
+   "name": "경성대학교",
+   "short": "경성대",
+   "sourceName": "경성대학교",
+   "area": "부산",
+   "kcueRegion": "영남권",
+   "region": "05-yeongnam",
+   "sourceId": "kcue-2028",
+   "status": "official",
+   "statusLabel": "대교협 2028 취합본 수록",
+   "units": [
+    {
+     "id": "kyungsung-전체-전-모집단위-약학과-제외",
+     "college": "전체",
+     "name": "전 모집단위(약학과 제외)",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [
+       "전 과목"
+      ],
+      "text": "전 과목"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "진로와 적성에 따라 과목 선택 이수 권장",
+     "sourceRows": [
+      632
+     ]
+    },
+    {
+     "id": "kyungsung-자연-약학과",
+     "college": "자연",
+     "name": "약학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [],
+      "choices": [
+       {
+        "pick": 1,
+        "from": [
+         "화학",
+         "생명과학"
+        ]
+       }
+      ],
+      "other": [],
+      "text": "화학 또는 생명과학"
+     },
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ",
+       "기하"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "미적분Ⅱ, 기하"
+     },
+     "note": "과학 진로선택 3과목 이상 이수 권장",
+     "sourceRows": [
+      633
+     ]
+    }
+   ]
+  },
+  {
+   "id": "donga",
+   "name": "동아대학교",
+   "short": "동아대",
+   "sourceName": "동아대",
+   "area": "부산",
+   "kcueRegion": "영남권",
+   "region": "05-yeongnam",
+   "sourceId": "kcue-2028",
+   "status": "official",
+   "statusLabel": "대교협 2028 취합본 수록",
+   "units": [
+    {
+     "id": "donga-인문과학대학-철학생명의료윤리학과",
+     "college": "인문과학대학",
+     "name": "철학생명의료윤리학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      634
+     ]
+    },
+    {
+     "id": "donga-인문과학대학-한국어문학과",
+     "college": "인문과학대학",
+     "name": "한국어문학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      635
+     ]
+    },
+    {
+     "id": "donga-인문과학대학-역사고고미술사학과",
+     "college": "인문과학대학",
+     "name": "역사고고미술사학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      636
+     ]
+    },
+    {
+     "id": "donga-인문과학대학-교육학과",
+     "college": "인문과학대학",
+     "name": "교육학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      637
+     ]
+    },
+    {
+     "id": "donga-인문과학대학-아동학과",
+     "college": "인문과학대학",
+     "name": "아동학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      638
+     ]
+    },
+    {
+     "id": "donga-자연과학대학-정보수학과",
+     "college": "자연과학대학",
+     "name": "정보수학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      639
+     ]
+    },
+    {
+     "id": "donga-자연과학대학-화학과",
+     "college": "자연과학대학",
+     "name": "화학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      640
+     ]
+    },
+    {
+     "id": "donga-자연과학대학-반도체학과",
+     "college": "자연과학대학",
+     "name": "반도체학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      641
+     ]
+    },
+    {
+     "id": "donga-자연과학대학-바이오메디컬학과",
+     "college": "자연과학대학",
+     "name": "바이오메디컬학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      642
+     ]
+    },
+    {
+     "id": "donga-사회과학대학-정치-사회학부-정치외교학전공",
+     "college": "사회과학대학",
+     "name": "정치·사회학부 정치외교학전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      643
+     ]
+    },
+    {
+     "id": "donga-사회과학대학-정치-사회학부-사회학전공",
+     "college": "사회과학대학",
+     "name": "정치·사회학부 사회학전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      644
+     ]
+    },
+    {
+     "id": "donga-사회과학대학-행정학과",
+     "college": "사회과학대학",
+     "name": "행정학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      645
+     ]
+    },
+    {
+     "id": "donga-사회과학대학-사회복지학과",
+     "college": "사회과학대학",
+     "name": "사회복지학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      646
+     ]
+    },
+    {
+     "id": "donga-사회과학대학-미디어커뮤니케이션학과",
+     "college": "사회과학대학",
+     "name": "미디어커뮤니케이션학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      647
+     ]
+    },
+    {
+     "id": "donga-사회과학대학-경찰학과",
+     "college": "사회과학대학",
+     "name": "경찰학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      648
+     ]
+    },
+    {
+     "id": "donga-사회과학대학-경제학과",
+     "college": "사회과학대학",
+     "name": "경제학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "수학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 수학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      649
+     ]
+    },
+    {
+     "id": "donga-경영대학-경영학과",
+     "college": "경영대학",
+     "name": "경영학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "수학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 수학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      650
+     ]
+    },
+    {
+     "id": "donga-경영대학-경영정보학과",
+     "college": "경영대학",
+     "name": "경영정보학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "수학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 수학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      651
+     ]
+    },
+    {
+     "id": "donga-경영대학-국제무역학과",
+     "college": "경영대학",
+     "name": "국제무역학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      652
+     ]
+    },
+    {
+     "id": "donga-경영대학-관광경영학과",
+     "college": "경영대학",
+     "name": "관광경영학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "수학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 수학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      653
+     ]
+    },
+    {
+     "id": "donga-경영대학-금융학과",
+     "college": "경영대학",
+     "name": "금융학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "수학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 수학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      654
+     ]
+    },
+    {
+     "id": "donga-경영대학-지식서비스경영학과",
+     "college": "경영대학",
+     "name": "지식서비스경영학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "수학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 수학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      655
+     ]
+    },
+    {
+     "id": "donga-생명자원과학대학-바이오소재공학과",
+     "college": "생명자원과학대학",
+     "name": "바이오소재공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      656
+     ]
+    },
+    {
+     "id": "donga-생명자원과학대학-응용생물공학과",
+     "college": "생명자원과학대학",
+     "name": "응용생물공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      657
+     ]
+    },
+    {
+     "id": "donga-생명자원과학대학-식품생명공학과",
+     "college": "생명자원과학대학",
+     "name": "식품생명공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      658
+     ]
+    },
+    {
+     "id": "donga-생명자원과학대학-스마트그린자원학과",
+     "college": "생명자원과학대학",
+     "name": "스마트그린자원학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      659
+     ]
+    },
+    {
+     "id": "donga-공과대학-건설시스템공학과",
+     "college": "공과대학",
+     "name": "건설시스템공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "수학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 수학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      660
+     ]
+    },
+    {
+     "id": "donga-공과대학-건축공학과",
+     "college": "공과대학",
+     "name": "건축공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "수학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 수학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      661
+     ]
+    },
+    {
+     "id": "donga-공과대학-전기공학과",
+     "college": "공과대학",
+     "name": "전기공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      662
+     ]
+    },
+    {
+     "id": "donga-공과대학-기계공학과",
+     "college": "공과대학",
+     "name": "기계공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      663
+     ]
+    },
+    {
+     "id": "donga-공과대학-신소재공학과",
+     "college": "공과대학",
+     "name": "신소재공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      664
+     ]
+    },
+    {
+     "id": "donga-공과대학-환경-에너지공학부-미래에너지공학전공",
+     "college": "공과대학",
+     "name": "환경·에너지공학부 미래에너지공학전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      665
+     ]
+    },
+    {
+     "id": "donga-공과대학-전자공학과",
+     "college": "공과대학",
+     "name": "전자공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      666
+     ]
+    },
+    {
+     "id": "donga-공과대학-산업경영공학과",
+     "college": "공과대학",
+     "name": "산업경영공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      667
+     ]
+    },
+    {
+     "id": "donga-공과대학-조선해양공학과",
+     "college": "공과대학",
+     "name": "조선해양공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      668
+     ]
+    },
+    {
+     "id": "donga-공과대학-도시공학과",
+     "college": "공과대학",
+     "name": "도시공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      669
+     ]
+    },
+    {
+     "id": "donga-공과대학-환경-에너지공학부-환경안전전공",
+     "college": "공과대학",
+     "name": "환경·에너지공학부 환경안전전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      670
+     ]
+    },
+    {
+     "id": "donga-공과대학-화학공학과",
+     "college": "공과대학",
+     "name": "화학공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      671
+     ]
+    },
+    {
+     "id": "donga-디자인환경대학-건축학과",
+     "college": "디자인환경대학",
+     "name": "건축학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "수학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 수학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      672
+     ]
+    },
+    {
+     "id": "donga-디자인환경대학-산업디자인학과",
+     "college": "디자인환경대학",
+     "name": "산업디자인학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      673
+     ]
+    },
+    {
+     "id": "donga-디자인환경대학-패션디자인학과",
+     "college": "디자인환경대학",
+     "name": "패션디자인학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "수학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 수학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      674
+     ]
+    },
+    {
+     "id": "donga-디자인환경대학-조경학과",
+     "college": "디자인환경대학",
+     "name": "조경학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      675
+     ]
+    },
+    {
+     "id": "donga-예술체육대학-체육학과",
+     "college": "예술체육대학",
+     "name": "체육학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      676
+     ]
+    },
+    {
+     "id": "donga-예술체육대학-미술학과",
+     "college": "예술체육대학",
+     "name": "미술학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      677
+     ]
+    },
+    {
+     "id": "donga-예술체육대학-음악학과-신규",
+     "college": "예술체육대학",
+     "name": "음악학과(신규)",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      678
+     ]
+    },
+    {
+     "id": "donga-예술체육대학-태권도학과-신규",
+     "college": "예술체육대학",
+     "name": "태권도학과(신규)",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "수학",
+       "사회",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 수학, 사회, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      679
+     ]
+    },
+    {
+     "id": "donga-건강과학대학-식품영양학과",
+     "college": "건강과학대학",
+     "name": "식품영양학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      680
+     ]
+    },
+    {
+     "id": "donga-건강과학대학-의약생명공학과",
+     "college": "건강과학대학",
+     "name": "의약생명공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      681
+     ]
+    },
+    {
+     "id": "donga-건강과학대학-건강관리학과",
+     "college": "건강과학대학",
+     "name": "건강관리학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      682
+     ]
+    },
+    {
+     "id": "donga-건강과학대학-작업치료학과",
+     "college": "건강과학대학",
+     "name": "작업치료학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      683
+     ]
+    },
+    {
+     "id": "donga-의과대학-의예과",
+     "college": "의과대학",
+     "name": "의예과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      684
+     ]
+    },
+    {
+     "id": "donga-국제대학-글로벌비즈니스학과",
+     "college": "국제대학",
+     "name": "글로벌비즈니스학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "수학",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 수학, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      685
+     ]
+    },
+    {
+     "id": "donga-국제대학-영미학과",
+     "college": "국제대학",
+     "name": "영미학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      686
+     ]
+    },
+    {
+     "id": "donga-국제대학-중국학과",
+     "college": "국제대학",
+     "name": "중국학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      687
+     ]
+    },
+    {
+     "id": "donga-국제대학-일본학과",
+     "college": "국제대학",
+     "name": "일본학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      688
+     ]
+    },
+    {
+     "id": "donga-소프트웨어대학-컴퓨터공학과",
+     "college": "소프트웨어대학",
+     "name": "컴퓨터공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      689
+     ]
+    },
+    {
+     "id": "donga-소프트웨어대학-ai학과",
+     "college": "소프트웨어대학",
+     "name": "AI학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "영어",
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "영어, 수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      690
+     ]
+    },
+    {
+     "id": "donga-간호대학-간호학과",
+     "college": "간호대학",
+     "name": "간호학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 수학, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      691
+     ]
+    },
+    {
+     "id": "donga-석당인재학부-석당인재학부",
+     "college": "석당인재학부",
+     "name": "석당인재학부",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "수학",
+       "사회"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 수학, 사회"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      692
+     ]
+    },
+    {
+     "id": "donga-융합대학-자유전공학부-신규",
+     "college": "융합대학",
+     "name": "자유전공학부(신규)",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "영어",
+       "수학",
+       "사회",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "국어, 영어, 수학, 사회, 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      693
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pknu",
+   "name": "부경대학교",
+   "short": "부경대",
+   "area": "부산",
+   "kcueRegion": "",
+   "region": "05-yeongnam",
+   "sourceId": "",
+   "status": "unverified",
+   "statusLabel": "자료 미확인",
+   "units": [],
+   "dataNote": "2028 권장과목 공개 자료를 이 앱에서 확인하지 못했습니다. 입학처 공지를 확인하세요."
+  },
+  {
+   "id": "pusan",
+   "name": "부산대학교",
+   "short": "부산대",
+   "sourceName": "부산대",
+   "area": "부산",
+   "kcueRegion": "영남권",
+   "region": "05-yeongnam",
+   "sourceId": "kcue-2028",
+   "status": "official",
+   "statusLabel": "대교협 2028 취합본 수록",
+   "units": [
+    {
+     "id": "pusan-경제통상대학-경제학부",
+     "college": "경제통상대학",
+     "name": "경제학부",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "확률과 통계",
+       "미적분Ⅰ",
+       "미적분Ⅱ"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "확률과 통계, 미적분Ⅰ, 미적분Ⅱ"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 중, 1과목 이상 이수",
+     "sourceRows": [
+      694
+     ]
+    },
+    {
+     "id": "pusan-경영대학-경영학과",
+     "college": "경영대학",
+     "name": "경영학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "확률과 통계",
+       "미적분Ⅰ",
+       "미적분Ⅱ"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "확률과 통계, 미적분Ⅰ, 미적분Ⅱ"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 중, 1과목 이상 이수",
+     "sourceRows": [
+      695
+     ]
+    },
+    {
+     "id": "pusan-자연과학대학-수학과",
+     "college": "자연과학대학",
+     "name": "수학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "확률과 통계",
+       "기하",
+       "미적분Ⅱ"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "확률과 통계, 기하, 미적분Ⅱ"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 중, 2과목 이상 이수",
+     "sourceRows": [
+      696
+     ]
+    },
+    {
+     "id": "pusan-자연과학대학-통계학과",
+     "college": "자연과학대학",
+     "name": "통계학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "확률과 통계",
+       "기하",
+       "미적분Ⅱ"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "확률과 통계, 기하, 미적분Ⅱ"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      697
+     ]
+    },
+    {
+     "id": "pusan-자연과학대학-화학과",
+     "college": "자연과학대학",
+     "name": "화학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수 -화학 관련 과목: 화학, 물질과 에너지, 화학 반응의 세계 -생명과학 관련 과목: 생명과학, 세포와 물질대사, 생물의 유전",
+     "sourceRows": [
+      698
+     ]
+    },
+    {
+     "id": "pusan-자연과학대학-생명과학과",
+     "college": "자연과학대학",
+     "name": "생명과학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수 -화학 관련 과목: 화학, 물질과 에너지, 화학 반응의 세계 -생명과학 관련 과목: 생명과학, 세포와 물질대사, 생물의 유전",
+     "sourceRows": [
+      699
+     ]
+    },
+    {
+     "id": "pusan-자연과학대학-미생물학과",
+     "college": "자연과학대학",
+     "name": "미생물학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수 -화학 관련 과목: 화학, 물질과 에너지, 화학 반응의 세계 -생명과학 관련 과목: 생명과학, 세포와 물질대사, 생물의 유전",
+     "sourceRows": [
+      700
+     ]
+    },
+    {
+     "id": "pusan-자연과학대학-분자생물학과",
+     "college": "자연과학대학",
+     "name": "분자생물학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수 -화학 관련 과목: 화학, 물질과 에너지, 화학 반응의 세계 -생명과학 관련 과목: 생명과학, 세포와 물질대사, 생물의 유전",
+     "sourceRows": [
+      701
+     ]
+    },
+    {
+     "id": "pusan-자연과학대학-물리학과",
+     "college": "자연과학대학",
+     "name": "물리학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "기하",
+       "미적분Ⅱ",
+       "물리학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "기하, 미적분Ⅱ, 물리학, 화학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "기하, 미적분Ⅱ 중 1과목 이상 이수,  물리학, 화학 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      702
+     ]
+    },
+    {
+     "id": "pusan-자연과학대학-지질환경과학과",
+     "college": "자연과학대학",
+     "name": "지질환경과학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "물리학",
+       "지구과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "물리학, 지구과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 관련 일반선택 과목 및 진로선택 과목 중 1과목 이상 이수 -물리학 관련 과목: 물리학, 역학과 에너지, 전자기와 양자 -지구과학 관련 과목: 지구과학, 지구시스템과학, 행성우주과학",
+     "sourceRows": [
+      703
+     ]
+    },
+    {
+     "id": "pusan-자연과학대학-해양학과",
+     "college": "자연과학대학",
+     "name": "해양학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "물리학",
+       "지구과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "물리학, 지구과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 관련 일반선택 과목 및 진로선택 과목 중 1과목 이상 이수 -물리학 관련 과목: 물리학, 역학과 에너지, 전자기와 양자 -지구과학 관련 과목: 지구과학, 지구시스템과학, 행성우주과학",
+     "sourceRows": [
+      704
+     ]
+    },
+    {
+     "id": "pusan-자연과학대학-대기환경과학과",
+     "college": "자연과학대학",
+     "name": "대기환경과학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "물리학",
+       "지구과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "물리학, 지구과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 관련 일반선택 과목 및 진로선택 과목 중 1과목 이상 이수 -물리학 관련 과목: 물리학, 역학과 에너지, 전자기와 양자 -지구과학 관련 과목: 지구과학, 지구시스템과학, 행성우주과학",
+     "sourceRows": [
+      705
+     ]
+    },
+    {
+     "id": "pusan-공과대학-산업공학과",
+     "college": "공과대학",
+     "name": "산업공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "확률과 통계",
+       "기하",
+       "미적분Ⅱ"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "확률과 통계, 기하, 미적분Ⅱ"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 중 2과목 이상 이수",
+     "sourceRows": [
+      706
+     ]
+    },
+    {
+     "id": "pusan-공과대학-기계공학부",
+     "college": "공과대학",
+     "name": "기계공학부",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "기하",
+       "미적분Ⅱ",
+       "물리학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "기하, 미적분Ⅱ, 물리학, 화학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "기하, 미적분Ⅱ 중 1과목 이상 이수,  물리학, 화학 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      707
+     ]
+    },
+    {
+     "id": "pusan-공과대학-고분자공학과",
+     "college": "공과대학",
+     "name": "고분자공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "기하",
+       "미적분Ⅱ",
+       "물리학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "기하, 미적분Ⅱ, 물리학, 화학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "기하, 미적분Ⅱ 중 1과목 이상 이수,  물리학, 화학 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      708
+     ]
+    },
+    {
+     "id": "pusan-공과대학-유기소재시스템공학과",
+     "college": "공과대학",
+     "name": "유기소재시스템공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "기하",
+       "미적분Ⅱ",
+       "물리학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "기하, 미적분Ⅱ, 물리학, 화학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "기하, 미적분Ⅱ 중 1과목 이상 이수,  물리학, 화학 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      709
+     ]
+    },
+    {
+     "id": "pusan-공과대학-화공생명공학과",
+     "college": "공과대학",
+     "name": "화공생명공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "기하",
+       "미적분Ⅱ",
+       "물리학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "기하, 미적분Ⅱ, 물리학, 화학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "기하, 미적분Ⅱ 중 1과목 이상 이수,  물리학, 화학 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      710
+     ]
+    },
+    {
+     "id": "pusan-공과대학-환경공학과",
+     "college": "공과대학",
+     "name": "환경공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "기하",
+       "미적분Ⅱ",
+       "물리학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "기하, 미적분Ⅱ, 물리학, 화학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "기하, 미적분Ⅱ 중 1과목 이상 이수,  물리학, 화학 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      711
+     ]
+    },
+    {
+     "id": "pusan-공과대학-재료공학부",
+     "college": "공과대학",
+     "name": "재료공학부",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "기하",
+       "미적분Ⅱ",
+       "물리학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "기하, 미적분Ⅱ, 물리학, 화학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "기하, 미적분Ⅱ 중 1과목 이상 이수,  물리학, 화학 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      712
+     ]
+    },
+    {
+     "id": "pusan-공과대학-전기전자공학부-전기공학전공",
+     "college": "공과대학",
+     "name": "전기전자공학부 전기공학전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "기하",
+       "미적분Ⅱ",
+       "물리학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "기하, 미적분Ⅱ, 물리학, 화학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "기하, 미적분Ⅱ 중 1과목 이상 이수,  물리학, 화학 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      713
+     ]
+    },
+    {
+     "id": "pusan-공과대학-전기전자공학부-전자공학전공",
+     "college": "공과대학",
+     "name": "전기전자공학부 전자공학전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "기하",
+       "미적분Ⅱ",
+       "물리학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "기하, 미적분Ⅱ, 물리학, 화학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "기하, 미적분Ⅱ 중 1과목 이상 이수,  물리학, 화학 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      714
+     ]
+    },
+    {
+     "id": "pusan-공과대학-전기전자공학부-반도체공학전공",
+     "college": "공과대학",
+     "name": "전기전자공학부 반도체공학전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "기하",
+       "미적분Ⅱ",
+       "물리학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "기하, 미적분Ⅱ, 물리학, 화학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "기하, 미적분Ⅱ 중 1과목 이상 이수,  물리학, 화학 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      715
+     ]
+    },
+    {
+     "id": "pusan-공과대학-건축공학과",
+     "college": "공과대학",
+     "name": "건축공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "기하",
+       "미적분Ⅱ",
+       "물리학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "기하, 미적분Ⅱ, 물리학, 화학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "기하, 미적분Ⅱ 중 1과목 이상 이수,  물리학, 화학 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      716
+     ]
+    },
+    {
+     "id": "pusan-공과대학-사회기반시스템공학과",
+     "college": "공과대학",
+     "name": "사회기반시스템공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "기하",
+       "미적분Ⅱ",
+       "물리학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "기하, 미적분Ⅱ, 물리학, 화학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "기하, 미적분Ⅱ 중 1과목 이상 이수,  물리학, 화학 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      717
+     ]
+    },
+    {
+     "id": "pusan-공과대학-항공우주공학과",
+     "college": "공과대학",
+     "name": "항공우주공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "기하",
+       "미적분Ⅱ",
+       "물리학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "기하, 미적분Ⅱ, 물리학, 화학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "기하, 미적분Ⅱ 중 1과목 이상 이수,  물리학, 화학 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      718
+     ]
+    },
+    {
+     "id": "pusan-공과대학-조선-해양공학과",
+     "college": "공과대학",
+     "name": "조선·해양공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "기하",
+       "미적분Ⅱ",
+       "물리학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "기하, 미적분Ⅱ, 물리학, 화학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "기하, 미적분Ⅱ 중 1과목 이상 이수,  물리학, 화학 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      719
+     ]
+    },
+    {
+     "id": "pusan-공과대학-첨단it자율전공",
+     "college": "공과대학",
+     "name": "첨단IT자율전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "기하",
+       "미적분Ⅱ",
+       "물리학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "기하, 미적분Ⅱ, 물리학, 화학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "기하, 미적분Ⅱ 중 1과목 이상 이수,  물리학, 화학 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      720
+     ]
+    },
+    {
+     "id": "pusan-공과대학-첨단소재자율전공",
+     "college": "공과대학",
+     "name": "첨단소재자율전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "기하",
+       "미적분Ⅱ",
+       "물리학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "기하, 미적분Ⅱ, 물리학, 화학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "기하, 미적분Ⅱ 중 1과목 이상 이수,  물리학, 화학 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      721
+     ]
+    },
+    {
+     "id": "pusan-공과대학-첨단모빌리티자율전공",
+     "college": "공과대학",
+     "name": "첨단모빌리티자율전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "기하",
+       "미적분Ⅱ",
+       "물리학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "기하, 미적분Ⅱ, 물리학, 화학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "기하, 미적분Ⅱ 중 1과목 이상 이수,  물리학, 화학 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      722
+     ]
+    },
+    {
+     "id": "pusan-공과대학-수학교육과",
+     "college": "공과대학",
+     "name": "수학교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "확률과 통계",
+       "기하",
+       "미적분Ⅱ"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "확률과 통계, 기하, 미적분Ⅱ"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 중 2과목 이상 이수",
+     "sourceRows": [
+      723
+     ]
+    },
+    {
+     "id": "pusan-공과대학-it응용공학과",
+     "college": "공과대학",
+     "name": "IT응용공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "확률과 통계",
+       "기하",
+       "미적분Ⅱ"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "확률과 통계, 기하, 미적분Ⅱ"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 중 2과목 이상 이수",
+     "sourceRows": [
+      724
+     ]
+    },
+    {
+     "id": "pusan-공과대학-정보컴퓨터공학부-검퓨터공학전공",
+     "college": "공과대학",
+     "name": "정보컴퓨터공학부 검퓨터공학전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "확률과 통계",
+       "기하",
+       "미적분Ⅱ"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "확률과 통계, 기하, 미적분Ⅱ"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 중 2과목 이상 이수",
+     "sourceRows": [
+      725
+     ]
+    },
+    {
+     "id": "pusan-공과대학-정보컴퓨터공학부-인공지능전공",
+     "college": "공과대학",
+     "name": "정보컴퓨터공학부 인공지능전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "확률과 통계",
+       "기하",
+       "미적분Ⅱ"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "확률과 통계, 기하, 미적분Ⅱ"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 중 2과목 이상 이수",
+     "sourceRows": [
+      726
+     ]
+    },
+    {
+     "id": "pusan-공과대학-정보컴퓨터공학부-디자인테크놀로지전공",
+     "college": "공과대학",
+     "name": "정보컴퓨터공학부 디자인테크놀로지전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "확률과 통계",
+       "기하",
+       "미적분Ⅱ"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "확률과 통계, 기하, 미적분Ⅱ"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 중 2과목 이상 이수",
+     "sourceRows": [
+      727
+     ]
+    },
+    {
+     "id": "pusan-사범대학-생물교육과",
+     "college": "사범대학",
+     "name": "생물교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      728
+     ]
+    },
+    {
+     "id": "pusan-사범대학-수학교육과",
+     "college": "사범대학",
+     "name": "수학교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "확률과 통계",
+       "기하",
+       "미적분Ⅱ"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "확률과 통계, 기하, 미적분Ⅱ"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 중 2과목 이상 이수",
+     "sourceRows": [
+      729
+     ]
+    },
+    {
+     "id": "pusan-사범대학-물리교육과",
+     "college": "사범대학",
+     "name": "물리교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "기하",
+       "미적분Ⅱ",
+       "물리학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "기하, 미적분Ⅱ, 물리학, 화학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "기하, 미적분Ⅱ 중 1과목 이상 이수, 물리학, 화학 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      730
+     ]
+    },
+    {
+     "id": "pusan-사범대학-화학교육과",
+     "college": "사범대학",
+     "name": "화학교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "기하",
+       "미적분Ⅱ",
+       "물리학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "기하, 미적분Ⅱ, 물리학, 화학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "기하, 미적분Ⅱ 중 1과목 이상 이수, 물리학, 화학 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      731
+     ]
+    },
+    {
+     "id": "pusan-사범대학-지구과학교육과",
+     "college": "사범대학",
+     "name": "지구과학교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "물리학",
+       "지구과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "물리학, 지구과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 관련 일반선택 과목 및 진로선택 과목 중 1과목 이상 이수",
+     "sourceRows": [
+      732
+     ]
+    },
+    {
+     "id": "pusan-생활과학대학-식품영양학과",
+     "college": "생활과학대학",
+     "name": "식품영양학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수 -화학 관련 과목: 화학, 물질과 에너지, 화학 반응의 세계 -생명과학 관련 과목: 생명과학, 세포와 물질대사, 생물의 유전",
+     "sourceRows": [
+      733
+     ]
+    },
+    {
+     "id": "pusan-생명자원과학대학-원예생명과학과",
+     "college": "생명자원과학대학",
+     "name": "원예생명과학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수 -화학 관련 과목: 화학, 물질과 에너지, 화학 반응의 세계 -생명과학 관련 과목: 생명과학, 세포와 물질대사, 생물의 유전",
+     "sourceRows": [
+      734
+     ]
+    },
+    {
+     "id": "pusan-생명자원과학대학-식품공학과",
+     "college": "생명자원과학대학",
+     "name": "식품공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수 -화학 관련 과목: 화학, 물질과 에너지, 화학 반응의 세계 -생명과학 관련 과목: 생명과학, 세포와 물질대사, 생물의 유전",
+     "sourceRows": [
+      735
+     ]
+    },
+    {
+     "id": "pusan-생명자원과학대학-생명환경화학과",
+     "college": "생명자원과학대학",
+     "name": "생명환경화학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수 -화학 관련 과목: 화학, 물질과 에너지, 화학 반응의 세계 -생명과학 관련 과목: 생명과학, 세포와 물질대사, 생물의 유전",
+     "sourceRows": [
+      736
+     ]
+    },
+    {
+     "id": "pusan-생명자원과학대학-바이오소재과학과",
+     "college": "생명자원과학대학",
+     "name": "바이오소재과학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수 -화학 관련 과목: 화학, 물질과 에너지, 화학 반응의 세계 -생명과학 관련 과목: 생명과학, 세포와 물질대사, 생물의 유전",
+     "sourceRows": [
+      737
+     ]
+    },
+    {
+     "id": "pusan-생명자원과학대학-바이오환경에너지학과",
+     "college": "생명자원과학대학",
+     "name": "바이오환경에너지학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수 -화학 관련 과목: 화학, 물질과 에너지, 화학 반응의 세계 -생명과학 관련 과목: 생명과학, 세포와 물질대사, 생물의 유전",
+     "sourceRows": [
+      738
+     ]
+    },
+    {
+     "id": "pusan-생명자원과학대학-조경학과",
+     "college": "생명자원과학대학",
+     "name": "조경학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수 -화학 관련 과목: 화학, 물질과 에너지, 화학 반응의 세계 -생명과학 관련 과목: 생명과학, 세포와 물질대사, 생물의 유전",
+     "sourceRows": [
+      739
+     ]
+    },
+    {
+     "id": "pusan-생명자원과학대학-바이오산업기계공학과",
+     "college": "생명자원과학대학",
+     "name": "바이오산업기계공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "기하",
+       "미적분Ⅱ",
+       "물리학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "기하, 미적분Ⅱ, 물리학, 화학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "기하, 미적분Ⅱ 중 1과목 이상 이수,  물리학, 화학 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      740
+     ]
+    },
+    {
+     "id": "pusan-간호대학-간호학과",
+     "college": "간호대학",
+     "name": "간호학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      741
+     ]
+    },
+    {
+     "id": "pusan-약학부-약학부",
+     "college": "약학부",
+     "name": "약학부",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      742
+     ]
+    },
+    {
+     "id": "pusan-의과대학-의예과",
+     "college": "의과대학",
+     "name": "의예과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      743
+     ]
+    },
+    {
+     "id": "pusan-치과대학-치의예과",
+     "college": "치과대학",
+     "name": "치의예과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      744
+     ]
+    },
+    {
+     "id": "pusan-한의학전문대학원-한의학전문대학원-학-석사통학과정",
+     "college": "한의학전문대학원",
+     "name": "한의학전문대학원 학·석사통학과정",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      745
+     ]
+    },
+    {
+     "id": "pusan-정보의생명공학대학-의생명융합공학부",
+     "college": "정보의생명공학대학",
+     "name": "의생명융합공학부",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "물리학",
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "물리학, 화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 관련 일반선택 과목 및 진로선택 과목 중 1과목 이상 이수 -물리학 관련 과목: 물리학, 역학과 에너지, 전자기와 양자 -화학 관련 과목: 화학, 물질과 에너지, 화학 반응의 세계 -생명과학 관련 과목: 생명과학, 세포와 물질대사, 생물의 유전",
+     "sourceRows": [
+      746
+     ]
+    },
+    {
+     "id": "pusan-학부대학-응용생명융합학부",
+     "college": "학부대학",
+     "name": "응용생명융합학부",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "물리학",
+       "화학",
+       "생명과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "물리학, 화학, 생명과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "제시 과목 관련 일반선택 과목 및 진로선택 과목 중 1과목 이상 이수 -물리학 관련 과목: 물리학, 역학과 에너지, 전자기와 양자 -화학 관련 과목: 화학, 물질과 에너지, 화학 반응의 세계 -생명과학 관련 과목: 생명과학, 세포와 물질대사, 생물의 유전",
+     "sourceRows": [
+      747
+     ]
+    },
+    {
+     "id": "pusan-학부대학-첨단융합학부",
+     "college": "학부대학",
+     "name": "첨단융합학부",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "기하",
+       "미적분Ⅱ",
+       "물리학",
+       "화학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "기하, 미적분Ⅱ, 물리학, 화학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "기하, 미적분Ⅱ 중 1과목 이상 이수, 물리학, 화학 관련 일반선택 과목 및 진로선택 과목 중 3과목 이상 이수",
+     "sourceRows": [
+      748
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yeungnam",
+   "name": "영남대학교",
+   "short": "영남대",
+   "sourceName": "영남대",
+   "area": "경북",
+   "kcueRegion": "영남권",
+   "region": "05-yeongnam",
+   "sourceId": "kcue-2028",
+   "status": "official",
+   "statusLabel": "대교협 2028 취합본 수록",
+   "units": [
+    {
+     "id": "yeungnam-언어-문학-국어국문학과",
+     "college": "언어·문학",
+     "name": "국어국문학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "문학",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "한문",
+       "주제 탐구 독서",
+       "문학과 영상",
+       "직무 의사소통",
+       "영미 문학 읽기",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "도시의 미래 탐구",
+       "동아시아 역사 기행",
+       "정치",
+       "법과 사회",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "생활과학 탐구",
+       "인공지능 기초",
+       "한문 고전 읽기",
+       "인간과 철학",
+       "논리와 사고"
+      ],
+      "areas": [
+       "국어"
+      ],
+      "choices": [],
+      "other": [
+       "제2외국어 관련 과목"
+      ],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 문학, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리, 제2외국어 관련 과목, 한문, 진로와 직업 -진로선택: 주제 탐구 독서, 문학과 영상, 직무 의사소통, 영미 문학 읽기, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 도시의 미래 탐구, 동아시아 역사 기행, 정치, 법과 사회, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 생활과학 탐구, 인공지능 기초, 제2외국어 관련 과목: 한문 고전 읽기, 인간과 철학, 논리와 사고"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 국어 / 2순위 사회 / 3순위 기타(한문, 논리 등)",
+     "sourceRows": [
+      775
+     ]
+    },
+    {
+     "id": "yeungnam-언어-문학-일어일문학과",
+     "college": "언어·문학",
+     "name": "일어일문학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "문학",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "한문",
+       "주제 탐구 독서",
+       "문학과 영상",
+       "직무 의사소통",
+       "영미 문학 읽기",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "도시의 미래 탐구",
+       "동아시아 역사 기행",
+       "정치",
+       "법과 사회",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "생활과학 탐구",
+       "인공지능 기초",
+       "한문 고전 읽기",
+       "인간과 철학",
+       "논리와 사고"
+      ],
+      "areas": [
+       "국어"
+      ],
+      "choices": [],
+      "other": [
+       "제2외국어 관련 과목"
+      ],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 문학, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리, 제2외국어 관련 과목, 한문, 진로와 직업 -진로선택: 주제 탐구 독서, 문학과 영상, 직무 의사소통, 영미 문학 읽기, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 도시의 미래 탐구, 동아시아 역사 기행, 정치, 법과 사회, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 생활과학 탐구, 인공지능 기초, 제2외국어 관련 과목: 한문 고전 읽기, 인간과 철학, 논리와 사고"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 국어 / 2순위 영어, 사회 / 3순위 수학",
+     "sourceRows": [
+      776
+     ]
+    },
+    {
+     "id": "yeungnam-언어-문학-영어영문학과",
+     "college": "언어·문학",
+     "name": "영어영문학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "문학",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "한문",
+       "주제 탐구 독서",
+       "문학과 영상",
+       "직무 의사소통",
+       "영미 문학 읽기",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "도시의 미래 탐구",
+       "동아시아 역사 기행",
+       "정치",
+       "법과 사회",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "생활과학 탐구",
+       "인공지능 기초",
+       "한문 고전 읽기",
+       "인간과 철학",
+       "논리와 사고"
+      ],
+      "areas": [
+       "국어"
+      ],
+      "choices": [],
+      "other": [
+       "제2외국어 관련 과목"
+      ],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 문학, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리, 제2외국어 관련 과목, 한문, 진로와 직업 -진로선택: 주제 탐구 독서, 문학과 영상, 직무 의사소통, 영미 문학 읽기, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 도시의 미래 탐구, 동아시아 역사 기행, 정치, 법과 사회, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 생활과학 탐구, 인공지능 기초, 제2외국어 관련 과목: 한문 고전 읽기, 인간과 철학, 논리와 사고"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 영어 / 2순위 국어 / 3순위 사회",
+     "sourceRows": [
+      777
+     ]
+    },
+    {
+     "id": "yeungnam-언어-문학-프랑스어문전공",
+     "college": "언어·문학",
+     "name": "프랑스어문전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "문학",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "한문",
+       "주제 탐구 독서",
+       "문학과 영상",
+       "직무 의사소통",
+       "영미 문학 읽기",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "도시의 미래 탐구",
+       "동아시아 역사 기행",
+       "정치",
+       "법과 사회",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "생활과학 탐구",
+       "인공지능 기초",
+       "한문 고전 읽기",
+       "인간과 철학",
+       "논리와 사고"
+      ],
+      "areas": [
+       "국어"
+      ],
+      "choices": [],
+      "other": [
+       "제2외국어 관련 과목"
+      ],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 문학, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리, 제2외국어 관련 과목, 한문, 진로와 직업 -진로선택: 주제 탐구 독서, 문학과 영상, 직무 의사소통, 영미 문학 읽기, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 도시의 미래 탐구, 동아시아 역사 기행, 정치, 법과 사회, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 생활과학 탐구, 인공지능 기초, 제2외국어 관련 과목: 한문 고전 읽기, 인간과 철학, 논리와 사고"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 영어, 기타(프랑스어) / 2순위 국어 / 3순위 사회",
+     "sourceRows": [
+      778
+     ]
+    },
+    {
+     "id": "yeungnam-언어-문학-독일언어문화전공",
+     "college": "언어·문학",
+     "name": "독일언어문화전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "문학",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "한문",
+       "주제 탐구 독서",
+       "문학과 영상",
+       "직무 의사소통",
+       "영미 문학 읽기",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "도시의 미래 탐구",
+       "동아시아 역사 기행",
+       "정치",
+       "법과 사회",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "생활과학 탐구",
+       "인공지능 기초",
+       "한문 고전 읽기",
+       "인간과 철학",
+       "논리와 사고"
+      ],
+      "areas": [
+       "국어"
+      ],
+      "choices": [],
+      "other": [
+       "제2외국어 관련 과목"
+      ],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 문학, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리, 제2외국어 관련 과목, 한문, 진로와 직업 -진로선택: 주제 탐구 독서, 문학과 영상, 직무 의사소통, 영미 문학 읽기, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 도시의 미래 탐구, 동아시아 역사 기행, 정치, 법과 사회, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 생활과학 탐구, 인공지능 기초, 제2외국어 관련 과목: 한문 고전 읽기, 인간과 철학, 논리와 사고"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 영어 / 2순위 사회, 제2외국어 / 3순위 국어",
+     "sourceRows": [
+      779
+     ]
+    },
+    {
+     "id": "yeungnam-언어-문학-중국언어문화학과",
+     "college": "언어·문학",
+     "name": "중국언어문화학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "문학",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "한문",
+       "주제 탐구 독서",
+       "문학과 영상",
+       "직무 의사소통",
+       "영미 문학 읽기",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "도시의 미래 탐구",
+       "동아시아 역사 기행",
+       "정치",
+       "법과 사회",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "생활과학 탐구",
+       "인공지능 기초",
+       "한문 고전 읽기",
+       "인간과 철학",
+       "논리와 사고"
+      ],
+      "areas": [
+       "국어"
+      ],
+      "choices": [],
+      "other": [
+       "제2외국어 관련 과목"
+      ],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 문학, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리, 제2외국어 관련 과목, 한문, 진로와 직업 -진로선택: 주제 탐구 독서, 문학과 영상, 직무 의사소통, 영미 문학 읽기, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 도시의 미래 탐구, 동아시아 역사 기행, 정치, 법과 사회, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 생활과학 탐구, 인공지능 기초, 제2외국어 관련 과목: 한문 고전 읽기, 인간과 철학, 논리와 사고"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 국어 / 2순위 사회 / 3순위 영어",
+     "sourceRows": [
+      780
+     ]
+    },
+    {
+     "id": "yeungnam-언어-문학-영어통번역전공",
+     "college": "언어·문학",
+     "name": "영어통번역전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "문학",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "한문",
+       "주제 탐구 독서",
+       "문학과 영상",
+       "직무 의사소통",
+       "영미 문학 읽기",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "도시의 미래 탐구",
+       "동아시아 역사 기행",
+       "정치",
+       "법과 사회",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "생활과학 탐구",
+       "인공지능 기초",
+       "한문 고전 읽기",
+       "인간과 철학",
+       "논리와 사고"
+      ],
+      "areas": [
+       "국어"
+      ],
+      "choices": [],
+      "other": [
+       "제2외국어 관련 과목"
+      ],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 문학, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리, 제2외국어 관련 과목, 한문, 진로와 직업 -진로선택: 주제 탐구 독서, 문학과 영상, 직무 의사소통, 영미 문학 읽기, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 도시의 미래 탐구, 동아시아 역사 기행, 정치, 법과 사회, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 생활과학 탐구, 인공지능 기초, 제2외국어 관련 과목: 한문 고전 읽기, 인간과 철학, 논리와 사고"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 영어 / 2순위 국어 / 3순위 사회",
+     "sourceRows": [
+      781
+     ]
+    },
+    {
+     "id": "yeungnam-언어-문학-응용중국어-통번역전공",
+     "college": "언어·문학",
+     "name": "응용중국어 통번역전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "문학",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "한문",
+       "주제 탐구 독서",
+       "문학과 영상",
+       "직무 의사소통",
+       "영미 문학 읽기",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "도시의 미래 탐구",
+       "동아시아 역사 기행",
+       "정치",
+       "법과 사회",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "생활과학 탐구",
+       "인공지능 기초",
+       "한문 고전 읽기",
+       "인간과 철학",
+       "논리와 사고"
+      ],
+      "areas": [
+       "국어"
+      ],
+      "choices": [],
+      "other": [
+       "제2외국어 관련 과목"
+      ],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 문학, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리, 제2외국어 관련 과목, 한문, 진로와 직업 -진로선택: 주제 탐구 독서, 문학과 영상, 직무 의사소통, 영미 문학 읽기, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 도시의 미래 탐구, 동아시아 역사 기행, 정치, 법과 사회, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 생활과학 탐구, 인공지능 기초, 제2외국어 관련 과목: 한문 고전 읽기, 인간과 철학, 논리와 사고"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 기타(중국어) / 2순위 국어 / 3순위 영어",
+     "sourceRows": [
+      782
+     ]
+    },
+    {
+     "id": "yeungnam-인문학-철학과",
+     "college": "인문학",
+     "name": "철학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "문학",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "주제 탐구 독서",
+       "문학과 영상",
+       "직무 의사소통",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "한국지리 탐구",
+       "도시의 미래 탐구",
+       "동아시아 역사 기행",
+       "정치",
+       "법과 사회",
+       "경제",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "인공지능 기초",
+       "인간과 철학",
+       "논리와 사고",
+       "삶과 종교"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 문학, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리 -진로선택: 주제 탐구 독서, 문학과 영상, 직무 의사소통, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 한국지리 탐구, 도시의 미래 탐구, 동아시아 역사 기행, 정치, 법과 사회, 경제, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 인공지능 기초, 인간과 철학, 논리와 사고, 삶과 종교"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 국어 / 2순위 영어, 사회 / 3순위 수학",
+     "sourceRows": [
+      783
+     ]
+    },
+    {
+     "id": "yeungnam-인문학-역사학과",
+     "college": "인문학",
+     "name": "역사학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "문학",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "주제 탐구 독서",
+       "문학과 영상",
+       "직무 의사소통",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "한국지리 탐구",
+       "도시의 미래 탐구",
+       "동아시아 역사 기행",
+       "정치",
+       "법과 사회",
+       "경제",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "인공지능 기초",
+       "인간과 철학",
+       "논리와 사고",
+       "삶과 종교"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 문학, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리 -진로선택: 주제 탐구 독서, 문학과 영상, 직무 의사소통, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 한국지리 탐구, 도시의 미래 탐구, 동아시아 역사 기행, 정치, 법과 사회, 경제, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 인공지능 기초, 인간과 철학, 논리와 사고, 삶과 종교"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 사회 / 2순위 국어 / 3순위 영어",
+     "sourceRows": [
+      784
+     ]
+    },
+    {
+     "id": "yeungnam-인문학-문화인류학과",
+     "college": "인문학",
+     "name": "문화인류학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "문학",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "주제 탐구 독서",
+       "문학과 영상",
+       "직무 의사소통",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "한국지리 탐구",
+       "도시의 미래 탐구",
+       "동아시아 역사 기행",
+       "정치",
+       "법과 사회",
+       "경제",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "인공지능 기초",
+       "인간과 철학",
+       "논리와 사고",
+       "삶과 종교"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 문학, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리 -진로선택: 주제 탐구 독서, 문학과 영상, 직무 의사소통, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 한국지리 탐구, 도시의 미래 탐구, 동아시아 역사 기행, 정치, 법과 사회, 경제, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 인공지능 기초, 인간과 철학, 논리와 사고, 삶과 종교"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 사회 / 2순위 국어 / 3순위 영어",
+     "sourceRows": [
+      785
+     ]
+    },
+    {
+     "id": "yeungnam-사회과학-정치외교학과",
+     "college": "사회과학",
+     "name": "정치외교학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "문학",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "주제 탐구 독서",
+       "문학과 영상",
+       "직무 의사소통",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "한국지리 탐구",
+       "도시의 미래 탐구",
+       "동아시아 역사 기행",
+       "정치",
+       "법과 사회",
+       "경제",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "인공지능 기초",
+       "인간과 철학",
+       "논리와 사고",
+       "삶과 종교"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 문학, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리 -진로선택: 주제 탐구 독서, 문학과 영상, 직무 의사소통, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 한국지리 탐구, 도시의 미래 탐구, 동아시아 역사 기행, 정치, 법과 사회, 경제, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 인공지능 기초, 인간과 철학, 논리와 사고, 삶과 종교"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 국어, 사회 / 2순위, 영어 / 3순위 수학",
+     "sourceRows": [
+      786
+     ]
+    },
+    {
+     "id": "yeungnam-사회과학-행정학과",
+     "college": "사회과학",
+     "name": "행정학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "문학",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "주제 탐구 독서",
+       "문학과 영상",
+       "직무 의사소통",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "한국지리 탐구",
+       "도시의 미래 탐구",
+       "동아시아 역사 기행",
+       "정치",
+       "법과 사회",
+       "경제",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "인공지능 기초",
+       "인간과 철학",
+       "논리와 사고",
+       "삶과 종교"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 문학, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리 -진로선택: 주제 탐구 독서, 문학과 영상, 직무 의사소통, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 한국지리 탐구, 도시의 미래 탐구, 동아시아 역사 기행, 정치, 법과 사회, 경제, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 인공지능 기초, 인간과 철학, 논리와 사고, 삶과 종교"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 사회 / 2순위 영어 / 3순위 국어",
+     "sourceRows": [
+      787
+     ]
+    },
+    {
+     "id": "yeungnam-사회과학-심리학과",
+     "college": "사회과학",
+     "name": "심리학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "문학",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "주제 탐구 독서",
+       "문학과 영상",
+       "직무 의사소통",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "한국지리 탐구",
+       "도시의 미래 탐구",
+       "동아시아 역사 기행",
+       "정치",
+       "법과 사회",
+       "경제",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "인공지능 기초",
+       "인간과 철학",
+       "논리와 사고",
+       "삶과 종교"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 문학, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리 -진로선택: 주제 탐구 독서, 문학과 영상, 직무 의사소통, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 한국지리 탐구, 도시의 미래 탐구, 동아시아 역사 기행, 정치, 법과 사회, 경제, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 인공지능 기초, 인간과 철학, 논리와 사고, 삶과 종교"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 수학 / 2순위 과학 / 3순위 국어, 영어",
+     "sourceRows": [
+      788
+     ]
+    },
+    {
+     "id": "yeungnam-사회과학-사회학과",
+     "college": "사회과학",
+     "name": "사회학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "문학",
+       "대수",
+       "확률과 통계",
+       "미적분Ⅰ",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "생명과학",
+       "체육1",
+       "체육2",
+       "기술·가정",
+       "정보",
+       "한문",
+       "진로와 직업",
+       "주제 탐구 독서",
+       "문학과 영상",
+       "직무 의사소통",
+       "경제 수학",
+       "인공지능 수학",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "한국지리 탐구",
+       "도시의 미래 탐구",
+       "동아시아 역사 기행",
+       "정치",
+       "법과 사회",
+       "경제",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "세포와 물질대사",
+       "생물의 유전",
+       "운동과 건강",
+       "생활과학 탐구",
+       "인공지능 기초",
+       "데이터 과학",
+       "인간과 철학",
+       "논리와 사고",
+       "인간과 심리",
+       "교육의 이해",
+       "보건"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 문학, 대수, 확률과 통계, 미적분Ⅰ, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리, 생명과학, 체육1, 체육2, 기술가정, 정보, 한문, 진로와 직업, 생태환경 -진로선택: 주제탐구 독서, 문학과 영상, 직무 의사소통, 경제 수학, 인공지능 수학, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 한국지리 탐구, 도시의 미래 탐구, 동아시아 역사 기행, 정치, 법과 사회, 경제, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 세포와 물질대사, 생물의 유전, 운동과 건강, 생활과학 탐구, 인공지능 기초, 데이터 과학, 인간과 철학, 논리와 사고, 인간과 심리, 교육의 이해, 보건"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 사회 / 2순위 영어 / 3순위 국어",
+     "sourceRows": [
+      789
+     ]
+    },
+    {
+     "id": "yeungnam-사회과학-미디어커뮤니케이션학과",
+     "college": "사회과학",
+     "name": "미디어커뮤니케이션학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "문학",
+       "대수",
+       "확률과 통계",
+       "미적분Ⅰ",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "생명과학",
+       "체육1",
+       "체육2",
+       "기술·가정",
+       "정보",
+       "한문",
+       "진로와 직업",
+       "주제 탐구 독서",
+       "문학과 영상",
+       "직무 의사소통",
+       "경제 수학",
+       "인공지능 수학",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "한국지리 탐구",
+       "도시의 미래 탐구",
+       "동아시아 역사 기행",
+       "정치",
+       "법과 사회",
+       "경제",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "세포와 물질대사",
+       "생물의 유전",
+       "운동과 건강",
+       "생활과학 탐구",
+       "인공지능 기초",
+       "데이터 과학",
+       "인간과 철학",
+       "논리와 사고",
+       "인간과 심리",
+       "교육의 이해",
+       "보건"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 문학, 대수, 확률과 통계, 미적분Ⅰ, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리, 생명과학, 체육1, 체육2, 기술가정, 정보, 한문, 진로와 직업, 생태환경 -진로선택: 주제탐구 독서, 문학과 영상, 직무 의사소통, 경제 수학, 인공지능 수학, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 한국지리 탐구, 도시의 미래 탐구, 동아시아 역사 기행, 정치, 법과 사회, 경제, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 세포와 물질대사, 생물의 유전, 운동과 건강, 생활과학 탐구, 인공지능 기초, 데이터 과학, 인간과 철학, 논리와 사고, 인간과 심리, 교육의 이해, 보건"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 국어 / 2순위 영어 / 3순위 사회",
+     "sourceRows": [
+      790
+     ]
+    },
+    {
+     "id": "yeungnam-사회과학-경찰행정학과",
+     "college": "사회과학",
+     "name": "경찰행정학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "문학",
+       "대수",
+       "확률과 통계",
+       "미적분Ⅰ",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "생명과학",
+       "체육1",
+       "체육2",
+       "기술·가정",
+       "정보",
+       "한문",
+       "진로와 직업",
+       "주제 탐구 독서",
+       "문학과 영상",
+       "직무 의사소통",
+       "경제 수학",
+       "인공지능 수학",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "한국지리 탐구",
+       "도시의 미래 탐구",
+       "동아시아 역사 기행",
+       "정치",
+       "법과 사회",
+       "경제",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "세포와 물질대사",
+       "생물의 유전",
+       "운동과 건강",
+       "생활과학 탐구",
+       "인공지능 기초",
+       "데이터 과학",
+       "인간과 철학",
+       "논리와 사고",
+       "인간과 심리",
+       "교육의 이해",
+       "보건"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 문학, 대수, 확률과 통계, 미적분Ⅰ, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리, 생명과학, 체육1, 체육2, 기술가정, 정보, 한문, 진로와 직업, 생태환경 -진로선택: 주제탐구 독서, 문학과 영상, 직무 의사소통, 경제 수학, 인공지능 수학, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 한국지리 탐구, 도시의 미래 탐구, 동아시아 역사 기행, 정치, 법과 사회, 경제, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 세포와 물질대사, 생물의 유전, 운동과 건강, 생활과학 탐구, 인공지능 기초, 데이터 과학, 인간과 철학, 논리와 사고, 인간과 심리, 교육의 이해, 보건"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 국어 / 2순위 영어 / 3순위 사회",
+     "sourceRows": [
+      791
+     ]
+    },
+    {
+     "id": "yeungnam-사회과학-휴먼서비스학과",
+     "college": "사회과학",
+     "name": "휴먼서비스학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "문학",
+       "대수",
+       "확률과 통계",
+       "미적분Ⅰ",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "생명과학",
+       "체육1",
+       "체육2",
+       "기술·가정",
+       "정보",
+       "한문",
+       "진로와 직업",
+       "주제 탐구 독서",
+       "문학과 영상",
+       "직무 의사소통",
+       "경제 수학",
+       "인공지능 수학",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "한국지리 탐구",
+       "도시의 미래 탐구",
+       "동아시아 역사 기행",
+       "정치",
+       "법과 사회",
+       "경제",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "세포와 물질대사",
+       "생물의 유전",
+       "운동과 건강",
+       "생활과학 탐구",
+       "인공지능 기초",
+       "데이터 과학",
+       "인간과 철학",
+       "논리와 사고",
+       "인간과 심리",
+       "교육의 이해",
+       "보건"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 문학, 대수, 확률과 통계, 미적분Ⅰ, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리, 생명과학, 체육1, 체육2, 기술가정, 정보, 한문, 진로와 직업, 생태환경 -진로선택: 주제탐구 독서, 문학과 영상, 직무 의사소통, 경제 수학, 인공지능 수학, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 한국지리 탐구, 도시의 미래 탐구, 동아시아 역사 기행, 정치, 법과 사회, 경제, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 세포와 물질대사, 생물의 유전, 운동과 건강, 생활과학 탐구, 인공지능 기초, 데이터 과학, 인간과 철학, 논리와 사고, 인간과 심리, 교육의 이해, 보건"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 국어, 사회 / 2순위 영어 / 3순위 수학",
+     "sourceRows": [
+      792
+     ]
+    },
+    {
+     "id": "yeungnam-사회과학-국제개발새마을학과",
+     "college": "사회과학",
+     "name": "국제개발새마을학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "문학",
+       "대수",
+       "확률과 통계",
+       "미적분Ⅰ",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "생명과학",
+       "체육1",
+       "체육2",
+       "기술·가정",
+       "정보",
+       "한문",
+       "진로와 직업",
+       "주제 탐구 독서",
+       "문학과 영상",
+       "직무 의사소통",
+       "경제 수학",
+       "인공지능 수학",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "한국지리 탐구",
+       "도시의 미래 탐구",
+       "동아시아 역사 기행",
+       "정치",
+       "법과 사회",
+       "경제",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "세포와 물질대사",
+       "생물의 유전",
+       "운동과 건강",
+       "생활과학 탐구",
+       "인공지능 기초",
+       "데이터 과학",
+       "인간과 철학",
+       "논리와 사고",
+       "인간과 심리",
+       "교육의 이해",
+       "보건"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 문학, 대수, 확률과 통계, 미적분Ⅰ, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리, 생명과학, 체육1, 체육2, 기술가정, 정보, 한문, 진로와 직업, 생태환경 -진로선택: 주제탐구 독서, 문학과 영상, 직무 의사소통, 경제 수학, 인공지능 수학, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 한국지리 탐구, 도시의 미래 탐구, 동아시아 역사 기행, 정치, 법과 사회, 경제, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 세포와 물질대사, 생물의 유전, 운동과 건강, 생활과학 탐구, 인공지능 기초, 데이터 과학, 인간과 철학, 논리와 사고, 인간과 심리, 교육의 이해, 보건"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 영어 / 2순위 국어 / 3순위 사회",
+     "sourceRows": [
+      793
+     ]
+    },
+    {
+     "id": "yeungnam-사회과학-국제한국어교육전공",
+     "college": "사회과학",
+     "name": "국제한국어교육전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "문학",
+       "대수",
+       "확률과 통계",
+       "미적분Ⅰ",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "생명과학",
+       "체육1",
+       "체육2",
+       "기술·가정",
+       "정보",
+       "한문",
+       "진로와 직업",
+       "주제 탐구 독서",
+       "문학과 영상",
+       "직무 의사소통",
+       "경제 수학",
+       "인공지능 수학",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "한국지리 탐구",
+       "도시의 미래 탐구",
+       "동아시아 역사 기행",
+       "정치",
+       "법과 사회",
+       "경제",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "세포와 물질대사",
+       "생물의 유전",
+       "운동과 건강",
+       "생활과학 탐구",
+       "인공지능 기초",
+       "데이터 과학",
+       "인간과 철학",
+       "논리와 사고",
+       "인간과 심리",
+       "교육의 이해",
+       "보건"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 문학, 대수, 확률과 통계, 미적분Ⅰ, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리, 생명과학, 체육1, 체육2, 기술가정, 정보, 한문, 진로와 직업, 생태환경 -진로선택: 주제탐구 독서, 문학과 영상, 직무 의사소통, 경제 수학, 인공지능 수학, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 한국지리 탐구, 도시의 미래 탐구, 동아시아 역사 기행, 정치, 법과 사회, 경제, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 세포와 물질대사, 생물의 유전, 운동과 건강, 생활과학 탐구, 인공지능 기초, 데이터 과학, 인간과 철학, 논리와 사고, 인간과 심리, 교육의 이해, 보건"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 국어 / 2순위 사회 / 3순위 영어",
+     "sourceRows": [
+      794
+     ]
+    },
+    {
+     "id": "yeungnam-경영-경제-경제금융학부",
+     "college": "경영·경제",
+     "name": "경제금융학부",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "생명과학",
+       "정보",
+       "중국어",
+       "주제 탐구 독서",
+       "직무 의사소통",
+       "경제 수학",
+       "영어 발표와 토론",
+       "심화 영어",
+       "직무 영어",
+       "정치",
+       "법과 사회",
+       "경제",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "인공지능 기초",
+       "데이터 과학",
+       "중국어 회화",
+       "논리와 사고",
+       "인간과 심리"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리, 생명과학, 정보, 중국어, 진로와 직업 -진로선택: 주제 탐구 독서, 직무 의사소통, 경제 수학, 영어 발표와 토론, 심화 영어, 직무 영어, 정치, 법과 사회, 경제, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 인공지능 기초, 데이터 과학, 중국어 회화, 논리와 사고, 인간과 심리"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 영어 / 2순위 수학 / 3순위 국어, 사회",
+     "sourceRows": [
+      795
+     ]
+    },
+    {
+     "id": "yeungnam-경영-경제-경영학과",
+     "college": "경영·경제",
+     "name": "경영학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "생명과학",
+       "정보",
+       "중국어",
+       "주제 탐구 독서",
+       "직무 의사소통",
+       "경제 수학",
+       "영어 발표와 토론",
+       "심화 영어",
+       "직무 영어",
+       "정치",
+       "법과 사회",
+       "경제",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "인공지능 기초",
+       "데이터 과학",
+       "중국어 회화",
+       "논리와 사고",
+       "인간과 심리"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리, 생명과학, 정보, 중국어, 진로와 직업 -진로선택: 주제 탐구 독서, 직무 의사소통, 경제 수학, 영어 발표와 토론, 심화 영어, 직무 영어, 정치, 법과 사회, 경제, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 인공지능 기초, 데이터 과학, 중국어 회화, 논리와 사고, 인간과 심리"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 영어 / 2순위 수학, 사회 / 3순위 국어",
+     "sourceRows": [
+      796
+     ]
+    },
+    {
+     "id": "yeungnam-경영-경제-무역학과",
+     "college": "경영·경제",
+     "name": "무역학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "생명과학",
+       "정보",
+       "중국어",
+       "주제 탐구 독서",
+       "직무 의사소통",
+       "경제 수학",
+       "영어 발표와 토론",
+       "심화 영어",
+       "직무 영어",
+       "정치",
+       "법과 사회",
+       "경제",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "인공지능 기초",
+       "데이터 과학",
+       "중국어 회화",
+       "논리와 사고",
+       "인간과 심리"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리, 생명과학, 정보, 중국어, 진로와 직업 -진로선택: 주제 탐구 독서, 직무 의사소통, 경제 수학, 영어 발표와 토론, 심화 영어, 직무 영어, 정치, 법과 사회, 경제, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 인공지능 기초, 데이터 과학, 중국어 회화, 논리와 사고, 인간과 심리"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 영어, 사회 / 2순위 국어, 수학",
+     "sourceRows": [
+      797
+     ]
+    },
+    {
+     "id": "yeungnam-경영-경제-회계세무학과",
+     "college": "경영·경제",
+     "name": "회계세무학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "생명과학",
+       "정보",
+       "중국어",
+       "주제 탐구 독서",
+       "직무 의사소통",
+       "경제 수학",
+       "영어 발표와 토론",
+       "심화 영어",
+       "직무 영어",
+       "정치",
+       "법과 사회",
+       "경제",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "인공지능 기초",
+       "데이터 과학",
+       "중국어 회화",
+       "논리와 사고",
+       "인간과 심리"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리, 생명과학, 정보, 중국어, 진로와 직업 -진로선택: 주제 탐구 독서, 직무 의사소통, 경제 수학, 영어 발표와 토론, 심화 영어, 직무 영어, 정치, 법과 사회, 경제, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 인공지능 기초, 데이터 과학, 중국어 회화, 논리와 사고, 인간과 심리"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 수학 / 2순위 영어 / 3순위 국어",
+     "sourceRows": [
+      798
+     ]
+    },
+    {
+     "id": "yeungnam-경영-경제-식품경제외식학과",
+     "college": "경영·경제",
+     "name": "식품경제외식학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "생명과학",
+       "정보",
+       "중국어",
+       "주제 탐구 독서",
+       "직무 의사소통",
+       "경제 수학",
+       "영어 발표와 토론",
+       "심화 영어",
+       "직무 영어",
+       "정치",
+       "법과 사회",
+       "경제",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "인공지능 기초",
+       "데이터 과학",
+       "중국어 회화",
+       "논리와 사고",
+       "인간과 심리"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리, 생명과학, 정보, 중국어, 진로와 직업 -진로선택: 주제 탐구 독서, 직무 의사소통, 경제 수학, 영어 발표와 토론, 심화 영어, 직무 영어, 정치, 법과 사회, 경제, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 인공지능 기초, 데이터 과학, 중국어 회화, 논리와 사고, 인간과 심리"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 영어 / 2순위 수학, 사회 / 3순위 국어",
+     "sourceRows": [
+      799
+     ]
+    },
+    {
+     "id": "yeungnam-경영-경제-글로벌비즈니스학과",
+     "college": "경영·경제",
+     "name": "글로벌비즈니스학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "생명과학",
+       "정보",
+       "중국어",
+       "주제 탐구 독서",
+       "직무 의사소통",
+       "경제 수학",
+       "영어 발표와 토론",
+       "심화 영어",
+       "직무 영어",
+       "정치",
+       "법과 사회",
+       "경제",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "국제 관계의 이해",
+       "인공지능 기초",
+       "데이터 과학",
+       "중국어 회화",
+       "논리와 사고",
+       "인간과 심리"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리, 생명과학, 정보, 중국어, 진로와 직업 -진로선택: 주제 탐구 독서, 직무 의사소통, 경제 수학, 영어 발표와 토론, 심화 영어, 직무 영어, 정치, 법과 사회, 경제, 윤리와 사상, 인문학과 윤리, 국제 관계의 이해, 인공지능 기초, 데이터 과학, 중국어 회화, 논리와 사고, 인간과 심리"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 국어 / 2순위 영어 / 3순위 수학, 사회",
+     "sourceRows": [
+      800
+     ]
+    },
+    {
+     "id": "yeungnam-교육-교육학과",
+     "college": "교육",
+     "name": "교육학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "문학",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "중국어",
+       "일본어",
+       "한문",
+       "주제 탐구 독서",
+       "문학과 영상",
+       "직무 의사소통",
+       "영미 문학 읽기",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "동아시아 역사 기행",
+       "정치",
+       "법과 사회",
+       "경제",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "인공지능 기초",
+       "데이터 과학",
+       "한문 고전 읽기",
+       "인간과 철학",
+       "논리와 사고",
+       "인간과 심리",
+       "교육의 이해",
+       "삶과 종교"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 문학, 영어Ⅰ, 영어Ⅱ, 영어독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리, 중국어, 일본어, 한문, 진로와 직업 -진로선택: 주제 탐구 독서, 문학과 영상, 직무 의사소통, 영미 문학 읽기, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 동아시아 역사 기행, 정치, 법과 사회, 경제, 윤리와 사상, 인문학과 윤리, 인공지능 기초, 데이터 과학, 한문 고전 읽기, 인간과 철학, 논리와 사고, 인간과 심리, 교육의 이해, 삶과 종교"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 국어, 사회, 기타(교육학 등) / 2순위 영어, 수학 / 3순위 과학",
+     "sourceRows": [
+      801
+     ]
+    },
+    {
+     "id": "yeungnam-교육-국어교육과",
+     "college": "교육",
+     "name": "국어교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "문학",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "중국어",
+       "일본어",
+       "한문",
+       "주제 탐구 독서",
+       "문학과 영상",
+       "직무 의사소통",
+       "영미 문학 읽기",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "동아시아 역사 기행",
+       "정치",
+       "법과 사회",
+       "경제",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "인공지능 기초",
+       "데이터 과학",
+       "한문 고전 읽기",
+       "인간과 철학",
+       "논리와 사고",
+       "인간과 심리",
+       "교육의 이해",
+       "삶과 종교"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 문학, 영어Ⅰ, 영어Ⅱ, 영어독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리, 중국어, 일본어, 한문, 진로와 직업 -진로선택: 주제 탐구 독서, 문학과 영상, 직무 의사소통, 영미 문학 읽기, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 동아시아 역사 기행, 정치, 법과 사회, 경제, 윤리와 사상, 인문학과 윤리, 인공지능 기초, 데이터 과학, 한문 고전 읽기, 인간과 철학, 논리와 사고, 인간과 심리, 교육의 이해, 삶과 종교"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 국어 / 2순위 영어 / 3순위 사회",
+     "sourceRows": [
+      802
+     ]
+    },
+    {
+     "id": "yeungnam-교육-영어교육과",
+     "college": "교육",
+     "name": "영어교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "문학",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "중국어",
+       "일본어",
+       "한문",
+       "주제 탐구 독서",
+       "문학과 영상",
+       "직무 의사소통",
+       "영미 문학 읽기",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "동아시아 역사 기행",
+       "정치",
+       "법과 사회",
+       "경제",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "인공지능 기초",
+       "데이터 과학",
+       "한문 고전 읽기",
+       "인간과 철학",
+       "논리와 사고",
+       "인간과 심리",
+       "교육의 이해",
+       "삶과 종교"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 문학, 영어Ⅰ, 영어Ⅱ, 영어독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리, 중국어, 일본어, 한문, 진로와 직업 -진로선택: 주제 탐구 독서, 문학과 영상, 직무 의사소통, 영미 문학 읽기, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 동아시아 역사 기행, 정치, 법과 사회, 경제, 윤리와 사상, 인문학과 윤리, 인공지능 기초, 데이터 과학, 한문 고전 읽기, 인간과 철학, 논리와 사고, 인간과 심리, 교육의 이해, 삶과 종교"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 영어 / 2순위 국어 / 3순위 수학, 사회",
+     "sourceRows": [
+      803
+     ]
+    },
+    {
+     "id": "yeungnam-교육-한문교육과",
+     "college": "교육",
+     "name": "한문교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "문학",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "중국어",
+       "일본어",
+       "한문",
+       "주제 탐구 독서",
+       "문학과 영상",
+       "직무 의사소통",
+       "영미 문학 읽기",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "동아시아 역사 기행",
+       "정치",
+       "법과 사회",
+       "경제",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "인공지능 기초",
+       "데이터 과학",
+       "한문 고전 읽기",
+       "인간과 철학",
+       "논리와 사고",
+       "인간과 심리",
+       "교육의 이해",
+       "삶과 종교"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 문학, 영어Ⅰ, 영어Ⅱ, 영어독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리, 중국어, 일본어, 한문, 진로와 직업 -진로선택: 주제 탐구 독서, 문학과 영상, 직무 의사소통, 영미 문학 읽기, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 동아시아 역사 기행, 정치, 법과 사회, 경제, 윤리와 사상, 인문학과 윤리, 인공지능 기초, 데이터 과학, 한문 고전 읽기, 인간과 철학, 논리와 사고, 인간과 심리, 교육의 이해, 삶과 종교"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 기타(한문) / 2순위 국어 / 3순위 사회",
+     "sourceRows": [
+      804
+     ]
+    },
+    {
+     "id": "yeungnam-교육-유아교육과",
+     "college": "교육",
+     "name": "유아교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "문학",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "중국어",
+       "일본어",
+       "한문",
+       "주제 탐구 독서",
+       "문학과 영상",
+       "직무 의사소통",
+       "영미 문학 읽기",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "동아시아 역사 기행",
+       "정치",
+       "법과 사회",
+       "경제",
+       "윤리와 사상",
+       "인문학과 윤리",
+       "인공지능 기초",
+       "데이터 과학",
+       "한문 고전 읽기",
+       "인간과 철학",
+       "논리와 사고",
+       "인간과 심리",
+       "교육의 이해",
+       "삶과 종교"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 문학, 영어Ⅰ, 영어Ⅱ, 영어독해와 작문, 세계시민과 지리, 세계사, 사회와 문화, 현대사회와 윤리, 중국어, 일본어, 한문, 진로와 직업 -진로선택: 주제 탐구 독서, 문학과 영상, 직무 의사소통, 영미 문학 읽기, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 동아시아 역사 기행, 정치, 법과 사회, 경제, 윤리와 사상, 인문학과 윤리, 인공지능 기초, 데이터 과학, 한문 고전 읽기, 인간과 철학, 논리와 사고, 인간과 심리, 교육의 이해, 삶과 종교"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 국어 / 2순위 사회 / 3순위 영어",
+     "sourceRows": [
+      805
+     ]
+    },
+    {
+     "id": "yeungnam-수학-물리-천문-지구-수학과",
+     "college": "수학·물리·천문·지구",
+     "name": "수학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "물리학",
+       "화학",
+       "기하",
+       "미적분Ⅱ",
+       "경제 수학",
+       "인공지능 수학",
+       "직무 수학",
+       "심화 영어",
+       "직무 영어",
+       "역학과 에너지",
+       "전자기와 양자",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "인공지능 기초",
+       "데이터 과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 물리학, 화학, 정보 -진로선택: 기하, 미적분Ⅱ, 경제 수학, 인공지능 수학, 직무 수학, 심화 영어, 직무 영어, 역학과 에너지, 전자기와 양자, 물질과 에너지, 화학 반응의 세계, 인공지능 기초, 데이터 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 수학 / 2순위 과학 / 3순위 영어",
+     "sourceRows": [
+      806
+     ]
+    },
+    {
+     "id": "yeungnam-수학-물리-천문-지구-물리학과",
+     "college": "수학·물리·천문·지구",
+     "name": "물리학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "물리학",
+       "화학",
+       "기하",
+       "미적분Ⅱ",
+       "경제 수학",
+       "인공지능 수학",
+       "직무 수학",
+       "심화 영어",
+       "직무 영어",
+       "역학과 에너지",
+       "전자기와 양자",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "인공지능 기초",
+       "데이터 과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 물리학, 화학, 정보 -진로선택: 기하, 미적분Ⅱ, 경제 수학, 인공지능 수학, 직무 수학, 심화 영어, 직무 영어, 역학과 에너지, 전자기와 양자, 물질과 에너지, 화학 반응의 세계, 인공지능 기초, 데이터 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 수학 / 2순위 과학 / 3순위 영어",
+     "sourceRows": [
+      807
+     ]
+    },
+    {
+     "id": "yeungnam-수학-물리-천문-지구-통계학과",
+     "college": "수학·물리·천문·지구",
+     "name": "통계학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "물리학",
+       "화학",
+       "기하",
+       "미적분Ⅱ",
+       "경제 수학",
+       "인공지능 수학",
+       "직무 수학",
+       "심화 영어",
+       "직무 영어",
+       "역학과 에너지",
+       "전자기와 양자",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "인공지능 기초",
+       "데이터 과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 물리학, 화학, 정보 -진로선택: 기하, 미적분Ⅱ, 경제 수학, 인공지능 수학, 직무 수학, 심화 영어, 직무 영어, 역학과 에너지, 전자기와 양자, 물질과 에너지, 화학 반응의 세계, 인공지능 기초, 데이터 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 수학 / 2순위 국어 / 3순위 영어",
+     "sourceRows": [
+      808
+     ]
+    },
+    {
+     "id": "yeungnam-화학-생명과학-환경-화학과",
+     "college": "화학·생명과학·환경",
+     "name": "화학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "물리학",
+       "화학",
+       "생명과학",
+       "기하",
+       "미적분Ⅱ",
+       "인공지능 수학",
+       "영미 문학 읽기",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "역학과 에너지",
+       "전자기와 양자",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "세포와 물질대사",
+       "생물의 유전",
+       "인공지능 기초",
+       "데이터 과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 물리학, 화학, 생명과학, 정보 -진로선택: 기하, 미적분Ⅱ, 인공지능 수학, 영미 문학 읽기, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 역학과 에너지, 전자기와 양자, 물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전, 인공지능 기초, 데이터 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 과학 / 2순위 수학 / 3순위 영어",
+     "sourceRows": [
+      809
+     ]
+    },
+    {
+     "id": "yeungnam-화학-생명과학-환경-생명과학과",
+     "college": "화학·생명과학·환경",
+     "name": "생명과학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "물리학",
+       "화학",
+       "생명과학",
+       "기하",
+       "미적분Ⅱ",
+       "인공지능 수학",
+       "영미 문학 읽기",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "역학과 에너지",
+       "전자기와 양자",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "세포와 물질대사",
+       "생물의 유전",
+       "인공지능 기초",
+       "데이터 과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 물리학, 화학, 생명과학, 정보 -진로선택: 기하, 미적분Ⅱ, 인공지능 수학, 영미 문학 읽기, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 역학과 에너지, 전자기와 양자, 물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전, 인공지능 기초, 데이터 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 과학 / 2순위 영어 / 3순위 수학",
+     "sourceRows": [
+      810
+     ]
+    },
+    {
+     "id": "yeungnam-화학-생명과학-환경-생명공학과",
+     "college": "화학·생명과학·환경",
+     "name": "생명공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "물리학",
+       "화학",
+       "생명과학",
+       "기하",
+       "미적분Ⅱ",
+       "인공지능 수학",
+       "영미 문학 읽기",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "역학과 에너지",
+       "전자기와 양자",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "세포와 물질대사",
+       "생물의 유전",
+       "인공지능 기초",
+       "데이터 과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 물리학, 화학, 생명과학, 정보 -진로선택: 기하, 미적분Ⅱ, 인공지능 수학, 영미 문학 읽기, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 역학과 에너지, 전자기와 양자, 물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전, 인공지능 기초, 데이터 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 과학 / 2순위 영어 / 3순위 수학",
+     "sourceRows": [
+      811
+     ]
+    },
+    {
+     "id": "yeungnam-화학-생명과학-환경-의생명공학과",
+     "college": "화학·생명과학·환경",
+     "name": "의생명공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "물리학",
+       "화학",
+       "생명과학",
+       "기하",
+       "미적분Ⅱ",
+       "인공지능 수학",
+       "영미 문학 읽기",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "직무 영어",
+       "역학과 에너지",
+       "전자기와 양자",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "세포와 물질대사",
+       "생물의 유전",
+       "인공지능 기초",
+       "데이터 과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 물리학, 화학, 생명과학, 정보 -진로선택: 기하, 미적분Ⅱ, 인공지능 수학, 영미 문학 읽기, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 직무 영어, 역학과 에너지, 전자기와 양자, 물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전, 인공지능 기초, 데이터 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 과학 / 2순위 수학 / 3순위 영어",
+     "sourceRows": [
+      812
+     ]
+    },
+    {
+     "id": "yeungnam-농림-수산-원예생명과학과",
+     "college": "농림·수산",
+     "name": "원예생명과학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "물리학",
+       "화학",
+       "생명과학",
+       "미적분Ⅱ",
+       "인공지능 수학",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "세포와 물질대사",
+       "생물의 유전",
+       "생활과학 탐구",
+       "인공지능 기초",
+       "데이터 과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 물리학, 화학, 생명과학, 정보 -진로 선택: 미적분Ⅱ, 인공지능 수학, 물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전, 생활과학 탐구, 인공지능 기초, 데이터 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 과학 / 2순위 영어 / 3순위 국어",
+     "sourceRows": [
+      813
+     ]
+    },
+    {
+     "id": "yeungnam-농림-수산-산림자원학과",
+     "college": "농림·수산",
+     "name": "산림자원학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "물리학",
+       "화학",
+       "생명과학",
+       "미적분Ⅱ",
+       "인공지능 수학",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "세포와 물질대사",
+       "생물의 유전",
+       "생활과학 탐구",
+       "인공지능 기초",
+       "데이터 과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 물리학, 화학, 생명과학, 정보 -진로 선택: 미적분Ⅱ, 인공지능 수학, 물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전, 생활과학 탐구, 인공지능 기초, 데이터 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 과학 / 2순위 국어 / 3순위 사회",
+     "sourceRows": [
+      814
+     ]
+    },
+    {
+     "id": "yeungnam-농림-수산-식품공학과",
+     "college": "농림·수산",
+     "name": "식품공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "물리학",
+       "화학",
+       "생명과학",
+       "미적분Ⅱ",
+       "인공지능 수학",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "세포와 물질대사",
+       "생물의 유전",
+       "생활과학 탐구",
+       "인공지능 기초",
+       "데이터 과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 물리학, 화학, 생명과학, 정보 -진로 선택: 미적분Ⅱ, 인공지능 수학, 물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전, 생활과학 탐구, 인공지능 기초, 데이터 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 과학 / 2순위 영어 / 3순위 수학",
+     "sourceRows": [
+      815
+     ]
+    },
+    {
+     "id": "yeungnam-생활과학-주거환경학과",
+     "college": "생활과학",
+     "name": "주거환경학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "화학",
+       "생명과학",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "미술",
+       "기술·가정",
+       "정보",
+       "주제 탐구 독서",
+       "인공지능 수학",
+       "영어 발표와 토론",
+       "세포와 물질대사",
+       "생물의 유전",
+       "미술 창작",
+       "미술 감상과 비평",
+       "생활과학 탐구",
+       "인공지능 기초",
+       "데이터 과학",
+       "인간과 심리"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 화학, 생명과학, 사회와 문화, 현대사회와 윤리, 미술, 기술가정, 정보, 생태와 환경 -진로선택: 주제 탐구 독서, 인공지능 수학, 영어 발표와 토론, 세포와 물질대사, 생물의 유전, 미술 창작, 미술 감상과 비평, 생활과학 탐구, 인공지능 기초, 데이터 과학, 인간과 심리"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 사회 / 2순위 과학 / 3순위 국어, 수학",
+     "sourceRows": [
+      816
+     ]
+    },
+    {
+     "id": "yeungnam-생활과학-식품영양학과",
+     "college": "생활과학",
+     "name": "식품영양학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "화학",
+       "생명과학",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "미술",
+       "기술·가정",
+       "정보",
+       "주제 탐구 독서",
+       "인공지능 수학",
+       "영어 발표와 토론",
+       "세포와 물질대사",
+       "생물의 유전",
+       "미술 창작",
+       "미술 감상과 비평",
+       "생활과학 탐구",
+       "인공지능 기초",
+       "데이터 과학",
+       "인간과 심리"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반 선택: 화법과 언어, 독서와 작문, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 화학, 생명과학, 사회와 문화, 현대사회와 윤리, 미술, 기술가정, 정보, 생태와 환경 -진로 선택: 주제 탐구 독서, 인공지능 수학, 영어 발표와 토론, 세포와 물질대사, 생물의 유전, 미술 창작, 미술 감상과 비평, 생활과학 탐구, 인공지능 기초, 데이터 과학, 인간과 심리"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 과학 / 2순위 영어 / 3순위 수학",
+     "sourceRows": [
+      817
+     ]
+    },
+    {
+     "id": "yeungnam-생활과학-의류패션학과",
+     "college": "생활과학",
+     "name": "의류패션학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "화학",
+       "생명과학",
+       "사회와 문화",
+       "현대사회와 윤리",
+       "미술",
+       "기술·가정",
+       "정보",
+       "주제 탐구 독서",
+       "인공지능 수학",
+       "영어 발표와 토론",
+       "세포와 물질대사",
+       "생물의 유전",
+       "미술 창작",
+       "미술 감상과 비평",
+       "생활과학 탐구",
+       "인공지능 기초",
+       "데이터 과학",
+       "인간과 심리"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반 선택: 화법과 언어, 독서와 작문, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 화학, 생명과학, 사회와 문화, 현대사회와 윤리, 미술, 기술가정, 정보, 생태와 환경 -진로 선택: 주제 탐구 독서, 인공지능 수학, 영어 발표와 토론, 세포와 물질대사, 생물의 유전, 미술 창작, 미술 감상과 비평, 생활과학 탐구, 인공지능 기초, 데이터 과학, 인간과 심리"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 사회 / 2순위 기타(기술·가정) / 3순위 국어, 과학",
+     "sourceRows": [
+      818
+     ]
+    },
+    {
+     "id": "yeungnam-교육-수학교육과",
+     "college": "교육",
+     "name": "수학교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "기하",
+       "미적분Ⅱ",
+       "인공지능 수학",
+       "인공지능 기초",
+       "교육의 이해"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 대수, 미적분Ⅰ, 확률과 통계, 물리학 -진로선택: 기하, 미적분Ⅱ, 인공지능 수학, 인공지능 기초, 교육의 이해"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 수학 / 2순위 과학 / 3순위 국어",
+     "sourceRows": [
+      819
+     ]
+    },
+    {
+     "id": "yeungnam-의약학-의예과",
+     "college": "의약학",
+     "name": "의예과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "물리학",
+       "화학",
+       "생명과학",
+       "기하",
+       "미적분Ⅱ",
+       "심화 영어",
+       "영어 발표와 토론",
+       "심화 영어 독해와 작문",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "세포와 물질대사",
+       "생물의 유전",
+       "윤리와 사상",
+       "인문학과 윤리"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 물리학, 화학, 생명과학, 현대사회와 윤리 -진로선택: 기하, 미적분Ⅱ, 심화 영어, 영어 발표와 토론, 심화 영어 독해와 작문, 물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전, 윤리와 사상, 인문학과 윤리"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 과학 / 2순위 수학 / 3순위 영어",
+     "sourceRows": [
+      820
+     ]
+    },
+    {
+     "id": "yeungnam-의약학-약학부",
+     "college": "의약학",
+     "name": "약학부",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "물리학",
+       "화학",
+       "생명과학",
+       "기하",
+       "미적분Ⅱ",
+       "심화 영어",
+       "영어 발표와 토론",
+       "심화 영어 독해와 작문",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "세포와 물질대사",
+       "생물의 유전",
+       "윤리와 사상",
+       "인문학과 윤리"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 물리학, 화학, 생명과학, 현대사회와 윤리 -진로선택: 기하, 미적분Ⅱ, 심화 영어, 영어 발표와 토론, 심화 영어 독해와 작문, 물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전, 윤리와 사상, 인문학과 윤리"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 과학 / 2순위 영어 / 3순위 수학",
+     "sourceRows": [
+      821
+     ]
+    },
+    {
+     "id": "yeungnam-n-c-e-전공자유선택학부",
+     "college": "N.C.E",
+     "name": "전공자유선택학부",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "대수",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "직무 의사소통",
+       "직무 수학",
+       "직무 영어",
+       "국제 관계의 이해",
+       "생활과학 탐구"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 대수, 영어Ⅰ, 영어Ⅱ, 사회와 문화 -진로선택: 직무 의사소통, 직무 수학, 직무 영어, 국제 관계의 이해, 생활과학 탐구"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 영어 / 2순위 사회, 과학 / 3순위 국어, 수학",
+     "sourceRows": [
+      822
+     ]
+    },
+    {
+     "id": "yeungnam-건설-건설시스템공학과",
+     "college": "건설",
+     "name": "건설시스템공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "물리학",
+       "화학",
+       "생명과학",
+       "지구과학",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "미술",
+       "정보",
+       "직무 의사소통",
+       "기하",
+       "미적분Ⅱ",
+       "직무 수학",
+       "영어 발표와 토론",
+       "역학과 에너지",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "세포와 물질대사",
+       "생물의 유전",
+       "지구시스템과학",
+       "한국지리 탐구",
+       "도시의 미래 탐구",
+       "동아시아 역사 기행",
+       "인공지능 기초",
+       "미술 창작",
+       "미술 감상과 비평",
+       "인간과 철학",
+       "논리와 사고",
+       "인간과 심리"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 물리학, 화학, 생명과학, 지구과학, 세계시민과 지리, 세계사, 사회와 문화, 미술, 정보, 생태와 환경 -진로선택: 직무 의사소통, 기하, 미적분Ⅱ, 직무 수학, 영어 발표와 토론, 역학과 에너지, 물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전, 지구시스템과학, 한국지리 탐구, 도시의 미래 탐구, 동아시아 역사기행, 인공지능 기초, 미술 창작, 미술 감상과 비평, 인간과 철학, 논리와 사고, 인간과 심리"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 수학 / 2순위 과학 / 3순위 영어",
+     "sourceRows": [
+      823
+     ]
+    },
+    {
+     "id": "yeungnam-건설-환경공학과",
+     "college": "건설",
+     "name": "환경공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "물리학",
+       "화학",
+       "생명과학",
+       "지구과학",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "미술",
+       "정보",
+       "직무 의사소통",
+       "기하",
+       "미적분Ⅱ",
+       "직무 수학",
+       "영어 발표와 토론",
+       "역학과 에너지",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "세포와 물질대사",
+       "생물의 유전",
+       "지구시스템과학",
+       "한국지리 탐구",
+       "도시의 미래 탐구",
+       "동아시아 역사 기행",
+       "인공지능 기초",
+       "미술 창작",
+       "미술 감상과 비평",
+       "인간과 철학",
+       "논리와 사고",
+       "인간과 심리"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 물리학, 화학, 생명과학, 지구과학, 세계시민과 지리, 세계사, 사회와 문화, 미술, 정보, 생태와 환경 -진로선택: 직무 의사소통, 기하, 미적분Ⅱ, 직무 수학, 영어 발표와 토론, 역학과 에너지, 물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전, 지구시스템과학, 한국지리 탐구, 도시의 미래 탐구, 동아시아 역사기행, 인공지능 기초, 미술 창작, 미술 감상과 비평, 인간과 철학, 논리와 사고, 인간과 심리"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 과학 / 2순위 수학 / 3순위 영어",
+     "sourceRows": [
+      824
+     ]
+    },
+    {
+     "id": "yeungnam-건설-도시공학과",
+     "college": "건설",
+     "name": "도시공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "물리학",
+       "화학",
+       "생명과학",
+       "지구과학",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "미술",
+       "정보",
+       "직무 의사소통",
+       "기하",
+       "미적분Ⅱ",
+       "직무 수학",
+       "영어 발표와 토론",
+       "역학과 에너지",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "세포와 물질대사",
+       "생물의 유전",
+       "지구시스템과학",
+       "한국지리 탐구",
+       "도시의 미래 탐구",
+       "동아시아 역사 기행",
+       "인공지능 기초",
+       "미술 창작",
+       "미술 감상과 비평",
+       "인간과 철학",
+       "논리와 사고",
+       "인간과 심리"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 물리학, 화학, 생명과학, 지구과학, 세계시민과 지리, 세계사, 사회와 문화, 미술, 정보, 생태와 환경 -진로선택: 직무 의사소통, 기하, 미적분Ⅱ, 직무 수학, 영어 발표와 토론, 역학과 에너지, 물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전, 지구시스템과학, 한국지리 탐구, 도시의 미래 탐구, 동아시아 역사기행, 인공지능 기초, 미술 창작, 미술 감상과 비평, 인간과 철학, 논리와 사고, 인간과 심리"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 과학 / 2순위 영어, 국어 / 3순위 과학",
+     "sourceRows": [
+      825
+     ]
+    },
+    {
+     "id": "yeungnam-건설-건축학부",
+     "college": "건설",
+     "name": "건축학부",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "물리학",
+       "화학",
+       "생명과학",
+       "지구과학",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "미술",
+       "정보",
+       "직무 의사소통",
+       "기하",
+       "미적분Ⅱ",
+       "직무 수학",
+       "영어 발표와 토론",
+       "역학과 에너지",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "세포와 물질대사",
+       "생물의 유전",
+       "지구시스템과학",
+       "한국지리 탐구",
+       "도시의 미래 탐구",
+       "동아시아 역사 기행",
+       "인공지능 기초",
+       "미술 창작",
+       "미술 감상과 비평",
+       "인간과 철학",
+       "논리와 사고",
+       "인간과 심리"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 물리학, 화학, 생명과학, 지구과학, 세계시민과 지리, 세계사, 사회와 문화, 미술, 정보, 생태와 환경 -진로선택: 직무 의사소통, 기하, 미적분Ⅱ, 직무 수학, 영어 발표와 토론, 역학과 에너지, 물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전, 지구시스템과학, 한국지리 탐구, 도시의 미래 탐구, 동아시아 역사기행, 인공지능 기초, 미술 창작, 미술 감상과 비평, 인간과 철학, 논리와 사고, 인간과 심리"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 과학 / 2순위 수학 / 3순위 국어, 기타(미술)",
+     "sourceRows": [
+      826
+     ]
+    },
+    {
+     "id": "yeungnam-건설-조경학과",
+     "college": "건설",
+     "name": "조경학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "독서와 작문",
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "물리학",
+       "화학",
+       "생명과학",
+       "지구과학",
+       "세계시민과 지리",
+       "세계사",
+       "사회와 문화",
+       "미술",
+       "정보",
+       "직무 의사소통",
+       "기하",
+       "미적분Ⅱ",
+       "직무 수학",
+       "영어 발표와 토론",
+       "역학과 에너지",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "세포와 물질대사",
+       "생물의 유전",
+       "지구시스템과학",
+       "한국지리 탐구",
+       "도시의 미래 탐구",
+       "동아시아 역사 기행",
+       "인공지능 기초",
+       "미술 창작",
+       "미술 감상과 비평",
+       "인간과 철학",
+       "논리와 사고",
+       "인간과 심리"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 독서와 작문, 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 물리학, 화학, 생명과학, 지구과학, 세계시민과 지리, 세계사, 사회와 문화, 미술, 정보, 생태와 환경 -진로선택: 직무 의사소통, 기하, 미적분Ⅱ, 직무 수학, 영어 발표와 토론, 역학과 에너지, 물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전, 지구시스템과학, 한국지리 탐구, 도시의 미래 탐구, 동아시아 역사기행, 인공지능 기초, 미술 창작, 미술 감상과 비평, 인간과 철학, 논리와 사고, 인간과 심리"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 사회 / 2순위 국어, 영어 / 3순위 수학, 과학",
+     "sourceRows": [
+      827
+     ]
+    },
+    {
+     "id": "yeungnam-기계-기계공학부",
+     "college": "기계",
+     "name": "기계공학부",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "물리학",
+       "화학",
+       "기하",
+       "미적분Ⅱ",
+       "인공지능 수학",
+       "영어 발표와 토론",
+       "역학과 에너지",
+       "전자기와 양자",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "로봇과 공학세계",
+       "인공지능 기초",
+       "데이터 과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 물리학, 화학, 정보 -진로선택: 기하, 미적분Ⅱ, 인공지능 수학, 영어 발표와 토론, 역학과 에너지, 전자기와 양자, 물질과 에너지, 화학 반응의 세계, 로봇과 공학세계, 인공지능 기초, 데이터 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 수학 / 2순위 과학 / 3순위 영어",
+     "sourceRows": [
+      828
+     ]
+    },
+    {
+     "id": "yeungnam-기계-미래자동차공학과",
+     "college": "기계",
+     "name": "미래자동차공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "물리학",
+       "화학",
+       "기하",
+       "미적분Ⅱ",
+       "인공지능 수학",
+       "영어 발표와 토론",
+       "역학과 에너지",
+       "전자기와 양자",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "로봇과 공학세계",
+       "인공지능 기초",
+       "데이터 과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 물리학, 화학, 정보 -진로선택: 기하, 미적분Ⅱ, 인공지능 수학, 영어 발표와 토론, 역학과 에너지, 전자기와 양자, 물질과 에너지, 화학 반응의 세계, 로봇과 공학세계, 인공지능 기초, 데이터 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 수학, 과학 / 2순위 영어",
+     "sourceRows": [
+      829
+     ]
+    },
+    {
+     "id": "yeungnam-기계-로봇공학과",
+     "college": "기계",
+     "name": "로봇공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "물리학",
+       "화학",
+       "기하",
+       "미적분Ⅱ",
+       "인공지능 수학",
+       "영어 발표와 토론",
+       "역학과 에너지",
+       "전자기와 양자",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "로봇과 공학세계",
+       "인공지능 기초",
+       "데이터 과학"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 물리학, 화학, 정보 -진로선택: 기하, 미적분Ⅱ, 인공지능 수학, 영어 발표와 토론, 역학과 에너지, 전자기와 양자, 물질과 에너지, 화학 반응의 세계, 로봇과 공학세계, 인공지능 기초, 데이터 과학"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 수학, 과학 / 2순위 영어 / 3순위 국어",
+     "sourceRows": [
+      830
+     ]
+    },
+    {
+     "id": "yeungnam-전기-전자-컴퓨터-전기공학과",
+     "college": "전기·전자·컴퓨터",
+     "name": "전기공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "물리학",
+       "직무 의사소통",
+       "기하",
+       "미적분Ⅱ",
+       "경제 수학",
+       "인공지능 수학",
+       "직무 수학",
+       "심화 영어",
+       "직무 영어",
+       "역학과 에너지",
+       "전자기와 양자",
+       "로봇과 공학세계",
+       "생활과학 탐구",
+       "인공지능 기초",
+       "데이터 과학",
+       "논리와 사고"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 물리학, 정보 -진로선택: 직무 의사소통, 기하, 미적분Ⅱ, 경제 수학, 인공지능 수학, 직무 수학, 심화 영어, 직무 영어, 역학과 에너지, 전자기와 양자, 로봇과 공학세계, 생활과학 탐구, 인공지능 기초, 데이터 과학, 논리와 사고"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 과학 / 2순위 수학 / 3순위 영어",
+     "sourceRows": [
+      831
+     ]
+    },
+    {
+     "id": "yeungnam-전기-전자-컴퓨터-전자공학과",
+     "college": "전기·전자·컴퓨터",
+     "name": "전자공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "물리학",
+       "직무 의사소통",
+       "기하",
+       "미적분Ⅱ",
+       "경제 수학",
+       "인공지능 수학",
+       "직무 수학",
+       "심화 영어",
+       "직무 영어",
+       "역학과 에너지",
+       "전자기와 양자",
+       "로봇과 공학세계",
+       "생활과학 탐구",
+       "인공지능 기초",
+       "데이터 과학",
+       "논리와 사고"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 물리학, 정보 -진로선택: 직무 의사소통, 기하, 미적분Ⅱ, 경제 수학, 인공지능 수학, 직무 수학, 심화 영어, 직무 영어, 역학과 에너지, 전자기와 양자, 로봇과 공학세계, 생활과학 탐구, 인공지능 기초, 데이터 과학, 논리와 사고"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 과학 / 2순위 수학 / 3순위 영어",
+     "sourceRows": [
+      832
+     ]
+    },
+    {
+     "id": "yeungnam-전기-전자-컴퓨터-컴퓨터공학전공",
+     "college": "전기·전자·컴퓨터",
+     "name": "컴퓨터공학전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "물리학",
+       "직무 의사소통",
+       "기하",
+       "미적분Ⅱ",
+       "경제 수학",
+       "인공지능 수학",
+       "직무 수학",
+       "심화 영어",
+       "직무 영어",
+       "역학과 에너지",
+       "전자기와 양자",
+       "로봇과 공학세계",
+       "생활과학 탐구",
+       "인공지능 기초",
+       "데이터 과학",
+       "논리와 사고"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 물리학, 정보 -진로선택: 직무 의사소통, 기하, 미적분Ⅱ, 경제 수학, 인공지능 수학, 직무 수학, 심화 영어, 직무 영어, 역학과 에너지, 전자기와 양자, 로봇과 공학세계, 생활과학 탐구, 인공지능 기초, 데이터 과학, 논리와 사고"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 수학 / 2순위 과학 / 3순위 영어",
+     "sourceRows": [
+      833
+     ]
+    },
+    {
+     "id": "yeungnam-전기-전자-컴퓨터-정보통신공학전공",
+     "college": "전기·전자·컴퓨터",
+     "name": "정보통신공학전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "물리학",
+       "직무 의사소통",
+       "기하",
+       "미적분Ⅱ",
+       "경제 수학",
+       "인공지능 수학",
+       "직무 수학",
+       "심화 영어",
+       "직무 영어",
+       "역학과 에너지",
+       "전자기와 양자",
+       "로봇과 공학세계",
+       "생활과학 탐구",
+       "인공지능 기초",
+       "데이터 과학",
+       "논리와 사고"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 물리학, 정보 -진로선택: 직무 의사소통, 기하, 미적분Ⅱ, 경제 수학, 인공지능 수학, 직무 수학, 심화 영어, 직무 영어, 역학과 에너지, 전자기와 양자, 로봇과 공학세계, 생활과학 탐구, 인공지능 기초, 데이터 과학, 논리와 사고"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 수학 / 2순위 영어 / 3순위 과학",
+     "sourceRows": [
+      834
+     ]
+    },
+    {
+     "id": "yeungnam-전기-전자-컴퓨터-소프트웨어융합전공",
+     "college": "전기·전자·컴퓨터",
+     "name": "소프트웨어융합전공",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "화법과 언어",
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "물리학",
+       "직무 의사소통",
+       "기하",
+       "미적분Ⅱ",
+       "경제 수학",
+       "인공지능 수학",
+       "직무 수학",
+       "심화 영어",
+       "직무 영어",
+       "역학과 에너지",
+       "전자기와 양자",
+       "로봇과 공학세계",
+       "생활과학 탐구",
+       "인공지능 기초",
+       "데이터 과학",
+       "논리와 사고"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 화법과 언어, 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 물리학, 정보 -진로선택: 직무 의사소통, 기하, 미적분Ⅱ, 경제 수학, 인공지능 수학, 직무 수학, 심화 영어, 직무 영어, 역학과 에너지, 전자기와 양자, 로봇과 공학세계, 생활과학 탐구, 인공지능 기초, 데이터 과학, 논리와 사고"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 수학 / 2순위 영어 / 3순위 국어",
+     "sourceRows": [
+      835
+     ]
+    },
+    {
+     "id": "yeungnam-재료-신소재공학부",
+     "college": "재료",
+     "name": "신소재공학부",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "물리학",
+       "화학",
+       "생명과학",
+       "지구과학",
+       "기하",
+       "미적분Ⅱ",
+       "경제 수학",
+       "인공지능 수학",
+       "직무 수학",
+       "역학과 에너지",
+       "전자기와 양자",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "세포와 물질대사",
+       "생물의 유전",
+       "생활과학 탐구"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 대수, 미적분Ⅰ, 확률과 통계, 물리학, 화학, 생명과학, 지구과학, 정보 -진로선택: 기하, 미적분Ⅱ, 경제 수학, 인공지능 수학, 직무 수학, 역학과 에너지, 전자기와 양자, 물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전, 생활과학 탐구"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 수학, 과학 / 2순위 영어, 국어",
+     "sourceRows": [
+      836
+     ]
+    },
+    {
+     "id": "yeungnam-재료-차세대반도체학과",
+     "college": "재료",
+     "name": "차세대반도체학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "물리학",
+       "화학",
+       "생명과학",
+       "지구과학",
+       "기하",
+       "미적분Ⅱ",
+       "경제 수학",
+       "인공지능 수학",
+       "직무 수학",
+       "역학과 에너지",
+       "전자기와 양자",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "세포와 물질대사",
+       "생물의 유전",
+       "생활과학 탐구"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 대수, 미적분Ⅰ, 확률과 통계, 물리학, 화학, 생명과학, 지구과학, 정보 -진로선택: 기하, 미적분Ⅱ, 경제 수학, 인공지능 수학, 직무 수학, 역학과 에너지, 전자기와 양자, 물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전, 생활과학 탐구"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 수학 / 2순위 과학 / 3순위 영어",
+     "sourceRows": [
+      837
+     ]
+    },
+    {
+     "id": "yeungnam-화공-고분자-에너지-화학공학부",
+     "college": "화공·고분자·에너지",
+     "name": "화학공학부",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "물리학",
+       "화학",
+       "기하",
+       "미적분Ⅱ",
+       "인공지능 수학",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "역학과 에너지",
+       "전자기와 양자",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "세포와 물질대사",
+       "생물의 유전",
+       "생활과학 탐구"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 물리학, 화학, 생명과학 -진로선택: 기하, 미적분Ⅱ, 인공지능 수학, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 역학과 에너지, 전자기와 양자, 물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전, 생활과학 탐구"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 과학 / 2순위 수학 / 3순위 영어",
+     "sourceRows": [
+      838
+     ]
+    },
+    {
+     "id": "yeungnam-화공-고분자-에너지-파이버시스템공학과",
+     "college": "화공·고분자·에너지",
+     "name": "파이버시스템공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [
+       "대수",
+       "미적분Ⅰ",
+       "확률과 통계",
+       "영어Ⅰ",
+       "영어Ⅱ",
+       "영어 독해와 작문",
+       "물리학",
+       "화학",
+       "기하",
+       "미적분Ⅱ",
+       "인공지능 수학",
+       "영어 발표와 토론",
+       "심화 영어",
+       "심화 영어 독해와 작문",
+       "역학과 에너지",
+       "전자기와 양자",
+       "물질과 에너지",
+       "화학 반응의 세계",
+       "세포와 물질대사",
+       "생물의 유전",
+       "생활과학 탐구"
+      ],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": "-일반선택: 대수, 미적분Ⅰ, 확률과 통계, 영어Ⅰ, 영어Ⅱ, 영어 독해와 작문, 물리학, 화학, 생명과학 -진로선택: 기하, 미적분Ⅱ, 인공지능 수학, 영어 발표와 토론, 심화 영어, 심화 영어 독해와 작문, 역학과 에너지, 전자기와 양자, 물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전, 생활과학 탐구"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "1순위 과학 / 2순위 수학 / 3순위 영어",
+     "sourceRows": [
+      839
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cue",
+   "name": "진주교육대학교",
+   "short": "진주교대",
+   "sourceName": "진주교육대",
+   "area": "경남",
+   "kcueRegion": "영남권",
+   "region": "05-yeongnam",
+   "sourceId": "kcue-2028",
+   "status": "official",
+   "statusLabel": "대교협 2028 취합본 수록",
+   "units": [
+    {
+     "id": "cue-x-초등교육과",
+     "college": "",
+     "name": "초등교육과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [
+       "전 과목"
+      ],
+      "text": "전 과목"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      841
+     ]
+    }
+   ]
+  },
+  {
+   "id": "postech",
+   "name": "포스텍(POSTECH)",
+   "short": "POSTECH",
+   "sourceName": "POSTECH",
+   "area": "경북",
+   "kcueRegion": "영남권",
+   "region": "05-yeongnam",
+   "sourceId": "kcue-2028",
+   "status": "official",
+   "statusLabel": "대교협 2028 취합본 수록",
+   "units": [
+    {
+     "id": "postech-x-반도체공학과",
+     "college": "",
+     "name": "반도체공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [
+       "국어",
+       "수학",
+       "영어",
+       "과학"
+      ],
+      "choices": [],
+      "other": [
+       "과학 전 과목"
+      ],
+      "text": "국어, 수학, 영어, 과학 전 과목"
+     },
+     "recommended": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "note": "",
+     "sourceRows": [
+      840
+     ]
+    }
+   ]
+  }
+ ]
+}
