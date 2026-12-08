@@ -20,6 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PY = sys.executable
+sys.path.insert(0, str(ROOT / "tools"))
 
 
 def run(*args: str) -> subprocess.CompletedProcess:
@@ -42,6 +43,49 @@ class DataToolsTest(unittest.TestCase):
         self.assertEqual(res.returncode, 0, res.stdout + res.stderr)
         after = digest(ROOT / "data" / "universities.json")
         self.assertEqual(before, after, "universities.json 이 최신이 아닙니다. build_data.py 를 다시 돌리세요.")
+
+    def test_every_source_row_is_in_the_data(self):
+        """대교협 엑셀의 1,358행이 하나도 빠짐없이 앱 데이터에 들어갔는지."""
+        from xlsx_read import read_sheet
+
+        rows = read_sheet(ROOT / "data" / "sources" / "2028-kcue-regional-recommended-subjects.xlsx")
+        merged = json.loads((ROOT / "data" / "universities.json").read_text(encoding="utf-8"))
+        by_source = {}
+        for region in merged["regions"]:
+            for u in region["universities"]:
+                if u.get("sourceName"):
+                    by_source[u["sourceName"]] = u
+
+        checked = 0
+        missing = []
+        for r in sorted(rows):
+            if r < 5:
+                continue
+            c = rows[r]
+            if not c.get(3):
+                continue
+            university = by_source.get(c[3])
+            self.assertIsNotNone(university, f"권역 데이터에 없는 대학: {c[3]}")
+            college = c.get(4, "")
+            name = c.get(5, "") or college
+            if not c.get(5):
+                college = ""
+            core = (c.get(6, "") or "").strip()
+            rec = (c.get(7, "") or "").strip()
+
+            def same(a: str, b: str) -> bool:
+                return a == b or (b in ("", "-") and a == "")
+
+            hit = any(
+                same(un["core"]["text"], core) and same(un["recommended"]["text"], rec)
+                for un in university["units"]
+                if un["name"] == name
+            )
+            checked += 1
+            if not hit:
+                missing.append(f"{c[3]} {college} {name}")
+        self.assertGreaterEqual(checked, 1350)
+        self.assertEqual(missing, [], f"엑셀에 있으나 앱 데이터에 없는 행: {missing[:5]}")
 
     def test_merge_data_accepts_template(self):
         res = run("tools/merge_data.py", "--file", "docs/examples/patch-template.json", "--check")

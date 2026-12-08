@@ -13,8 +13,8 @@
 | 구분 | 규모 |
 | --- | ---: |
 | 대학 | 64곳 (권역 6개) |
-| 모집단위 | 1,405개 |
-| 과목이 적힌 모집단위 | 802개 |
+| 모집단위 | 1,407개 |
+| 과목이 적힌 모집단위 | 804개 |
 | 2022 개정 보통교과 과목 카탈로그 | 155과목 |
 | 학기별 마일스톤 | 36개 (6학기) |
 
@@ -207,7 +207,7 @@ python3 tests/pwa_test.py            # PWA·오프라인
   "not offered at my school → joint curriculum / online school" checkboxes.
 - **Milestones** — 36 semester-by-semester tasks for grades 10–12 (192 credits, five-grade GPA system,
   the unified 2028 CSAT), with custom items and a progress bar saved in `localStorage`.
-- **Data** — 64 universities across six regions, 1,405 departments, 802 with named subjects, compiled from
+- **Data** — 64 universities across six regions, 1,407 departments, 804 with named subjects, compiled from
   the Korea Council for University Education's official 2028 regional recommended-subject workbooks and
   individual admissions offices. Nothing is invented: universities whose documents we could not verify are
   labelled *unverified* and left with empty subject fields.

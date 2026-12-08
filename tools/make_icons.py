@@ -145,7 +145,7 @@ def og_image(font_path: str | None) -> Image.Image:
         y = card_y + 76 + i * 46
         d.rounded_rectangle([card_x + 24, y, card_x + 46, y + 22], radius=11, fill=color)
         d.text((card_x + 58, y - 5), label, font=font(22), fill=(40, 52, 66))
-    d.text((card_x + 24, card_y + 322), "대학 64곳 · 모집단위 1,405개", font=font(18), fill=(95, 107, 121))
+    d.text((card_x + 24, card_y + 322), "대학 64곳 · 모집단위 1,407개", font=font(18), fill=(95, 107, 121))
 
     d.rectangle([0, h - 78, w, h], fill=(31, 42, 55))
     d.text((72, h - 56), "jjoljjol.github.io/mygoal  ·  무료 · 설치 없음 · 오프라인 동작",

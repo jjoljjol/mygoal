@@ -235,7 +235,9 @@ def build(verbose: bool = True) -> dict[str, dict]:
         unit = row["unit"]
         if not unit:  # 대학이 계열·학과를 D열 하나에만 적은 경우
             unit, college = college, ""
-        key = (college, unit)
+        # 같은 (단과대, 학과)라도 대학이 다른 기준으로 두 번 실은 경우(예: 서울대 생활과학대학)는
+        # 한 칸에 합치지 않고 별도 모집단위로 남긴다. 내용이 같은 행만 하나로 묶는다.
+        key = (college, unit, (row["core"] or "").strip(), (row["rec"] or "").strip(), (row["note"] or "").strip())
         target = u["unitIndex"].get(key)
         if target is None:
             parsed_core = parse_cell(row["core"], lex)
