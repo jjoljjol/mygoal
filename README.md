@@ -130,8 +130,10 @@ tests/
 }
 ```
 
-`core`/`recommended` 의 `subjects` 는 **2022 개정 카탈로그에 있는 과목명만** 들어갑니다.
-`areas` 는 교과(군), `choices` 는 `{pick, from}` 택일 조건, `text` 는 원문 그대로입니다.
+`core`/`recommended` 의 `subjects` 는 **2022 개정 카탈로그에 있는 과목명만** 들어가고,
+`validate_data.py` 가 **그 과목명이 `text`(원문 칸) 안에 실제로 있는지**까지 검사합니다.
+원문 표기가 다른 경우(예: `물리`→`물리학`, `생물과 유전`→`생물의 유전`)만 `lib_subjects.ALIASES` 에 등록된
+별칭으로 통과합니다. `areas` 는 교과(군), `choices` 는 `{pick, from}` 택일 조건, `text` 는 원문 그대로입니다.
 
 ### 업데이트하는 방법
 

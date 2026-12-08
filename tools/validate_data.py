@@ -21,6 +21,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+from lib_subjects import ALIASES  # noqa: E402  (원문 표기 → 정식 과목명, 검증에 함께 쓴다)
 REGION_DIR = ROOT / "data" / "regions"
 CURRICULUM = ROOT / "data" / "curriculum.json"
 META = ROOT / "data" / "meta.json"
@@ -59,8 +61,9 @@ def warn(msg: str) -> None:
 
 
 def norm(name: str) -> str:
-    s = re.sub(r"[\s\u00a0]", "", name)
-    return s.replace("I", "Ⅰ").replace("II", "Ⅱ")
+    s = re.sub(r"[\s\u00a0·・]", "", name)
+    # 로마숫자와 아라비아숫자를 같은 키로 본다(원문은 "영어1", 카탈로그는 "영어Ⅰ").
+    return s.replace("Ⅲ", "3").replace("Ⅱ", "2").replace("Ⅰ", "1").replace("III", "3").replace("II", "2")
 
 
 def main() -> int:
@@ -153,9 +156,23 @@ def main() -> int:
                     err(f"{uid}: 이름 없는 모집단위 {unit.get('id')}")
                 for key in ("core", "recommended"):
                     cell = unit.get(key) or {}
+                    raw = norm(cell.get("text") or "")
+                    raw_choices = norm(" ".join(" ".join(c.get("from", [])) for c in cell.get("choices", [])))
                     for s in cell.get("subjects", []):
                         if norm(s) not in subject_keys:
                             err(f"{uid}/{unit.get('name')}: 카탈로그에 없는 과목 '{s}'")
+                            continue
+                        if not raw and not raw_choices:
+                            continue
+                        # 과목명은 반드시 그 칸의 원문 안에 있어야 한다(지어낸 과목 차단).
+                        if norm(s) in raw or norm(s) in raw_choices:
+                            continue
+                        alias_hit = any(
+                            norm(s) == norm(target) and norm(source) in raw
+                            for source, target in ALIASES.items()
+                        )
+                        if not alias_hit:
+                            err(f"{uid}/{unit.get('name')}: 원문에 없는 과목 '{s}' (원문: {cell.get('text')})")
                     for a in cell.get("areas", []):
                         if a not in AREAS:
                             err(f"{uid}/{unit.get('name')}: 알 수 없는 교과군 '{a}'")
