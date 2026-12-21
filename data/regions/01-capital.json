@@ -8,7 +8,7 @@
   "인천"
  ],
  "dataVersion": "2028.1",
- "lastUpdated": "2026-12-09",
+ "lastUpdated": "2026-12-21",
  "universities": [
   {
    "id": "catholic",
@@ -11653,13 +11653,12 @@
    "id": "uos",
    "name": "서울시립대학교",
    "short": "서울시립대",
-   "sourceName": "서울시립대",
    "area": "서울",
    "kcueRegion": "수도권",
    "region": "01-capital",
-   "sourceId": "kcue-2028",
-   "status": "official",
-   "statusLabel": "대교협 2028 취합본 수록",
+   "sourceId": "uos-2028",
+   "status": "official-direct",
+   "statusLabel": "대학 입학처 원문(2026.12)",
    "units": [
     {
      "id": "uos-x-행정학과",
@@ -11668,27 +11667,23 @@
      "kind": "specified",
      "core": {
       "subjects": [],
-      "areas": [
-       "국어",
-       "영어",
-       "수학",
-       "사회"
-      ],
-      "choices": [],
-      "other": [],
-      "text": "국어, 영어, 수학, 사회"
-     },
-     "recommended": {
-      "subjects": [],
       "areas": [],
       "choices": [],
       "other": [],
       "text": ""
      },
-     "note": "",
-     "sourceRows": [
-      359
-     ]
+     "recommended": {
+      "subjects": [],
+      "areas": [
+       "사회"
+      ],
+      "choices": [],
+      "other": [
+       "일반선택, 진로선택 중 3과목 이상"
+      ],
+      "text": "사회: 일반선택, 진로선택 중 3과목 이상"
+     },
+     "note": "사회 교과 일반선택·진로선택 중 3과목 이상"
     },
     {
      "id": "uos-x-국제관계학과",
@@ -11697,26 +11692,24 @@
      "kind": "specified",
      "core": {
       "subjects": [],
-      "areas": [
-       "국어",
-       "영어",
-       "사회"
-      ],
-      "choices": [],
-      "other": [],
-      "text": "국어, 영어, 사회"
-     },
-     "recommended": {
-      "subjects": [],
       "areas": [],
       "choices": [],
       "other": [],
       "text": ""
      },
-     "note": "",
-     "sourceRows": [
-      360
-     ]
+     "recommended": {
+      "subjects": [],
+      "areas": [
+       "사회",
+       "영어"
+      ],
+      "choices": [],
+      "other": [
+       "일반선택, 진로선택 중 3과목 이상"
+      ],
+      "text": "사회: 일반선택, 진로선택 중 3과목 이상 / 영어: 일반선택, 진로선택 중 3과목 이상"
+     },
+     "note": "사회·영어 교과 각각 일반선택·진로선택 중 3과목 이상"
     },
     {
      "id": "uos-x-경제학부",
@@ -11725,27 +11718,24 @@
      "kind": "specified",
      "core": {
       "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "recommended": {
+      "subjects": [
+       "미적분Ⅰ",
+       "확률과 통계"
+      ],
       "areas": [
        "수학"
       ],
       "choices": [],
       "other": [],
-      "text": "수학"
+      "text": "수학: 미적분Ⅰ, 확률과 통계"
      },
-     "recommended": {
-      "subjects": [],
-      "areas": [
-       "영어",
-       "사회"
-      ],
-      "choices": [],
-      "other": [],
-      "text": "영어, 사회"
-     },
-     "note": "",
-     "sourceRows": [
-      361
-     ]
+     "note": ""
     },
     {
      "id": "uos-x-사회복지학과",
@@ -11754,27 +11744,23 @@
      "kind": "specified",
      "core": {
       "subjects": [],
-      "areas": [
-       "국어",
-       "영어",
-       "수학",
-       "사회"
-      ],
-      "choices": [],
-      "other": [],
-      "text": "국어, 영어, 수학, 사회"
-     },
-     "recommended": {
-      "subjects": [],
       "areas": [],
       "choices": [],
       "other": [],
       "text": ""
      },
-     "note": "",
-     "sourceRows": [
-      362
-     ]
+     "recommended": {
+      "subjects": [],
+      "areas": [
+       "사회"
+      ],
+      "choices": [],
+      "other": [
+       "일반선택, 진로선택 중 3과목 이상"
+      ],
+      "text": "사회: 일반선택, 진로선택 중 3과목 이상"
+     },
+     "note": "사회 교과 일반선택·진로선택 중 3과목 이상"
     },
     {
      "id": "uos-x-세무학과",
@@ -11783,42 +11769,35 @@
      "kind": "specified",
      "core": {
       "subjects": [],
-      "areas": [
-       "국어",
-       "영어",
-       "수학",
-       "사회"
-      ],
-      "choices": [],
-      "other": [],
-      "text": "국어, 영어, 수학, 사회"
-     },
-     "recommended": {
-      "subjects": [],
       "areas": [],
       "choices": [],
       "other": [],
       "text": ""
      },
-     "note": "",
-     "sourceRows": [
-      363
-     ]
+     "recommended": {
+      "subjects": [],
+      "areas": [
+       "사회"
+      ],
+      "choices": [],
+      "other": [
+       "일반선택, 진로선택 중 3과목 이상"
+      ],
+      "text": "사회: 일반선택, 진로선택 중 3과목 이상"
+     },
+     "note": "사회 교과 일반선택·진로선택 중 3과목 이상"
     },
     {
      "id": "uos-x-경영학부",
      "college": "",
      "name": "경영학부",
-     "kind": "specified",
+     "kind": "no_spec",
      "core": {
       "subjects": [],
-      "areas": [
-       "수학",
-       "영어"
-      ],
+      "areas": [],
       "choices": [],
       "other": [],
-      "text": "수학, 영어"
+      "text": ""
      },
      "recommended": {
       "subjects": [],
@@ -11827,10 +11806,7 @@
       "other": [],
       "text": ""
      },
-     "note": "",
-     "sourceRows": [
-      364
-     ]
+     "note": "권장과목 미제시(2026.12.11 안내문)"
     },
     {
      "id": "uos-x-영어영문학과",
@@ -11839,28 +11815,23 @@
      "kind": "specified",
      "core": {
       "subjects": [],
-      "areas": [
-       "영어"
-      ],
+      "areas": [],
       "choices": [],
       "other": [],
-      "text": "영어"
+      "text": ""
      },
      "recommended": {
       "subjects": [],
       "areas": [
-       "국어",
-       "수학",
-       "사회"
+       "영어"
       ],
       "choices": [],
-      "other": [],
-      "text": "국어, 수학, 사회"
+      "other": [
+       "일반선택, 진로선택 중 3과목 이상"
+      ],
+      "text": "영어: 일반선택, 진로선택 중 3과목 이상"
      },
-     "note": "",
-     "sourceRows": [
-      365
-     ]
+     "note": "영어 교과 일반선택·진로선택 중 3과목 이상"
     },
     {
      "id": "uos-x-국어국문학과",
@@ -11869,27 +11840,23 @@
      "kind": "specified",
      "core": {
       "subjects": [],
-      "areas": [
-       "국어"
-      ],
+      "areas": [],
       "choices": [],
       "other": [],
-      "text": "국어"
+      "text": ""
      },
      "recommended": {
       "subjects": [],
       "areas": [
-       "영어",
-       "사회"
+       "국어"
       ],
       "choices": [],
-      "other": [],
-      "text": "영어, 사회"
+      "other": [
+       "일반선택, 진로선택 중 3과목 이상"
+      ],
+      "text": "국어: 일반선택, 진로선택 중 3과목 이상"
      },
-     "note": "",
-     "sourceRows": [
-      366
-     ]
+     "note": "국어 교과 일반선택·진로선택 중 3과목 이상"
     },
     {
      "id": "uos-x-국사학과",
@@ -11898,44 +11865,35 @@
      "kind": "specified",
      "core": {
       "subjects": [],
-      "areas": [
-       "사회"
-      ],
+      "areas": [],
       "choices": [],
       "other": [],
-      "text": "역사"
+      "text": ""
      },
      "recommended": {
       "subjects": [],
       "areas": [
-       "국어",
        "사회"
       ],
       "choices": [],
-      "other": [],
-      "text": "국어, 사회"
+      "other": [
+       "일반선택, 진로선택 중 3과목 이상"
+      ],
+      "text": "사회: 일반선택, 진로선택 중 3과목 이상"
      },
-     "note": "",
-     "sourceRows": [
-      367
-     ]
+     "note": "사회 교과 일반선택·진로선택 중 3과목 이상"
     },
     {
      "id": "uos-x-철학과",
      "college": "",
      "name": "철학과",
-     "kind": "specified",
+     "kind": "no_spec",
      "core": {
       "subjects": [],
-      "areas": [
-       "국어",
-       "영어",
-       "수학",
-       "사회"
-      ],
+      "areas": [],
       "choices": [],
       "other": [],
-      "text": "국어, 영어, 수학, 사회"
+      "text": ""
      },
      "recommended": {
       "subjects": [],
@@ -11944,10 +11902,7 @@
       "other": [],
       "text": ""
      },
-     "note": "",
-     "sourceRows": [
-      368
-     ]
+     "note": "권장과목 미제시(2026.12.11 안내문)"
     },
     {
      "id": "uos-x-중국어문화학과",
@@ -11956,26 +11911,23 @@
      "kind": "specified",
      "core": {
       "subjects": [],
-      "areas": [
-       "국어",
-       "영어",
-       "사회"
-      ],
-      "choices": [],
-      "other": [],
-      "text": "국어, 영어, 사회"
-     },
-     "recommended": {
-      "subjects": [],
       "areas": [],
       "choices": [],
       "other": [],
       "text": ""
      },
-     "note": "",
-     "sourceRows": [
-      369
-     ]
+     "recommended": {
+      "subjects": [],
+      "areas": [
+       "사회"
+      ],
+      "choices": [],
+      "other": [
+       "일반선택, 진로선택 중 3과목 이상"
+      ],
+      "text": "사회: 일반선택, 진로선택 중 3과목 이상"
+     },
+     "note": "사회 교과 일반선택·진로선택 중 3과목 이상"
     },
     {
      "id": "uos-x-도시행정학과",
@@ -11984,27 +11936,26 @@
      "kind": "specified",
      "core": {
       "subjects": [],
-      "areas": [
-       "국어",
-       "영어",
-       "수학",
-       "사회"
-      ],
-      "choices": [],
-      "other": [],
-      "text": "국어, 영어, 수학, 사회"
-     },
-     "recommended": {
-      "subjects": [],
       "areas": [],
       "choices": [],
       "other": [],
       "text": ""
      },
-     "note": "",
-     "sourceRows": [
-      370
-     ]
+     "recommended": {
+      "subjects": [
+       "확률과 통계"
+      ],
+      "areas": [
+       "수학",
+       "사회"
+      ],
+      "choices": [],
+      "other": [
+       "일반선택, 진로선택 중 3과목 이상"
+      ],
+      "text": "수학: 확률과 통계 / 사회: 일반선택, 진로선택 중 3과목 이상"
+     },
+     "note": "사회 교과 일반선택·진로선택 중 3과목 이상 · 수학 확률과 통계"
     },
     {
      "id": "uos-x-도시사회학과",
@@ -12020,15 +11971,41 @@
      },
      "recommended": {
       "subjects": [],
+      "areas": [
+       "사회"
+      ],
+      "choices": [],
+      "other": [
+       "일반선택, 진로선택 중 3과목 이상"
+      ],
+      "text": "사회: 일반선택, 진로선택 중 3과목 이상"
+     },
+     "note": "사회 교과 일반선택·진로선택 중 3과목 이상"
+    },
+    {
+     "id": "uos-x-자유전공학부-인문",
+     "college": "",
+     "name": "자유전공학부(인문)",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
       "areas": [],
       "choices": [],
       "other": [],
       "text": ""
      },
-     "note": "",
-     "sourceRows": [
-      371
-     ]
+     "recommended": {
+      "subjects": [],
+      "areas": [
+       "사회"
+      ],
+      "choices": [],
+      "other": [
+       "일반선택, 진로선택 중 3과목 이상"
+      ],
+      "text": "사회: 일반선택, 진로선택 중 3과목 이상"
+     },
+     "note": "사회 교과 일반선택·진로선택 중 3과목 이상"
     },
     {
      "id": "uos-x-전자전기컴퓨터공학부",
@@ -12036,27 +12013,29 @@
      "name": "전자전기컴퓨터공학부",
      "kind": "specified",
      "core": {
-      "subjects": [
-       "물리학"
-      ],
-      "areas": [],
-      "choices": [],
-      "other": [
-       "수학(특히 미적분)"
-      ],
-      "text": "수학(특히 미적분), 물리"
-     },
-     "recommended": {
       "subjects": [],
       "areas": [],
       "choices": [],
       "other": [],
       "text": ""
      },
-     "note": "",
-     "sourceRows": [
-      372
-     ]
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ",
+       "기하",
+       "물리학",
+       "역학과 에너지",
+       "전자기와 양자"
+      ],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학: 미적분Ⅱ, 기하 / 과학 일반선택: 물리학 / 과학 진로선택: 역학과 에너지, 전자기와 양자"
+     },
+     "note": ""
     },
     {
      "id": "uos-x-화학공학과",
@@ -12064,28 +12043,68 @@
      "name": "화학공학과",
      "kind": "specified",
      "core": {
-      "subjects": [
-       "물리학",
-       "화학"
-      ],
-      "areas": [],
-      "choices": [],
-      "other": [
-       "수학(특히 미적분)"
-      ],
-      "text": "수학(특히 미적분), 물리, 화학"
-     },
-     "recommended": {
       "subjects": [],
       "areas": [],
       "choices": [],
       "other": [],
       "text": ""
      },
-     "note": "",
-     "sourceRows": [
-      373
-     ]
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ",
+       "물리학",
+       "화학"
+      ],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [
+       {
+        "pick": 2,
+        "from": [
+         "역학과 에너지",
+         "전자기와 양자",
+         "물질과 에너지",
+         "화학 반응의 세계"
+        ]
+       }
+      ],
+      "other": [],
+      "text": "수학: 미적분Ⅱ / 과학 일반선택: 물리학, 화학 / 과학 진로선택: 역학과 에너지, 전자기와 양자, 물질과 에너지, 화학 반응의 세계 중 2과목 이상"
+     },
+     "note": ""
+    },
+    {
+     "id": "uos-x-기계정보공학과",
+     "college": "",
+     "name": "기계정보공학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "recommended": {
+      "subjects": [
+       "확률과 통계",
+       "미적분Ⅱ",
+       "기하",
+       "물리학",
+       "역학과 에너지",
+       "전자기와 양자"
+      ],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학: 확률과 통계, 미적분Ⅱ, 기하 / 과학 일반선택: 물리학 / 과학 진로선택: 역학과 에너지, 전자기와 양자"
+     },
+     "note": ""
     },
     {
      "id": "uos-x-신소재공학과",
@@ -12100,46 +12119,30 @@
       "text": ""
      },
      "recommended": {
-      "subjects": [],
-      "areas": [],
-      "choices": [],
-      "other": [],
-      "text": ""
-     },
-     "note": "",
-     "sourceRows": [
-      374
-     ]
-    },
-    {
-     "id": "uos-x-기계정보공학과",
-     "college": "",
-     "name": "기계정보공학과",
-     "kind": "specified",
-     "core": {
-      "subjects": [],
-      "areas": [],
-      "choices": [],
-      "other": [
-       "미적분"
-      ],
-      "text": "미적분"
-     },
-     "recommended": {
       "subjects": [
-       "기하",
-       "확률과 통계",
-       "물리학"
+       "미적분Ⅱ",
+       "물리학",
+       "화학"
       ],
-      "areas": [],
-      "choices": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [
+       {
+        "pick": 2,
+        "from": [
+         "역학과 에너지",
+         "전자기와 양자",
+         "물질과 에너지",
+         "화학 반응의 세계"
+        ]
+       }
+      ],
       "other": [],
-      "text": "기하, 확률과 통계, 물리"
+      "text": "수학: 미적분Ⅱ / 과학 일반선택: 물리학, 화학 / 과학 진로선택: 역학과 에너지, 전자기와 양자, 물질과 에너지, 화학 반응의 세계 중 2과목 이상"
      },
-     "note": "",
-     "sourceRows": [
-      375
-     ]
+     "note": ""
     },
     {
      "id": "uos-x-토목공학과",
@@ -12147,27 +12150,28 @@
      "name": "토목공학과",
      "kind": "specified",
      "core": {
-      "subjects": [
-       "물리학"
-      ],
-      "areas": [],
-      "choices": [],
-      "other": [
-       "수학(특히 미적분)"
-      ],
-      "text": "수학(특히 미적분), 물리"
-     },
-     "recommended": {
       "subjects": [],
       "areas": [],
       "choices": [],
       "other": [],
       "text": ""
      },
-     "note": "",
-     "sourceRows": [
-      376
-     ]
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ",
+       "물리학",
+       "역학과 에너지",
+       "전자기와 양자"
+      ],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학: 미적분Ⅱ / 과학 일반선택: 물리학 / 과학 진로선택: 역학과 에너지, 전자기와 양자"
+     },
+     "note": ""
     },
     {
      "id": "uos-x-컴퓨터과학부",
@@ -12178,24 +12182,26 @@
       "subjects": [],
       "areas": [],
       "choices": [],
-      "other": [
-       "수학(특히 미적분)"
-      ],
-      "text": "수학(특히 미적분)"
+      "other": [],
+      "text": ""
      },
      "recommended": {
-      "subjects": [],
+      "subjects": [
+       "미적분Ⅱ",
+       "기하",
+       "물리학"
+      ],
       "areas": [
+       "수학",
        "과학"
       ],
       "choices": [],
-      "other": [],
-      "text": "과학"
+      "other": [
+       "일반선택, 진로선택 중 2과목 이상(물리학 포함)"
+      ],
+      "text": "수학: 미적분Ⅱ, 기하 / 과학: 물리학을 포함하여 일반선택, 진로선택 중 2과목 이상"
      },
-     "note": "",
-     "sourceRows": [
-      377
-     ]
+     "note": "과학: 물리학을 포함하여 일반선택·진로선택 중 2과목 이상"
     },
     {
      "id": "uos-x-인공지능학과",
@@ -12211,17 +12217,45 @@
      },
      "recommended": {
       "subjects": [
+       "확률과 통계",
+       "미적분Ⅱ",
        "물리학"
       ],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학: 확률과 통계, 미적분Ⅱ / 과학 일반선택: 물리학"
+     },
+     "note": ""
+    },
+    {
+     "id": "uos-x-수학과",
+     "college": "",
+     "name": "수학과",
+     "kind": "specified",
+     "core": {
+      "subjects": [],
       "areas": [],
       "choices": [],
       "other": [],
-      "text": "물리"
+      "text": ""
      },
-     "note": "",
-     "sourceRows": [
-      378
-     ]
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ",
+       "기하"
+      ],
+      "areas": [
+       "수학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학: 미적분Ⅱ, 기하"
+     },
+     "note": ""
     },
     {
      "id": "uos-x-통계학과",
@@ -12230,24 +12264,24 @@
      "kind": "specified",
      "core": {
       "subjects": [],
-      "areas": [
-       "수학"
-      ],
-      "choices": [],
-      "other": [],
-      "text": "수학"
-     },
-     "recommended": {
-      "subjects": [],
       "areas": [],
       "choices": [],
       "other": [],
       "text": ""
      },
-     "note": "",
-     "sourceRows": [
-      379
-     ]
+     "recommended": {
+      "subjects": [
+       "확률과 통계",
+       "미적분Ⅱ"
+      ],
+      "areas": [
+       "수학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학: 확률과 통계, 미적분Ⅱ"
+     },
+     "note": ""
     },
     {
      "id": "uos-x-물리학과",
@@ -12255,28 +12289,29 @@
      "name": "물리학과",
      "kind": "specified",
      "core": {
-      "subjects": [
-       "기하",
-       "물리학"
-      ],
-      "areas": [
-       "수학"
-      ],
-      "choices": [],
-      "other": [],
-      "text": "수학(미적분, 기하), 물리"
-     },
-     "recommended": {
       "subjects": [],
       "areas": [],
       "choices": [],
       "other": [],
       "text": ""
      },
-     "note": "",
-     "sourceRows": [
-      380
-     ]
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ",
+       "기하",
+       "물리학",
+       "역학과 에너지",
+       "전자기와 양자"
+      ],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학: 미적분Ⅱ, 기하 / 과학 일반선택: 물리학 / 과학 진로선택: 역학과 에너지, 전자기와 양자"
+     },
+     "note": ""
     },
     {
      "id": "uos-x-생명과학과",
@@ -12284,27 +12319,37 @@
      "name": "생명과학과",
      "kind": "specified",
      "core": {
-      "subjects": [
-       "생명과학"
-      ],
+      "subjects": [],
       "areas": [],
       "choices": [],
       "other": [],
-      "text": "생명과학"
+      "text": ""
      },
      "recommended": {
       "subjects": [
+       "미적분Ⅱ",
+       "생명과학",
        "화학"
       ],
-      "areas": [],
-      "choices": [],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [
+       {
+        "pick": 2,
+        "from": [
+         "세포와 물질대사",
+         "생물의 유전",
+         "물질과 에너지",
+         "화학 반응의 세계"
+        ]
+       }
+      ],
       "other": [],
-      "text": "화학"
+      "text": "수학: 미적분Ⅱ / 과학 일반선택: 생명과학, 화학 / 과학 진로선택: 세포와 물질대사, 생물의 유전, 물질과 에너지, 화학 반응의 세계 중 2과목 이상"
      },
-     "note": "",
-     "sourceRows": [
-      381
-     ]
+     "note": ""
     },
     {
      "id": "uos-x-환경원예학과",
@@ -12312,27 +12357,37 @@
      "name": "환경원예학과",
      "kind": "specified",
      "core": {
-      "subjects": [
-       "화학"
-      ],
-      "areas": [
-       "과학"
-      ],
-      "choices": [],
-      "other": [],
-      "text": "과학(특히 생명과학, 화학)"
-     },
-     "recommended": {
       "subjects": [],
       "areas": [],
       "choices": [],
       "other": [],
       "text": ""
      },
-     "note": "",
-     "sourceRows": [
-      382
-     ]
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ",
+       "생명과학",
+       "화학"
+      ],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [
+       {
+        "pick": 2,
+        "from": [
+         "세포와 물질대사",
+         "생물의 유전",
+         "물질과 에너지",
+         "화학 반응의 세계"
+        ]
+       }
+      ],
+      "other": [],
+      "text": "수학: 미적분Ⅱ / 과학 일반선택: 생명과학, 화학 / 과학 진로선택: 세포와 물질대사, 생물의 유전, 물질과 에너지, 화학 반응의 세계 중 2과목 이상"
+     },
+     "note": ""
     },
     {
      "id": "uos-x-융합응용화학과",
@@ -12340,27 +12395,28 @@
      "name": "융합응용화학과",
      "kind": "specified",
      "core": {
-      "subjects": [
-       "화학"
-      ],
-      "areas": [],
-      "choices": [],
-      "other": [],
-      "text": "화학"
-     },
-     "recommended": {
       "subjects": [],
       "areas": [],
       "choices": [],
-      "other": [
-       "수학(특히 미적분)"
-      ],
-      "text": "수학(특히 미적분)"
+      "other": [],
+      "text": ""
      },
-     "note": "",
-     "sourceRows": [
-      383
-     ]
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ",
+       "화학",
+       "물질과 에너지",
+       "화학 반응의 세계"
+      ],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학: 미적분Ⅱ / 과학 일반선택: 화학 / 과학 진로선택: 물질과 에너지, 화학 반응의 세계"
+     },
+     "note": ""
     },
     {
      "id": "uos-x-건축학부-건축공학전공",
@@ -12368,29 +12424,29 @@
      "name": "건축학부 건축공학전공",
      "kind": "specified",
      "core": {
-      "subjects": [
-       "기하",
-       "물리학"
-      ],
-      "areas": [
-       "수학",
-       "영어"
-      ],
-      "choices": [],
-      "other": [],
-      "text": "수학(특히 미적분, 기하), 물리, 영어"
-     },
-     "recommended": {
       "subjects": [],
       "areas": [],
       "choices": [],
       "other": [],
       "text": ""
      },
-     "note": "",
-     "sourceRows": [
-      384
-     ]
+     "recommended": {
+      "subjects": [
+       "확률과 통계",
+       "미적분Ⅱ",
+       "기하",
+       "물리학",
+       "역학과 에너지"
+      ],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학: 확률과 통계, 미적분Ⅱ, 기하 / 과학 일반선택: 물리학 / 과학 진로선택: 역학과 에너지"
+     },
+     "note": ""
     },
     {
      "id": "uos-x-건축학부-건축학전공",
@@ -12398,6 +12454,13 @@
      "name": "건축학부 건축학전공",
      "kind": "specified",
      "core": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "recommended": {
       "subjects": [
        "기하",
        "지구과학",
@@ -12406,25 +12469,25 @@
       ],
       "areas": [
        "수학",
-       "과학",
-       "국어",
-       "영어"
+       "과학"
       ],
-      "choices": [],
+      "choices": [
+       {
+        "pick": 2,
+        "from": [
+         "지구시스템과학",
+         "행성우주과학",
+         "역학과 에너지",
+         "전자기와 양자",
+         "물질과 에너지",
+         "화학 반응의 세계"
+        ]
+       }
+      ],
       "other": [],
-      "text": "국어, 영어, 수학(기하), 과학(지구과학, 물리, 화학)"
+      "text": "수학: 기하 / 과학 일반선택: 지구과학, 물리학, 화학 / 과학 진로선택: 지구시스템과학, 행성우주과학, 역학과 에너지, 전자기와 양자, 물질과 에너지, 화학 반응의 세계 중 2과목 이상"
      },
-     "recommended": {
-      "subjects": [],
-      "areas": [],
-      "choices": [],
-      "other": [],
-      "text": ""
-     },
-     "note": "",
-     "sourceRows": [
-      385
-     ]
+     "note": ""
     },
     {
      "id": "uos-x-도시공학과",
@@ -12433,26 +12496,24 @@
      "kind": "specified",
      "core": {
       "subjects": [],
-      "areas": [
-       "국어",
-       "영어",
-       "수학"
-      ],
-      "choices": [],
-      "other": [],
-      "text": "국어, 영어, 수학"
-     },
-     "recommended": {
-      "subjects": [],
       "areas": [],
       "choices": [],
       "other": [],
       "text": ""
      },
-     "note": "",
-     "sourceRows": [
-      386
-     ]
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ",
+       "기하"
+      ],
+      "areas": [
+       "수학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학: 미적분Ⅱ, 기하"
+     },
+     "note": ""
     },
     {
      "id": "uos-x-교통공학과",
@@ -12460,27 +12521,37 @@
      "name": "교통공학과",
      "kind": "specified",
      "core": {
-      "subjects": [
-       "물리학"
-      ],
-      "areas": [
-       "수학"
-      ],
-      "choices": [],
-      "other": [],
-      "text": "수학, 물리"
-     },
-     "recommended": {
       "subjects": [],
       "areas": [],
       "choices": [],
       "other": [],
       "text": ""
      },
-     "note": "",
-     "sourceRows": [
-      387
-     ]
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ",
+       "물리학",
+       "지구과학"
+      ],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [
+       {
+        "pick": 2,
+        "from": [
+         "역학과 에너지",
+         "전자기와 양자",
+         "지구시스템과학",
+         "행성우주과학"
+        ]
+       }
+      ],
+      "other": [],
+      "text": "수학: 미적분Ⅱ / 과학 일반선택: 물리학, 지구과학 / 과학 진로선택: 역학과 에너지, 전자기와 양자, 지구시스템과학, 행성우주과학 중 2과목 이상"
+     },
+     "note": ""
     },
     {
      "id": "uos-x-조경학과",
@@ -12489,28 +12560,33 @@
      "kind": "specified",
      "core": {
       "subjects": [],
-      "areas": [
-       "국어",
-       "영어",
-       "수학",
-       "과학",
-       "사회"
-      ],
-      "choices": [],
-      "other": [],
-      "text": "국어, 영어, 수학, 과학, 사회"
-     },
-     "recommended": {
-      "subjects": [],
       "areas": [],
       "choices": [],
       "other": [],
       "text": ""
      },
-     "note": "",
-     "sourceRows": [
-      388
-     ]
+     "recommended": {
+      "subjects": [
+       "확률과 통계",
+       "한국지리 탐구",
+       "도시의 미래 탐구",
+       "기후변화와 지속가능한 세계",
+       "독서와 작문",
+       "주제 탐구 독서"
+      ],
+      "areas": [
+       "수학",
+       "과학",
+       "사회",
+       "국어"
+      ],
+      "choices": [],
+      "other": [
+       "일반선택, 진로선택 중 2과목 이상"
+      ],
+      "text": "수학: 확률과 통계 / 과학: 일반선택, 진로선택 중 2과목 이상 / * 조경학과: 사회 교과(한국지리 탐구, 도시의 미래 탐구, 기후변화와 지속가능한 세계), 국어 교과(독서와 작문, 주제 탐구 독서) 이수를 권장"
+     },
+     "note": "과학: 일반선택·진로선택 중 2과목 이상 · 원문 각주: 조경학과는 사회 교과(한국지리 탐구, 도시의 미래 탐구, 기후변화와 지속가능한 세계), 국어 교과(독서와 작문, 주제 탐구 독서) 이수를 권장"
     },
     {
      "id": "uos-x-환경공학부",
@@ -12519,27 +12595,36 @@
      "kind": "specified",
      "core": {
       "subjects": [],
-      "areas": [
-       "수학"
-      ],
-      "choices": [],
-      "other": [],
-      "text": "수학"
-     },
-     "recommended": {
-      "subjects": [
-       "화학",
-       "물리학"
-      ],
       "areas": [],
       "choices": [],
       "other": [],
-      "text": "화학, 물리"
+      "text": ""
      },
-     "note": "",
-     "sourceRows": [
-      389
-     ]
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ",
+       "물리학",
+       "화학"
+      ],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [
+       {
+        "pick": 2,
+        "from": [
+         "역학과 에너지",
+         "전자기와 양자",
+         "물질과 에너지",
+         "화학 반응의 세계"
+        ]
+       }
+      ],
+      "other": [],
+      "text": "수학: 미적분Ⅱ / 과학 일반선택: 물리학, 화학 / 과학 진로선택: 역학과 에너지, 전자기와 양자, 물질과 에너지, 화학 반응의 세계 중 2과목 이상"
+     },
+     "note": ""
     },
     {
      "id": "uos-x-공간정보공학과",
@@ -12547,58 +12632,37 @@
      "name": "공간정보공학과",
      "kind": "specified",
      "core": {
+      "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "recommended": {
       "subjects": [
+       "미적분Ⅱ",
        "지구과학",
        "물리학"
       ],
       "areas": [
+       "수학",
        "과학"
       ],
-      "choices": [],
-      "other": [
-       "수학(특히 미적분)"
+      "choices": [
+       {
+        "pick": 2,
+        "from": [
+         "지구시스템과학",
+         "행성우주과학",
+         "역학과 에너지",
+         "전자기와 양자"
+        ]
+       }
       ],
-      "text": "수학(특히 미적분), 과학(지구과학, 물리학)"
-     },
-     "recommended": {
-      "subjects": [],
-      "areas": [],
-      "choices": [],
       "other": [],
-      "text": ""
+      "text": "수학: 미적분Ⅱ / 과학 일반선택: 지구과학, 물리학 / 과학 진로선택: 지구시스템과학, 행성우주과학, 역학과 에너지, 전자기와 양자 중 2과목 이상"
      },
-     "note": "",
-     "sourceRows": [
-      390
-     ]
-    },
-    {
-     "id": "uos-x-자유전공학부-인문",
-     "college": "",
-     "name": "자유전공학부(인문)",
-     "kind": "specified",
-     "core": {
-      "subjects": [],
-      "areas": [
-       "국어",
-       "영어",
-       "사회"
-      ],
-      "choices": [],
-      "other": [],
-      "text": "국어, 영어, 사회"
-     },
-     "recommended": {
-      "subjects": [],
-      "areas": [],
-      "choices": [],
-      "other": [],
-      "text": ""
-     },
-     "note": "",
-     "sourceRows": [
-      391
-     ]
+     "note": ""
     },
     {
      "id": "uos-x-자유전공학부-자연",
@@ -12607,28 +12671,26 @@
      "kind": "specified",
      "core": {
       "subjects": [],
+      "areas": [],
+      "choices": [],
+      "other": [],
+      "text": ""
+     },
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ"
+      ],
       "areas": [
        "수학",
        "과학"
       ],
       "choices": [],
-      "other": [],
-      "text": "수학, 과학"
-     },
-     "recommended": {
-      "subjects": [],
-      "areas": [
-       "국어",
-       "영어"
+      "other": [
+       "일반선택, 진로선택 중 3과목 이상"
       ],
-      "choices": [],
-      "other": [],
-      "text": "국어, 영어"
+      "text": "수학: 미적분Ⅱ / 과학: 일반선택, 진로선택 중 3과목 이상"
      },
-     "note": "",
-     "sourceRows": [
-      392
-     ]
+     "note": "과학: 일반선택·진로선택 중 3과목 이상"
     },
     {
      "id": "uos-x-첨단융합학부-융합바이오헬스전공",
@@ -12636,28 +12698,37 @@
      "name": "첨단융합학부 융합바이오헬스전공",
      "kind": "specified",
      "core": {
-      "subjects": [
-       "화학",
-       "생명과학"
-      ],
-      "areas": [],
-      "choices": [],
-      "other": [
-       "수학(특히 미적분)"
-      ],
-      "text": "수학(특히 미적분), 화학, 생명과학"
-     },
-     "recommended": {
       "subjects": [],
       "areas": [],
       "choices": [],
       "other": [],
       "text": ""
      },
-     "note": "",
-     "sourceRows": [
-      393
-     ]
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ",
+       "화학",
+       "생명과학"
+      ],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [
+       {
+        "pick": 2,
+        "from": [
+         "물질과 에너지",
+         "화학 반응의 세계",
+         "세포와 물질대사",
+         "생물의 유전"
+        ]
+       }
+      ],
+      "other": [],
+      "text": "수학: 미적분Ⅱ / 과학 일반선택: 화학, 생명과학 / 과학 진로선택: 물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전 중 2과목 이상"
+     },
+     "note": ""
     },
     {
      "id": "uos-x-첨단융합학부-첨단인공지능전공",
@@ -12666,24 +12737,26 @@
      "kind": "specified",
      "core": {
       "subjects": [],
-      "areas": [
-       "수학"
-      ],
-      "choices": [],
-      "other": [],
-      "text": "수학"
-     },
-     "recommended": {
-      "subjects": [],
       "areas": [],
       "choices": [],
       "other": [],
       "text": ""
      },
-     "note": "",
-     "sourceRows": [
-      394
-     ]
+     "recommended": {
+      "subjects": [
+       "확률과 통계",
+       "미적분Ⅱ",
+       "물리학"
+      ],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학: 확률과 통계, 미적분Ⅱ / 과학 일반선택: 물리학"
+     },
+     "note": ""
     },
     {
      "id": "uos-x-첨단융합학부-지능형반도체전공",
@@ -12691,30 +12764,31 @@
      "name": "첨단융합학부 지능형반도체전공",
      "kind": "specified",
      "core": {
-      "subjects": [
-       "물리학",
-       "화학"
-      ],
-      "areas": [
-       "수학"
-      ],
-      "choices": [],
-      "other": [],
-      "text": "수학, 물리, 화학"
-     },
-     "recommended": {
       "subjects": [],
       "areas": [],
       "choices": [],
       "other": [],
       "text": ""
      },
-     "note": "",
-     "sourceRows": [
-      395
-     ]
+     "recommended": {
+      "subjects": [
+       "미적분Ⅱ",
+       "물리학",
+       "역학과 에너지",
+       "전자기와 양자"
+      ],
+      "areas": [
+       "수학",
+       "과학"
+      ],
+      "choices": [],
+      "other": [],
+      "text": "수학: 미적분Ⅱ / 과학 일반선택: 물리학 / 과학 진로선택: 역학과 에너지, 전자기와 양자"
+     },
+     "note": ""
     }
-   ]
+   ],
+   "dataNote": "2026.12.11. 서울시립대학교 입학처 「2022 개정 교육과정 모집단위별 이수 권장과목 안내」 원문에서 옮겼습니다. 이전 대교협 취합본(2028학년도 모집단위별 반영과목)을 대체합니다. 대학이 '권장' 한 단계로만 표기했고, 특정 전형의 감점 요소가 아니라고 밝혔습니다. 인문계열은 사회·국어·영어 교과의 일반선택·진로선택 중 이수 과목 수 조건, 자연계열은 수학·과학 과목명을 제시합니다. 경영학부·철학과는 제시한 권장과목이 없습니다. 원문: https://admission.uos.ac.kr/admissionNew/noticeBoard/view.do?seq=1320&list_id=OB1&sort=1&menuid=2002004001000000000"
   },
   {
    "id": "snu-etc",

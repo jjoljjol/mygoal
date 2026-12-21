@@ -58,11 +58,14 @@ class DataToolsTest(unittest.TestCase):
 
         checked = 0
         missing = []
+        superseded = {"서울시립대"}  # 2026.12.11 입학처 이수 권장과목 안내(official-direct)로 대체
         for r in sorted(rows):
             if r < 5:
                 continue
             c = rows[r]
             if not c.get(3):
+                continue
+            if c[3] in superseded:
                 continue
             university = by_source.get(c[3])
             self.assertIsNotNone(university, f"권역 데이터에 없는 대학: {c[3]}")
@@ -84,7 +87,7 @@ class DataToolsTest(unittest.TestCase):
             checked += 1
             if not hit:
                 missing.append(f"{c[3]} {college} {name}")
-        self.assertGreaterEqual(checked, 1350)
+        self.assertGreaterEqual(checked, 1300)
         self.assertEqual(missing, [], f"엑셀에 있으나 앱 데이터에 없는 행: {missing[:5]}")
 
     def test_merge_data_accepts_template(self):

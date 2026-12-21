@@ -137,7 +137,7 @@ class PwaTest(unittest.TestCase):
         ctx.set_offline(True)
         page.reload(wait_until="domcontentloaded")
         page.wait_for_selector(".uni", timeout=15000)
-        self.assertEqual(page.locator(".uni").count(), 64, "오프라인에서도 대학 목록")
+        self.assertEqual(page.locator(".uni").count(), 69, "오프라인에서도 대학 목록")
         self.assertIn("v2028.1", page.inner_text("#dataChip"))
         ctx.set_offline(False)
         ctx.close()
