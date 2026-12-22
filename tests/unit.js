@@ -135,10 +135,10 @@
             eq(map.get('기하').rec, true);
         });
 
-        t('마일스톤 진행률: 기본 36개', function () {
+        t('마일스톤 진행률: 기본 37개', function () {
             MyGoal.state.checked = {};
             var r = MyGoal.progressRate();
-            eq(r.total, 36);
+            eq(r.total, 37);
             eq(r.pct, 0);
             MyGoal.state.checked[MyGoal.allMilestones()[0].id] = true;
             r = MyGoal.progressRate();
@@ -149,14 +149,17 @@
         t('내 마일스톤 항목이 진행률에 들어간다', function () {
             MyGoal.state.checked = {};
             MyGoal.state.custom = { 'g1-1': [{ id: 'c-test', title: '내 항목' }] };
-            eq(MyGoal.allMilestones().length, 37);
+            eq(MyGoal.allMilestones().length, 38);
             MyGoal.state.custom = {};
         });
 
-        t('자료 미확인 대학은 지망 과목이 비어 있다', function () {
+        t('별도 지정 없음 대학은 과목이 비어 있다', function () {
             var u = MyGoal.findUniversity('kaist');
-            ok(u && u.status === 'unverified', 'KAIST 는 미확인');
-            eq(u.units.length, 0, '모집단위 없음(지어내지 않음)');
+            ok(u && u.status === 'no_spec', 'KAIST 는 별도 지정 없음');
+            eq(u.units.length, 2, '무학과·반도체시스템공학과');
+            ok(u.units.every(function (x) {
+                return x.core.subjects.length === 0 && x.recommended.subjects.length === 0;
+            }), '과목은 비어 있음(지어내지 않음)');
         });
 
         t('지망은 최대 3곳', function () {
