@@ -135,10 +135,10 @@
             eq(map.get('기하').rec, true);
         });
 
-        t('마일스톤 진행률: 기본 37개', function () {
+        t('마일스톤 진행률: 기본 38개', function () {
             MyGoal.state.checked = {};
             var r = MyGoal.progressRate();
-            eq(r.total, 37);
+            eq(r.total, 38);
             eq(r.pct, 0);
             MyGoal.state.checked[MyGoal.allMilestones()[0].id] = true;
             r = MyGoal.progressRate();
@@ -149,7 +149,7 @@
         t('내 마일스톤 항목이 진행률에 들어간다', function () {
             MyGoal.state.checked = {};
             MyGoal.state.custom = { 'g1-1': [{ id: 'c-test', title: '내 항목' }] };
-            eq(MyGoal.allMilestones().length, 38);
+            eq(MyGoal.allMilestones().length, 39);
             MyGoal.state.custom = {};
         });
 

@@ -16,7 +16,7 @@
 | 모집단위 | 1,482개 |
 | 과목이 적힌 모집단위 | 880개 |
 | 2022 개정 보통교과 과목 카탈로그 | 155과목 |
-| 학기별 마일스톤 | 37개 (6학기) |
+| 학기별 마일스톤 | 38개 (6학기) |
 
 대학은 성격에 따라 넷으로 나눠 표시합니다.
 
@@ -78,7 +78,7 @@ data/
   sources/2028-kcue-regional-recommended-subjects.xlsx   대교협 취득 원본
   curriculum.json        2022 개정 보통교과 155과목 카탈로그
   policy.json            제도 요약(수치·출처)
-  milestones.json        학기별 마일스톤 37개
+  milestones.json        학기별 마일스톤 38개
   universities.json      배포용 묶음(build_data.py 가 생성)
   meta.json              버전·기준일·커버리지
 
@@ -205,7 +205,7 @@ python3 tests/pwa_test.py            # PWA·오프라인
 - **Curriculum roadmap** — all 155 subjects of the 2022 revised general curriculum (common / general /
   career / convergence electives), with grade-scaling and CSAT-scope labels, my-target highlighting, and
   "not offered at my school → joint curriculum / online school" checkboxes.
-- **Milestones** — 37 semester-by-semester tasks for grades 10–12 (192 credits, five-grade GPA system,
+- **Milestones** — 38 semester-by-semester tasks for grades 10–12 (192 credits, five-grade GPA system,
   the unified 2028 CSAT), with custom items and a progress bar saved in `localStorage`.
 - **Data** — 69 universities across six regions, 1,482 departments, 880 with named subjects, compiled from
   the Korea Council for University Education's official 2028 regional recommended-subject workbooks and
