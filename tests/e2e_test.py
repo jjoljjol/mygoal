@@ -228,30 +228,30 @@ class DesktopE2E(Base):
         ctx, page = self.open(DESKTOP)
         page.click("#tab-milestones")
         page.wait_for_timeout(300)
-        self.assertEqual(page.locator(".milestone").count(), 37)
+        self.assertEqual(page.locator(".milestone").count(), 38)
         self.assertEqual(page.inner_text("#progressPct"), "0%")
 
         page.locator(".milestone input[type=checkbox]").first.check()
         page.wait_for_timeout(200)
         self.assertNotEqual(page.inner_text("#progressPct"), "0%")
-        self.assertIn("1/37", page.inner_text("#progressDetail"))
+        self.assertIn("1/38", page.inner_text("#progressDetail"))
 
         sem = page.locator(".sem").first
         sem.locator(".add-item input").fill("물리학 세특 보고서 마무리")
         sem.locator(".add-item button").click()
         page.wait_for_timeout(250)
-        self.assertEqual(page.locator(".milestone").count(), 38)
+        self.assertEqual(page.locator(".milestone").count(), 39)
         self.assertIn("물리학 세특 보고서 마무리", page.inner_text("#semesterList"))
 
         page.reload(wait_until="networkidle")
         page.click("#tab-milestones")
         page.wait_for_timeout(300)
-        self.assertEqual(page.locator(".milestone").count(), 38, "내 항목 유지")
+        self.assertEqual(page.locator(".milestone").count(), 39, "내 항목 유지")
 
         custom = page.locator(".milestone", has_text="물리학 세특 보고서 마무리").first
         custom.locator("button", has_text="지우기").click()
         page.wait_for_timeout(250)
-        self.assertEqual(page.locator(".milestone").count(), 37)
+        self.assertEqual(page.locator(".milestone").count(), 38)
 
         page.locator("#resetMilestones").click()
         page.wait_for_timeout(200)
@@ -271,7 +271,7 @@ class DesktopE2E(Base):
 
         page.goto(self.server.url("guide.html"), wait_until="networkidle")
         text = page.inner_text("body")
-        for needle in ["192", "1등급", "10%", "미적분Ⅱ", "통합사회", "정시"]:
+        for needle in ["192", "1등급", "10%", "미적분Ⅱ", "통합사회", "정시", "특수외국어", "35종"]:
             self.assertIn(needle, text, f"가이드에 {needle} 가 있어야 한다")
         self.assertEqual(self.errors, [])
         ctx.close()
